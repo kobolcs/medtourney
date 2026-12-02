@@ -14,8 +14,10 @@ from tournament_processing.entry_categories import (
 class TimeControlMixin(ProcessorBase):
     """Classical / Rapid / Blitz from the time-control field (FIDE 60-move formula) or the name."""
 
-    def _total_to_class(self, total: int) -> str:
-        """Map a total-minutes value to Blitz / Rapid / Classical."""
+    def _total_to_class(self, total: int) -> str | None:
+        """Map a positive total to a time class; a zero clock has no class."""
+        if total == 0:
+            return None
         if total <= self._BLITZ_MAX_MINUTES:
             return "Blitz"
         if total < self._RAPID_MAX_MINUTES:

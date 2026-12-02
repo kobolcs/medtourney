@@ -176,6 +176,8 @@ export function classifySingleClock(raw: string): 'Blitz' | 'Rapid' | 'Classical
     if (!clock) return null;
     // Base minutes + 60 increments in seconds, converted to minutes.
     const total = Number(clock[1]) + Number(clock[2]);
+    // A zero-length clock is not playable; fall back to the source label or title.
+    if (total === 0) return null;
     if (total <= 10) return 'Blitz';
     return total < 60 ? 'Rapid' : 'Classical';
 }

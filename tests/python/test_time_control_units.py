@@ -82,6 +82,11 @@ def test_c2_previously_falling_through_to_classical(processor, time_control, exp
         ("Rapid: 10+0", "Blitz"),
         ("Rapid: 10-10", "Blitz"),
         ("Rapid 10 minutes", "Blitz"),
+        ("10 minutes", "Blitz"),
+        ("10 minutes + 5 seconds", "Rapid"),
+        ("0+5", "Blitz"),
+        ("!0 minutes", None),
+        ("0+0", None),
         ("cinco minutos finish", "Blitz"),
         ("seis minutos finish", "Blitz"),
         ("siete minutos finish", "Blitz"),
@@ -111,3 +116,8 @@ def test_ambiguous_clock_does_not_default_to_classical(processor, time_control):
 def test_mixed_name_formats_are_preserved_as_fallback(processor):
     assert processor._determine_category("Open Rapid and Blitz", "", "") == "Open, Blitz, Rapid"
     assert processor._determine_category("Open Rapid and Blitz", "", "90+30") == "Classical, Open"
+
+
+def test_malformed_zero_clock_falls_back_to_title_without_losing_youth_categories(processor):
+    name = "Çesk Jubani Rapid Open 2026 Youths - U8, U10, U14, U16"
+    assert processor._determine_category(name, "", "!0 minutes") == "Open, Youth, U8, U10, U14, U16, Rapid"
