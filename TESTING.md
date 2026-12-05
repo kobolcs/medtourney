@@ -208,7 +208,7 @@ test('Cache expires after TTL', () => {
 - Youth tournament exclusion
 - Women's tournaments
 - Team tournament filtering
-- Time control filtering (classical, rapid, blitz)
+- Time control filtering (classical, rapid, blitz); Python and TypeScript regressions verify that a zero clock falls back to the title without dropping age categories.
 - Date range filtering
 - Country filtering
 - Sorting (date, name, location)
