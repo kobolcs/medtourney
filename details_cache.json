@@ -6989,7 +6989,7 @@
   }
  },
  "1457338": {
-  "fetched": "2026-11-21T00:33:08+00:00",
+  "fetched": "2026-12-06T00:35:28+00:00",
   "details": {
    "organizer": "Wolverhampton Chess Club",
    "rounds": 5,
@@ -9130,7 +9130,7 @@
   }
  },
  "1469396": {
-  "fetched": "2026-11-21T00:33:08+00:00",
+  "fetched": "2026-12-06T00:35:28+00:00",
   "details": {
    "organizer": "NÖ Landesverband",
    "rounds": 7,
@@ -11742,7 +11742,7 @@
   }
  },
  "1480893": {
-  "fetched": "2026-11-21T00:33:08+00:00",
+  "fetched": "2026-12-06T00:35:28+00:00",
   "details": {
    "organizer": "LV Steiermark",
    "rounds": 7,
@@ -13634,7 +13634,7 @@
   "details": {}
  },
  "1487579": {
-  "fetched": "2026-11-21T00:33:08+00:00",
+  "fetched": "2026-12-06T00:35:28+00:00",
   "details": {
    "organizer": "BSV",
    "rounds": 10,
@@ -13647,7 +13647,7 @@
   }
  },
  "1487584": {
-  "fetched": "2026-11-21T00:33:08+00:00",
+  "fetched": "2026-12-06T00:35:28+00:00",
   "details": {
    "organizer": "BSV",
    "rounds": 10,
@@ -13660,7 +13660,7 @@
   }
  },
  "1487586": {
-  "fetched": "2026-11-21T00:33:08+00:00",
+  "fetched": "2026-12-06T00:35:28+00:00",
   "details": {
    "organizer": "BSV",
    "rounds": 10,
@@ -13673,7 +13673,7 @@
   }
  },
  "1487589": {
-  "fetched": "2026-11-21T00:33:08+00:00",
+  "fetched": "2026-12-06T00:35:28+00:00",
   "details": {
    "organizer": "BSV",
    "rounds": 10,
@@ -13713,7 +13713,7 @@
   }
  },
  "1487593": {
-  "fetched": "2026-11-21T00:33:08+00:00",
+  "fetched": "2026-12-06T00:35:28+00:00",
   "details": {
    "organizer": "BSV",
    "rounds": 10,
@@ -13787,7 +13787,7 @@
   "details": {}
  },
  "1487606": {
-  "fetched": "2026-11-21T00:33:08+00:00",
+  "fetched": "2026-12-06T00:35:28+00:00",
   "details": {
    "organizer": "BSV",
    "rounds": 10,
@@ -14900,17 +14900,8 @@
   }
  },
  "1488825": {
-  "fetched": "2026-11-21T00:33:08+00:00",
-  "details": {
-   "organizer": "Sahovski savez Macvanskog okruga",
-   "rounds": 9,
-   "system": "Round robin for teams",
-   "rated": [
-    "Rating international"
-   ],
-   "address": "Macvanski okrug",
-   "homepage": "https://macvanskiokrugsah.cloudaccess.host/index.php/2018-10-07-14-38-57"
-  }
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {}
  },
  "1488848": {
   "fetched": "2026-10-09T04:46:09+00:00",
@@ -17069,7 +17060,7 @@
   }
  },
  "1492586": {
-  "fetched": "2026-11-21T00:33:08+00:00",
+  "fetched": "2026-12-06T00:35:28+00:00",
   "details": {
    "rounds": 9,
    "system": "Swiss-System",
@@ -21226,7 +21217,7 @@
   }
  },
  "1498339": {
-  "fetched": "2026-11-21T00:33:08+00:00",
+  "fetched": "2026-12-06T00:35:28+00:00",
   "details": {
    "organizer": "Sárkány Diáksport Egyesület",
    "rounds": 4,
@@ -23657,7 +23648,7 @@
   }
  },
  "1502542": {
-  "fetched": "2026-11-21T00:33:08+00:00",
+  "fetched": "2026-12-06T00:35:28+00:00",
   "details": {
    "organizer": "Šachový oddíl TJ Kobylisy",
    "rounds": 14,
@@ -24568,7 +24559,7 @@
   }
  },
  "1503476": {
-  "fetched": "2026-11-21T00:33:08+00:00",
+  "fetched": "2026-12-06T00:35:28+00:00",
   "details": {
    "organizer": "Union Neuhofen Sektion Schach",
    "rounds": 7,
@@ -77116,6 +77107,15 @@
    "homepage": "http://www.chessmalta.com"
   }
  },
+ "1532731": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Fabian Skoerys",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "address": "Ratingen"
+  }
+ },
  "1532737": {
   "fetched": "2026-11-02T00:33:57+00:00",
   "details": {
@@ -95411,6 +95411,18 @@
    "homepage": "http://csongradcsanadsakk.hu"
   }
  },
+ "1540269": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Šachklub Sokol Klatovy",
+   "rounds": 9,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Sokolovna Klatovy"
+  }
+ },
  "1540270": {
   "fetched": "2026-11-27T00:34:38+00:00",
   "details": {
@@ -112693,6 +112705,14 @@
    "organizer": "Ελληνορωσικός Σύνδεσμος Φιλίας & Συνεργασίας \"Μάξιμος Γραικός\"",
    "rounds": 5,
    "system": "Swiss-System"
+  }
+ },
+ "1548610": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "Mülheim"
   }
  },
  "1548615": {
@@ -131355,6 +131375,19 @@
    "regulationsUrl": "https://chess.hu/wp-content/uploads/2026/09/U20-OB-2027.pdf"
   }
  },
+ "1556399": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Bracknell Chess Club",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Hanworth Community Centre, Hanworth Road, Bracknell RG12 7YR",
+   "homepage": "http://bracknellchessclub.co.uk"
+  }
+ },
  "1556400": {
   "fetched": "2026-12-03T00:40:39+00:00",
   "details": {
@@ -131578,6 +131611,19 @@
    "address": "Եղեգնաձոր"
   }
  },
+ "1556461": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Bracknell Chess Club",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Hanworth Community Centre, Hanworth Rd Bracknell RG12 7RY",
+   "homepage": "http://bracknellchessclub.co.uk"
+  }
+ },
  "1556462": {
   "fetched": "2026-12-03T00:40:39+00:00",
   "details": {
@@ -131643,6 +131689,17 @@
    "organizer": "Sportsko-rekreativno udruženje slepih i slabovidih \"Vidik\" Leskovac",
    "rounds": 7,
    "system": "Swiss-System"
+  }
+ },
+ "1556484": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Dunavsko naselje bb, Beocin"
   }
  },
  "1556485": {
@@ -135157,6 +135214,24 @@
    "address": "Slobozhanske, Dnipropetrovsk Oblast"
   }
  },
+ "1557825": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Ayuntamiento de Jerez - Deportes",
+   "rounds": 5,
+   "system": "Swiss-System for teams",
+   "homepage": "https://www.jerez.es/webs-municipales/deportes"
+  }
+ },
+ "1557826": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Ayuntamiento de Jerez - Deportes",
+   "rounds": 5,
+   "system": "Swiss-System for teams",
+   "homepage": "https://www.jerez.es/webs-municipales/deportes"
+  }
+ },
  "1557829": {
   "fetched": "2026-12-05T00:34:30+00:00",
   "details": {
@@ -135224,6 +135299,16 @@
    "rated": [
     "Rating international"
    ]
+  }
+ },
+ "1557863": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "ŠK Bakov nad Jizerou",
+   "rounds": 9,
+   "system": "Swiss-System for teams",
+   "address": "Bakov nad Jizerou - sál radnice",
+   "homepage": "http://www.sachy-bakov.cz/"
   }
  },
  "1557867": {
@@ -135323,6 +135408,16 @@
    "homepage": "https://corum.tsf.org.tr/"
   }
  },
+ "1557880": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Club de Ajedrez Abgena Gines",
+   "rounds": 7,
+   "system": "Swiss-System for teams",
+   "address": "Casa del Mayor de Gines",
+   "homepage": "http://ajedrezgines.com"
+  }
+ },
  "1557881": {
   "fetched": "2026-12-05T00:34:30+00:00",
   "details": {
@@ -135384,6 +135479,60 @@
   "details": {
    "rounds": 5,
    "system": "Swiss-System"
+  }
+ },
+ "1557944": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Katharina Senft",
+   "rounds": 7,
+   "system": "Round robin",
+   "address": "Hobbach"
+  }
+ },
+ "1557946": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Katharina Senft",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Hobbach"
+  }
+ },
+ "1557947": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Katharina Senft",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Hobbach"
+  }
+ },
+ "1557948": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Katharina Senft",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Hobbach"
+  }
+ },
+ "1557949": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Katharina Senft",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Hobbach"
+  }
+ },
+ "1557951": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Katharina Senft",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Hobbach"
   }
  },
  "1557955": {
@@ -137405,6 +137554,24 @@
    "address": "Vene 29"
   }
  },
+ "1558433": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "AXPortugal",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "address": "Av. das Descobertas 59, 2780-053 Oeiras"
+  }
+ },
+ "1558435": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "AXPortugal",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "address": "Av. das Descobertas 59, 2780-053 Oeiras"
+  }
+ },
  "1558447": {
   "fetched": "2026-12-05T00:34:30+00:00",
   "details": {
@@ -137466,12 +137633,51 @@
    "homepage": "http://www.hub8x8.ro"
   }
  },
+ "1558474": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Шаховски савез Србије и Шаховски савез Београда",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Хотел Метропол Палас, Београд",
+   "homepage": "https://serbiachess.org/"
+  }
+ },
  "1558475": {
   "fetched": "2026-12-05T00:34:30+00:00",
   "details": {
    "organizer": "HUB 8X8",
    "system": "Round robin",
    "homepage": "http://www.hub8x8.ro"
+  }
+ },
+ "1558476": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Martin Hunčár",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Stará jedáleň, Pekná cesta 4/A, Bratislava"
+  }
+ },
+ "1558477": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Martin Hunčár",
+   "rounds": 10,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Stará jedáleň, Pekná cesta 4/A, Bratislava"
   }
  },
  "1558479": {
@@ -137540,6 +137746,2990 @@
    ],
    "address": "Solihull",
    "homepage": "https://warwickshirechess.org/2026-warwickshire-rapid-championship/"
+  }
+ },
+ "1558612": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "SAMSUN GSİM &SAMSUN İL TEMSİLCİLİĞİ",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Samsun Satranç Salonu",
+   "homepage": "http://www.samsun.tsf.org.tr"
+  }
+ },
+ "1558613": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "SAMSUN GSİM &SAMSUN İL TEMSİLCİLİĞİ",
+   "rounds": 7,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Samsun Satranç Salonu",
+   "homepage": "http://www.samsun.tsf.org.tr"
+  }
+ },
+ "1558617": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "BAYEGAN PENDİK SATRANÇ SPOR KULÜBÜ",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "fideId": "508664",
+   "address": "BAYEGAN PENDİK SATRANÇ SPOR KULÜBÜ SALONU",
+   "homepage": "http://www.istanbul.tsf.org.tr"
+  }
+ },
+ "1558619": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "SAMSUN GSİM &SAMSUN İL TEMSİLCİLİĞİ",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Samsun Satranç Salonu",
+   "homepage": "http://www.samsun.tsf.org.tr"
+  }
+ },
+ "1558621": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "SAMSUN GSİM &SAMSUN İL TEMSİLCİLİĞİ",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Samsun Satranç Salonu",
+   "homepage": "http://www.samsun.tsf.org.tr"
+  }
+ },
+ "1558622": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "SAMSUN GSİM &SAMSUN İL TEMSİLCİLİĞİ",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Samsun Satranç Salonu",
+   "homepage": "http://www.samsun.tsf.org.tr"
+  }
+ },
+ "1558623": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "SAMSUN GSİM &SAMSUN İL TEMSİLCİLİĞİ",
+   "rounds": 6,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Samsun Satranç Salonu",
+   "homepage": "http://www.samsun.tsf.org.tr"
+  }
+ },
+ "1558639": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "HUB 8X8, Sc.Gim.\"N.Iorga\" Sibiu, ISJ Sibiu, Sah in scoala",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "address": "Sc. Gim. \"N.Iorga\" Sibiu",
+   "homepage": "http://www.hub8x8.ro"
+  }
+ },
+ "1558645": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "HUB 8X8, Sc.Gim.\"I.L.Caragiale\"Sibiu, ISJ Sibiu, Sah in scoala",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "address": "Sc.Gim.\"I.L.Caragiale\" Sibiu",
+   "homepage": "http://www.hub8x8.ro"
+  }
+ },
+ "1558648": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "HUB 8X8, Sc.Gim.\"I.L.Caragiale\"Sibiu, ISJ Sibiu, Sah in scoala",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "address": "Sc.Gim.\"I.L.Caragiale\" Sibiu",
+   "homepage": "http://www.hub8x8.ro"
+  }
+ },
+ "1558659": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Adana Gsim & Adana Satranç İl Temsilciliği",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "ABB Spor Park Eğitim Salonu",
+   "homepage": "http://www.adana.tsf.org.tr"
+  }
+ },
+ "1558661": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Adana Gsim & Adana Satranç İl Temsilciliği",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "ABB Spor Park Eğitim Salonu",
+   "homepage": "http://www.adana.tsf.org.tr"
+  }
+ },
+ "1558675": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Adana Gsim & Adana Satranç İl Temsilciliği",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "ABB Spor Park Eğitim Salonu",
+   "homepage": "http://www.adana.tsf.org.tr"
+  }
+ },
+ "1558677": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Adana Gsim & Adana Satranç İl Temsilciliği",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "ABB Spor Park Eğitim Salonu",
+   "homepage": "http://www.adana.tsf.org.tr"
+  }
+ },
+ "1558678": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Sárkány Diáksport Egyesület",
+   "rounds": 7,
+   "system": "Round robin",
+   "rated": [
+    "Rating international"
+   ],
+   "homepage": "https://chess.hu/egy-sima-kis-baratsagos-versenyecske-mikulas-nap-alkalmabol-2/"
+  }
+ },
+ "1558681": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "\"Təhsil\" RİM-nin Gəncə şəhər 2 nömrəli UGİŞM PHŞ-i",
+   "rounds": 11,
+   "system": "Round robin",
+   "address": "Gəncə",
+   "homepage": "https://chat.whatsapp.com/HkFkYqNTalkAGqcAY8jqei"
+  }
+ },
+ "1558683": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "\"Təhsil\" RİM-nin Gəncə şəhər 2 nömrəli UGİŞM PHŞ-i",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Gəncə",
+   "homepage": "https://chat.whatsapp.com/HkFkYqNTalkAGqcAY8jqei"
+  }
+ },
+ "1558684": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "\"Təhsil\" RİM-nin Gəncə şəhər 2 nömrəli UGİŞM PHŞ-i",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Gəncə",
+   "homepage": "https://chat.whatsapp.com/HkFkYqNTalkAGqcAY8jqei"
+  }
+ },
+ "1558687": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "\"Təhsil\" RİM-nin Gəncə şəhər 2 nömrəli UGİŞM PHŞ-i",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "Gəncə",
+   "homepage": "https://chat.whatsapp.com/HkFkYqNTalkAGqcAY8jqei"
+  }
+ },
+ "1558697": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Sárkány Diáksport Egyesület",
+   "rounds": 7,
+   "system": "Round robin",
+   "rated": [
+    "Rating international"
+   ],
+   "homepage": "https://chess.hu/egy-sima-kis-baratsagos-versenyecske-mikulas-nap-alkalmabol-2/"
+  }
+ },
+ "1558700": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Adana Gsim& Adana Satranç İl Temsilciliği",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "ABB Spor Park Eğitim Salonu",
+   "homepage": "http://www.adana.tsf.org.tr"
+  }
+ },
+ "1558739": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "TSF TRABZON İL TEMSİLCİLİĞİ, GENÇLİK VE SPOR İL MÜDÜRLÜĞÜ",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "BEŞİRLİ SPOR KOMPLEKSİ SATRANÇ SALONU"
+  }
+ },
+ "1558740": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Aydın GSİM,Aydın Satranç İl Temsilciliği",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "SKS Spor Salonu",
+   "homepage": "http://www.aydin.tsf.org.tr"
+  }
+ },
+ "1558741": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "TSF TRABZON İL TEMSİLCİLİĞİ, GENÇLİK VE SPOR İL MÜDÜRLÜĞÜ",
+   "rounds": 6,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "BEŞİRLİ SPOR KOMPLEKSİ SATRANÇ SALONU"
+  }
+ },
+ "1558743": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "OSMANİYE GSİM & OSMANİYE SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "ÇOK AMAÇLI SPOR SALONU",
+   "homepage": "https://osmaniye.tsf.org.tr/"
+  }
+ },
+ "1558746": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "TSF TRABZON İL TEMSİLCİLİĞİ, GENÇLİK VE SPOR İL MÜDÜRLÜĞÜ",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "BEŞİRLİ SPOR KOMPLEKSİ SATRANÇ SALONU"
+  }
+ },
+ "1558747": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "OSMANİYE GSİM & OSMANİYE SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "ÇOK AMAÇLI SPOR SALONU",
+   "homepage": "https://osmaniye.tsf.org.tr/"
+  }
+ },
+ "1558748": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "OSMANİYE GSİM & OSMANİYE SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "ÇOK AMAÇLI SPOR SALONU",
+   "homepage": "https://osmaniye.tsf.org.tr/"
+  }
+ },
+ "1558750": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "TSF TRABZON İL TEMSİLCİLİĞİ, GENÇLİK VE SPOR İL MÜDÜRLÜĞÜ",
+   "rounds": 5,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "BEŞİRLİ SPOR KOMPLEKSİ SATRANÇ SALONU"
+  }
+ },
+ "1558751": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "OSMANİYE GSİM & OSMANİYE SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "ÇOK AMAÇLI SPOR SALONU",
+   "homepage": "https://osmaniye.tsf.org.tr/"
+  }
+ },
+ "1558752": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "TSF TRABZON İL TEMSİLCİLİĞİ, GENÇLİK VE SPOR İL MÜDÜRLÜĞÜ",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "BEŞİRLİ SPOR KOMPLEKSİ SATRANÇ SALONU"
+  }
+ },
+ "1558754": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "TSF TRABZON İL TEMSİLCİLİĞİ, GENÇLİK VE SPOR İL MÜDÜRLÜĞÜ",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "BEŞİRLİ SPOR KOMPLEKSİ SATRANÇ SALONU"
+  }
+ },
+ "1558755": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "OSMANİYE GSİM & OSMANİYE SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 5,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "ÇOK AMAÇLI SPOR SALONU",
+   "homepage": "https://osmaniye.tsf.org.tr/"
+  }
+ },
+ "1558757": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "OSMANİYE GSİM & OSMANİYE SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 6,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "ÇOK AMAÇLI SPOR SALONU",
+   "homepage": "https://osmaniye.tsf.org.tr/"
+  }
+ },
+ "1558758": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Rēzeknes novada Sporta skola un Latvijas Šaha federācija",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Sporta ielā 5, Malta, Rēzeknes novads, Latvija"
+  }
+ },
+ "1558769": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Chess Club Merani",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "Tbilisi",
+   "homepage": "https://www.chessmanager.com/tournaments/4636925047734272"
+  }
+ },
+ "1558771": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Chess Club Merani",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "Tbilisi",
+   "homepage": "https://www.chessmanager.com/tournaments/5723278506328064"
+  }
+ },
+ "1558772": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Mugla Satranç İl Temsilciliği&Bodrum İlçe Temsilciliği&Bodrum İlçe MEM",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Fuat Erten İlköğretim Okulu",
+   "homepage": "https://mugla.tsf.org.tr"
+  }
+ },
+ "1558779": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "BURDUR GSİM & BURDUR SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "BURDUR KAPALI SPOR SALONU",
+   "homepage": "http://www.burdur.tsf.org.tr"
+  }
+ },
+ "1558780": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Tauragės šachmatų klubas \"Tauragis\", Tauragės SC, Tauragės miškų urėdija",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Šaltinio progimnazija, J. Tumo-Vaižganto g. 123, Tauragė",
+   "homepage": "https://www.taurages-sc.lt/"
+  }
+ },
+ "1558782": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "OSMANİYE GSİM & OSMANİYE SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 7,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "ÇOK AMAÇLI SPOR SALONU",
+   "homepage": "https://osmaniye.tsf.org.tr/"
+  }
+ },
+ "1558783": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "OSMANİYE GSİM & OSMANİYE SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 7,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "ÇOK AMAÇLI SPOR SALONU",
+   "homepage": "https://osmaniye.tsf.org.tr/"
+  }
+ },
+ "1558785": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Adana Gsim & Adana Satranç İl Temsilciliği",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "ABB Spor Park Eğitim Salonu",
+   "homepage": "http://www.adana.tsf.org.tr"
+  }
+ },
+ "1558786": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "OSMANİYE GSİM & OSMANİYE SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "ÇOK AMAÇLI SPOR SALONU",
+   "homepage": "https://osmaniye.tsf.org.tr/"
+  }
+ },
+ "1558787": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "OSMANİYE GSİM & OSMANİYE SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "ÇOK AMAÇLI SPOR SALONU",
+   "homepage": "https://osmaniye.tsf.org.tr/"
+  }
+ },
+ "1558788": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Toruń",
+   "homepage": "https://www.chessmanager.com/tournaments/5126236562128896"
+  }
+ },
+ "1558789": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "KAYSERİ GHSİM - KAYSERİ TSF - KOCASİNAN BELEDİYESİ",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "KAYSERİ CIRGALAN SATRANÇ EĞİTİM VE TURNUVA MERKEZİ"
+  }
+ },
+ "1558790": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "ŽŠK Maribor Poligram",
+   "system": "Round robin",
+   "address": "Srednja gradbena šola in gimnazija Maribor",
+   "homepage": "https://www.zsk.si/stajerska-kadetska-liga-2026-2027/"
+  }
+ },
+ "1558791": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "ŽŠK Maribor Poligram",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Srednja gradbena šola in gimnazija Maribor",
+   "homepage": "https://www.zsk.si/stajerska-kadetska-liga-2026-2027/"
+  }
+ },
+ "1558793": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "ŽŠK Maribor Poligram",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Srednja gradbena šola in gimnazija Maribor",
+   "homepage": "https://www.zsk.si/stajerska-kadetska-liga-2026-2027/"
+  }
+ },
+ "1558794": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "KAYSERİ GHSİM - KAYSERİ TSF - KOCASİNAN BELEDİYESİ",
+   "rounds": 6,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "KAYSERİ CIRGALAN SATRANÇ EĞİTİM VE TURNUVA MERKEZİ"
+  }
+ },
+ "1558795": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "KAYSERİ GHSİM - KAYSERİ TSF - KOCASİNAN BELEDİYESİ",
+   "rounds": 6,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "KAYSERİ CIRGALAN SATRANÇ EĞİTİM VE TURNUVA MERKEZİ"
+  }
+ },
+ "1558796": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "ŽŠK Maribor Poligram",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Srednja gradbena šola in gimnazija Maribor",
+   "homepage": "https://www.zsk.si/stajerska-kadetska-liga-2026-2027/"
+  }
+ },
+ "1558797": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "ŽŠK Maribor Poligram",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Srednja gradbena šola Maribor",
+   "homepage": "https://www.zsk.si/stajerska-kadetska-liga-2026-2027/"
+  }
+ },
+ "1558798": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "TOKAT GSİM & TOKAT TSF",
+   "rounds": 5,
+   "system": "Round robin",
+   "address": "ÇOK AMAÇLI SPOR SALONU",
+   "homepage": "http://www.tokat.tsf.org.tr"
+  }
+ },
+ "1558799": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "KAYSERİ GHSİM - KAYSERİ TSF - KOCASİNAN BELEDİYESİ",
+   "rounds": 5,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "KAYSERİ CIRGALAN SATRANÇ EĞİTİM VE TURNUVA MERKEZİ"
+  }
+ },
+ "1558800": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "TOKAT GSİM & TOKAT TSF",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "ÇOK AMAÇLI SPOR SALONU",
+   "homepage": "http://www.tokat.tsf.org.tr"
+  }
+ },
+ "1558801": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "AMASYA GSİM VE AMASYA SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "AMASYA",
+   "homepage": "http://amasya.tsf.org.tr"
+  }
+ },
+ "1558802": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "SALİHLİ GSİM & SALİHLİ SATRANÇ İLÇE TEMSİLCİLİĞİ",
+   "rounds": 6,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "SALİHLİ RAMİZ TURAN SPOR KOMPLEKSİ",
+   "homepage": "http://manisa.tsf.org.tr/turnuvalar/turnuva-haberleri"
+  }
+ },
+ "1558803": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "KAYSERİ GHSİM - KAYSERİ TSF - KOCASİNAN BELEDİYESİ",
+   "rounds": 6,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "KAYSERİ CIRGALAN SATRANÇ EĞİTİM VE TURNUVA MERKEZİ"
+  }
+ },
+ "1558805": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "TOKAT GSİM & TOKAT TSF",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "ÇOK AMAÇLI SPOR SALONU",
+   "homepage": "http://www.tokat.tsf.org.tr"
+  }
+ },
+ "1558806": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "KAYSERİ GHSİM - KAYSERİ TSF - KOCASİNAN BELEDİYESİ",
+   "rounds": 5,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "KAYSERİ CIRGALAN SATRANÇ EĞİTİM VE TURNUVA MERKEZİ"
+  }
+ },
+ "1558808": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "TOKAT GSİM & TOKAT TSF",
+   "rounds": 6,
+   "system": "Round robin",
+   "address": "ÇOK AMAÇLI SPOR SALONU",
+   "homepage": "http://www.tokat.tsf.org.tr"
+  }
+ },
+ "1558809": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "AMASYA GSİM VE AMASYA SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "AMASYA",
+   "homepage": "http://amasya.tsf.org.tr"
+  }
+ },
+ "1558810": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "TOKAT GSİM & TOKAT TSF",
+   "rounds": 6,
+   "system": "Round robin",
+   "address": "ÇOK AMAÇLI SPOR SALONU",
+   "homepage": "http://www.tokat.tsf.org.tr"
+  }
+ },
+ "1558812": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Adana Gsim & Adana Satranç İl Temsilciliği",
+   "rounds": 6,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "ABB Spor Park Eğitim Salonu",
+   "homepage": "http://www.adana.tsf.org.tr"
+  }
+ },
+ "1558813": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "AMASYA GSİM VE AMASYA SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "AMASYA",
+   "homepage": "http://amasya.tsf.org.tr"
+  }
+ },
+ "1558814": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "KAYSERİ GHSİM - KAYSERİ TSF - KOCASİNAN BELEDİYESİ",
+   "rounds": 5,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "KAYSERİ CIRGALAN SATRANÇ EĞİTİM VE TURNUVA MERKEZİ"
+  }
+ },
+ "1558816": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Kırklareli GSİM & Kırklareli Satranç İl Temsilciliği",
+   "rounds": 6,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Kırklareli Dr Sadık Ahmet Gençlik Merkezi",
+   "homepage": "http://kirklareli.tsf.org.tr"
+  }
+ },
+ "1558819": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Aydın GSİM,Aydın Satranç İl Temsilciliği",
+   "rounds": 5,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "SKS Spor Salonu",
+   "homepage": "http://www.aydin.tsf.org.tr"
+  }
+ },
+ "1558821": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Benedek István",
+   "rounds": 10,
+   "system": "Round robin",
+   "address": "Pécs, Hungary",
+   "homepage": "https://my.chesspairings.org/t.php?c=dn2HzAJT"
+  }
+ },
+ "1558824": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "TEKİRDAĞ GSİM& TEKİRDAĞ SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 6,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ]
+  }
+ },
+ "1558825": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Aydın GSİM,Aydın Satranç İl Temsilciliği",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "SKS Spor Salonu",
+   "homepage": "http://www.aydin.tsf.org.tr"
+  }
+ },
+ "1558828": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Kırklareli GSİM & Kırklareli Satranç İl Temsilciliği",
+   "rounds": 6,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Kırklareli Dr Sadık Ahmet Gençlik Merkezi",
+   "homepage": "http://kirklareli.tsf.org.tr"
+  }
+ },
+ "1558829": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Mukachevo"
+  }
+ },
+ "1558830": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Aydın GSİM,Aydın Satranç İl Temsilciliği",
+   "rounds": 7,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "SKS Spor Salonu",
+   "homepage": "http://www.aydin.tsf.org.tr"
+  }
+ },
+ "1558833": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Karaman GSİM & TSF Karaman İl Temsilciliği",
+   "rounds": 5,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Yeni Karaman Stadyumu Satranç Salonu",
+   "homepage": "http://karaman.tsf.org.tr"
+  }
+ },
+ "1558834": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Kırklareli GSİM & Kırklareli Satranç İl Temsilciliği",
+   "rounds": 5,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Kırklareli Dr Sadık Ahmet Gençlik Merkezi",
+   "homepage": "http://kirklareli.tsf.org.tr"
+  }
+ },
+ "1558838": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Kırklareli GSİM & Kırklareli Satranç İl Temsilciliği",
+   "rounds": 5,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Kırklareli Dr Sadık Ahmet Gençlik Merkezi",
+   "homepage": "http://kirklareli.tsf.org.tr"
+  }
+ },
+ "1558839": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Karaman GSİM & TSF Karaman İl Temsilciliği",
+   "rounds": 5,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Yeni Karaman Stadyumu Satranç Salonu",
+   "homepage": "http://karaman.tsf.org.tr"
+  }
+ },
+ "1558840": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Karaman GSİM & TSF Karaman İl Temsilciliği",
+   "rounds": 6,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Yeni Karaman Stadyumu Satranç Salonu",
+   "homepage": "http://karaman.tsf.org.tr"
+  }
+ },
+ "1558841": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Karaman GSİM & TSF Karaman İl Temsilciliği",
+   "rounds": 6,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Yeni Karaman Stadyumu Satranç Salonu",
+   "homepage": "http://karaman.tsf.org.tr"
+  }
+ },
+ "1558842": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Karaman GSİM & TSF Karaman İl Temsilciliği",
+   "rounds": 6,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Yeni Karaman Stadyumu Satranç Salonu",
+   "homepage": "http://karaman.tsf.org.tr"
+  }
+ },
+ "1558843": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Kırklareli GSİM & Kırklareli Satranç İl Temsilciliği",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Kırklareli Dr Sadık Ahmet Gençlik Merkezi",
+   "homepage": "http://kirklareli.tsf.org.tr"
+  }
+ },
+ "1558844": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Karaman GSİM & TSF Karaman İl Temsilciliği",
+   "rounds": 6,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Yeni Karaman Stadyumu Satranç Salonu",
+   "homepage": "http://karaman.tsf.org.tr"
+  }
+ },
+ "1558846": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Karaman GSİM & TSF Karaman İl Temsilciliği",
+   "rounds": 6,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Yeni Karaman Stadyumu Satranç Salonu",
+   "homepage": "http://karaman.tsf.org.tr"
+  }
+ },
+ "1558847": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "«Երևանի մարզատրամաբանական խաղերի մանկապատանեկան մարզադպրոց» ՀՈԱԿ",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "address": "Երևան"
+  }
+ },
+ "1558849": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "«Երևանի մարզատրամաբանական խաղերի մանկապատանեկան մարզադպրոց» ՀՈԱԿ",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "address": "Երևան"
+  }
+ },
+ "1558851": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Kırklareli GSİM & Kırklareli Satranç İl Temsilciliği",
+   "rounds": 6,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Kırklareli Dr Sadık Ahmet Gençlik Merkezi",
+   "homepage": "http://kirklareli.tsf.org.tr"
+  }
+ },
+ "1558852": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Kırklareli GSİM & Kırklareli Satranç İl Temsilciliği",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Kırklareli Dr Sadık Ahmet Gençlik Merkezi",
+   "homepage": "http://kirklareli.tsf.org.tr"
+  }
+ },
+ "1558855": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Kırklareli GSİM & Kırklareli Satranç İl Temsilciliği",
+   "rounds": 5,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Kırklareli Dr Sadık Ahmet Gençlik Merkezi",
+   "homepage": "http://kirklareli.tsf.org.tr"
+  }
+ },
+ "1558859": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Kırklareli GSİM & Kırklareli Satranç İl Temsilciliği",
+   "rounds": 7,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Kırklareli Dr Sadık Ahmet Gençlik Merkezi",
+   "homepage": "http://kirklareli.tsf.org.tr"
+  }
+ },
+ "1558861": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "BİLECİK GSİM & BİLECİK SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "İSTASTON SPOR SALONU",
+   "homepage": "http://bilecik.tsf.org.tr"
+  }
+ },
+ "1558862": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "BİLECİK GSİM & BİLECİK SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "İSTASTON SPOR SALONU",
+   "homepage": "http://bilecik.tsf.org.tr"
+  }
+ },
+ "1558863": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "BİLECİK GSİM & BİLECİK SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 5,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "İSTASTON SPOR SALONU",
+   "homepage": "http://bilecik.tsf.org.tr"
+  }
+ },
+ "1558864": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "BİLECİK GSİM & BİLECİK SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 6,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "İSTASYON SPOR SALONU",
+   "homepage": "http://bilecik.tsf.org.tr"
+  }
+ },
+ "1558866": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "BİLECİK GSİM & BİLECİK SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "İSTASTON SPOR SALONU",
+   "homepage": "http://bilecik.tsf.org.tr"
+  }
+ },
+ "1558869": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "NİĞDE TSF - NİĞDE GSİM",
+   "rounds": 5,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "NİĞDE OLİMPİK HAVUZ SATRANÇ SALONU",
+   "homepage": "http://www.nigdetsf.com.tr"
+  }
+ },
+ "1558870": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "BİLECİK GSİM & BİLECİK SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 5,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "İSTASTON SPOR SALONU",
+   "homepage": "http://bilecik.tsf.org.tr"
+  }
+ },
+ "1558871": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "BİLECİK GSİM & BİLECİK SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "İSTASTON SPOR SALONU",
+   "homepage": "http://bilecik.tsf.org.tr"
+  }
+ },
+ "1558876": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "NİĞDE TSF - NİĞDE GSİM",
+   "rounds": 5,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "NİĞDE OLİMPİK HAVUZ SATRANÇ SALONU",
+   "homepage": "http://www.nigdetsf.com.tr"
+  }
+ },
+ "1558883": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "BİLECİK GSİM & BİLECİK SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "İSTASYON SPOR SALONU",
+   "homepage": "http://bilecik.tsf.org.tr"
+  }
+ },
+ "1558896": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "ŠK TJ Dolní Benešov",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Dolní Benešov",
+   "homepage": "http://www.sachydb.cz"
+  }
+ },
+ "1558897": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "NİĞDE TSF - NİĞDE GSİM",
+   "rounds": 7,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "NİĞDE OLİMPİK HAVUZ SATRANÇ SALONU",
+   "homepage": "http://www.nigdetsf.com.tr"
+  }
+ },
+ "1558906": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "NİĞDE TSF - NİĞDE GSİM",
+   "rounds": 7,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "NİĞDE OLİMPİK HAVUZ SATRANÇ SALONU",
+   "homepage": "http://www.nigdetsf.com.tr"
+  }
+ },
+ "1558908": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Excmo.Ayuntamiento de Huéscar",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Huéscar, Granada"
+  }
+ },
+ "1558911": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Edirne GSİM, Edirne Satranç İl Temsilciliği",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Edirne Gençlik Merkezi",
+   "homepage": "http://www.edirne.tsf.org.tr"
+  }
+ },
+ "1558913": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Edirne GSİM, Edirne Satranç İl Temsilciliği",
+   "rounds": 6,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Edirne Gençlik Merkezi",
+   "homepage": "http://www.edirne.tsf.org.tr"
+  }
+ },
+ "1558915": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Edirne GSİM, Edirne Satranç İl Temsilciliği",
+   "rounds": 6,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Edirne Gençlik Merkezi",
+   "homepage": "http://www.edirne.tsf.org.tr"
+  }
+ },
+ "1558916": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "NİĞDE TSF - NİĞDE GSİM",
+   "rounds": 5,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "NİĞDE OLİMPİK HAVUZ SATRANÇ SALONU",
+   "homepage": "http://www.nigdetsf.com.tr"
+  }
+ },
+ "1558918": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "NİĞDE TSF - NİĞDE GSİM",
+   "rounds": 7,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "NİĞDE OLİMPİK HAVUZ SATRANÇ SALONU",
+   "homepage": "http://www.nigdetsf.com.tr"
+  }
+ },
+ "1558922": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "NİĞDE TSF - NİĞDE GSİM",
+   "rounds": 5,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "NİĞDE OLİMPİK HAVUZ SATRANÇ SALONU",
+   "homepage": "http://www.nigdetsf.com.tr"
+  }
+ },
+ "1558923": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "NİĞDE TSF - NİĞDE GSİM",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "NİĞDE OLİMPİK HAVUZ SATRANÇ SALONU",
+   "homepage": "http://www.nigdetsf.com.tr"
+  }
+ },
+ "1558933": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Benedek István",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Pécs, Hungary",
+   "homepage": "https://my.chesspairings.org/t.php?c=JpIHuvFT"
+  }
+ },
+ "1558940": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "CLUB AJEDREZ ENROQUE CORTO SAHALDAUI",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "address": "CASA DEL PUEBLO DE PUENTE GENIL ( Calle paseo Antonio Fernández Fosforito"
+  }
+ },
+ "1558945": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Batumi Chess Club Nona",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Batumi",
+   "homepage": "http://www.chessbatumi.ge"
+  }
+ },
+ "1558952": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "rounds": 6,
+   "system": "Swiss-System"
+  }
+ },
+ "1558954": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "rounds": 6,
+   "system": "Swiss-System"
+  }
+ },
+ "1558958": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Kyiv",
+   "homepage": "https://www.chessmanager.com/tournaments/4706285615448064"
+  }
+ },
+ "1558959": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Björn Behrend (24664740)",
+   "rounds": 3,
+   "system": "Swiss-System",
+   "address": "Itzehoe"
+  }
+ },
+ "1558961": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Espoon Shakkikerho (ESK)",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Helsinki",
+   "homepage": "https://www.shakki.net/kerhot/ESK"
+  }
+ },
+ "1558962": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Tim Wall",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Newcastle upon Tyne",
+   "homepage": "https://newcastlechessclub.com"
+  }
+ },
+ "1558966": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "M.Müller",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "Viernheim"
+  }
+ },
+ "1558972": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "KÜTAHYA GSİM& KÜTAHYA SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 5,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "GSİM"
+  }
+ },
+ "1558974": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "KÜTAHYA GSİM& KÜTAHYA SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 5,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "GSİM"
+  }
+ },
+ "1558977": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "KÜTAHYA GSİM& KÜTAHYA SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 5,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "GSİM"
+  }
+ },
+ "1558987": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "rounds": 11,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Kyiv",
+   "homepage": "https://www.chessmanager.com/tournaments/4843741681680384"
+  }
+ },
+ "1558994": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "rounds": 7,
+   "system": "Swiss-System"
+  }
+ },
+ "1558996": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Zveza ŠIS - SPK, izvajalec MDSS Ptuj",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Okroglo pri Kranju"
+  }
+ },
+ "1558998": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Вишгород",
+   "homepage": "https://www.chessmanager.com/tournaments/4978676518223872"
+  }
+ },
+ "1558999": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Kyiv",
+   "homepage": "https://www.chessmanager.com/tournaments/4810353394450432"
+  }
+ },
+ "1559006": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Д. Киселевський",
+   "rounds": 7,
+   "system": "Swiss-System"
+  }
+ },
+ "1559008": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "Bardejov"
+  }
+ },
+ "1559009": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "SF Essen-Werden",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "Essen",
+   "homepage": "https://sf-werden.de/"
+  }
+ },
+ "1559011": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "KM ŠSLK",
+   "rounds": 5,
+   "system": "Swiss-System for teams",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Liberec"
+  }
+ },
+ "1559012": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "CHESS PL-ANET",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Russian Cultural Center Nicosia",
+   "homepage": "https://forms.gle/QBTCz9V7MA7qmLuf9"
+  }
+ },
+ "1559015": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Mida Yasamal"
+  }
+ },
+ "1559016": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "ARIS CHESS CLUB, CHESS PL-ANET",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "address": "Russian Cultural Center Nicosia",
+   "homepage": "https://forms.gle/QBTCz9V7MA7qmLuf9"
+  }
+ },
+ "1559023": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "ARIS CHESS CLUB, CHESS PL-ANET",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "address": "Russian Cultural Center Nicosia",
+   "homepage": "https://forms.gle/QBTCz9V7MA7qmLuf9"
+  }
+ },
+ "1559028": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Centre d'Escacs d'Andorra",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Complex Esportiu dels Serradells",
+   "homepage": "http://www.escacsandorra.com"
+  }
+ },
+ "1559034": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Centre d'Escacs d'Andorra",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Andorra la Vella",
+   "homepage": "http://www.escacsandorra.com"
+  }
+ },
+ "1559037": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "rounds": 7,
+   "system": "Swiss-System"
+  }
+ },
+ "1559040": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "rounds": 6,
+   "system": "Swiss-System"
+  }
+ },
+ "1559041": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "TJ Tatran Zákamenné",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Zákamenné"
+  }
+ },
+ "1559047": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "LKSS",
+   "rounds": 9,
+   "system": "Round robin",
+   "address": "Rigas 8,Liepāja"
+  }
+ },
+ "1559052": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Schmidt",
+   "rounds": 7,
+   "system": "Swiss-System"
+  }
+ },
+ "1559066": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "MartonVál Sakk Club",
+   "rounds": 5,
+   "system": "Swiss-System"
+  }
+ },
+ "1559067": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "MartonVál Sakk Club",
+   "rounds": 5,
+   "system": "Swiss-System"
+  }
+ },
+ "1559077": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "ŠD Železničar",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Ljubljana, Kolodvorska 11",
+   "homepage": "http://www.sah-zeleznicar.com"
+  }
+ },
+ "1559078": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Lukáš Czinege",
+   "rounds": 5,
+   "system": "Round robin",
+   "address": "Zlín"
+  }
+ },
+ "1559079": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Lukáš Czinege",
+   "rounds": 5,
+   "system": "Round robin",
+   "address": "Zlín"
+  }
+ },
+ "1559080": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Вишгород",
+   "homepage": "https://www.chessmanager.com/tournaments/4860703698714624"
+  }
+ },
+ "1559083": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Adana Gsim & Adana Satranç İl Temsilciliği",
+   "rounds": 7,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "ABB Spor Park Eğitim Salonu",
+   "homepage": "http://www.adana.tsf.org.tr"
+  }
+ },
+ "1559091": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ]
+  }
+ },
+ "1559093": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ]
+  }
+ },
+ "1559094": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ]
+  }
+ },
+ "1559095": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Kartsev, Soel(4130561)",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Dortmund"
+  }
+ },
+ "1559096": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Griunvaldo šachmatų klubas",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Kaunas, Griunvaldo 8",
+   "homepage": "https://www.facebook.com/events/1144487042927351/?ref=newsfeed&__cft__[0]=AZULGR"
+  }
+ },
+ "1559100": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Գյումրի համայնքի ՞՞Շախմատի մանկապատանեկան մարզադպրոց՞՞ ՀՈԱԿ",
+   "rounds": 9,
+   "system": "Swiss-System"
+  }
+ },
+ "1559102": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Գյումրի համայնքի ՞՞Շախմատի մանկապատանեկան մարզադպրոց՞՞ ՀՈԱԿ",
+   "rounds": 8,
+   "system": "Swiss-System"
+  }
+ },
+ "1559103": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Գյումրի համայնքի ՞՞Շախմատի մանկապատանեկան մարզադպրոց՞՞ ՀՈԱԿ",
+   "rounds": 8,
+   "system": "Swiss-System"
+  }
+ },
+ "1559105": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Գյումրի համայնքի ՞՞Շախմատի մանկապատանեկան մարզադպրոց՞՞ ՀՈԱԿ",
+   "rounds": 9,
+   "system": "Swiss-System"
+  }
+ },
+ "1559106": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Գյումրի համայնքի ՞՞Շախմատի մանկապատանեկան մարզադպրոց՞՞ ՀՈԱԿ",
+   "rounds": 8,
+   "system": "Swiss-System"
+  }
+ },
+ "1559108": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Գյումրի համայնքի ՞՞Շախմատի մանկապատանեկան մարզադպրոց՞՞ ՀՈԱԿ",
+   "rounds": 8,
+   "system": "Swiss-System"
+  }
+ },
+ "1559109": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Գյումրի համայնքի ՞՞Շախմատի մանկապատանեկան մարզադպրոց՞՞ ՀՈԱԿ",
+   "rounds": 9,
+   "system": "Swiss-System"
+  }
+ },
+ "1559110": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Գյումրի համայնքի ՞՞Շախմատի մանկապատանեկան մարզադպրոց՞՞ ՀՈԱԿ",
+   "rounds": 8,
+   "system": "Swiss-System"
+  }
+ },
+ "1559112": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "ΠΑΝΕΛΛΗΝΙΟΣ Γ.Σ.",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "ΕΥΕΛΠΙΔΩΝ 2 ΑΘΗΝΑ"
+  }
+ },
+ "1559115": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "НШК Јагодина",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Јагодина, Спортска хала ЈАССА",
+   "homepage": "http://nckjagodina.rs"
+  }
+ },
+ "1559123": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Schachklub Gratwein-Straßengel",
+   "rounds": 4,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Mehrzweckhalle Gratwein; Schulgasse 10, 8112 Gratwein-Straßengel",
+   "homepage": "http://www.schachklub-gratwein-strassengel.at/",
+   "regulationsUrl": "https://chess-results.com/Download\\Kalender\\2027_03_07_Jugendschachrallye 2026.pdf"
+  }
+ },
+ "1559126": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "ŠK Hrvatska čitaonica, ŠS OBŽ",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "Valpovo"
+  }
+ },
+ "1559131": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Brněnská šachová škola",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ]
+  }
+ },
+ "1559132": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Brněnská šachová škola",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ]
+  }
+ },
+ "1559133": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Brněnská šachová škola",
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Lipník n. B."
+  }
+ },
+ "1559139": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "ŠK Fužinar Hapro",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Ravne na Koroškem"
+  }
+ },
+ "1559159": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "ΣΚΑΚΙΣΤΙΚΗ ΑΚΑΔΗΜΙΑ ΧΑΝΙΩΝ - ΑΠΟ ΜΙΚΗΣ ΘΕΟΔΩΡΑΚΗΣ ΠΕ ΧΑΝΙΩΝ ΔΗΜΟΣ ΧΑΝΙΩΝ",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Γηροκομείο Χανίων",
+   "homepage": "http://www.chaniachess.gr"
+  }
+ },
+ "1559160": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "SZVISE",
+   "rounds": 7,
+   "system": "Round robin for teams"
+  }
+ },
+ "1559169": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Viimsi Maleselts Apones, koostöös MTÜ-ga Viimsi Mõttesport",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Viimsi Kooli suure õppehoone aatriumis, aadressil Randvere tee 8",
+   "homepage": "http://www.maleliit.ee"
+  }
+ },
+ "1559176": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Batumi Chess Club Nona",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "address": "Batumi",
+   "homepage": "http://www.chessbatumi.ge"
+  }
+ },
+ "1559182": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "rounds": 7,
+   "system": "Swiss-System"
+  }
+ },
+ "1559190": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "MŠK Trstená",
+   "rounds": 5,
+   "system": "Swiss-System"
+  }
+ },
+ "1559207": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "SSNS",
+   "rounds": 7,
+   "system": "Swiss-System for teams",
+   "address": "gimnazija \"Isidora Sekulić\", Novi Sad",
+   "homepage": "https://sahovskisavezns.com/sr_rs/2026/12/05/ekipno-prvenstvo-srednjih-skola-voj"
+  }
+ },
+ "1559216": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Unichess S.S.D.R.L.",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "fideId": "498560",
+   "address": "Magazzini del Cotone, Genova",
+   "homepage": "https://checkmate.unichess.it/"
+  }
+ },
+ "1559219": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "ՀՇԱ Վարդենիկի մասնաճյուղ",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "address": "գ․Վարդենիկ"
+  }
+ },
+ "1559220": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Unichess S.S.D.R.L.",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "fideId": "498561",
+   "address": "Magazzini del Cotone, Genova",
+   "homepage": "https://checkmate.unichess.it/"
+  }
+ },
+ "1559234": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Kırklareli GSİM & Kırklareli Satranç İl Temsilciliği",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Kırklareli Dr Sadık Ahmet Gençlik Merkezi",
+   "homepage": "http://kirklareli.tsf.org.tr"
+  }
+ },
+ "1559238": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Kırklareli GSİM & Kırklareli Satranç İl Temsilciliği",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Kırklareli Dr Sadık Ahmet Gençlik Merkezi",
+   "homepage": "http://kirklareli.tsf.org.tr"
+  }
+ },
+ "1559240": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Kırklareli GSİM & Kırklareli Satranç İl Temsilciliği",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Kırklareli Dr Sadık Ahmet Gençlik Merkezi",
+   "homepage": "http://kirklareli.tsf.org.tr"
+  }
+ },
+ "1559242": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Tehnički organizator ŠK \"Beli Manastir\" i ŠK \"FERIT-Osijek\"",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "address": "Beli Manastir"
+  }
+ },
+ "1559244": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Kırklareli GSİM & Kırklareli Satranç İl Temsilciliği",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Kırklareli Dr Sadık Ahmet Gençlik Merkezi",
+   "homepage": "http://kirklareli.tsf.org.tr"
+  }
+ },
+ "1559245": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Kırklareli GSİM & Kırklareli Satranç İl Temsilciliği",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Kırklareli Dr Sadık Ahmet Gençlik Merkezi",
+   "homepage": "http://kirklareli.tsf.org.tr"
+  }
+ },
+ "1559247": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Kırklareli GSİM & Kırklareli Satranç İl Temsilciliği",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Kırklareli Dr Sadık Ahmet Gençlik Merkezi",
+   "homepage": "http://kirklareli.tsf.org.tr"
+  }
+ },
+ "1559249": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Kırklareli GSİM & Kırklareli Satranç İl Temsilciliği",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Kırklareli Dr Sadık Ahmet Gençlik Merkezi",
+   "homepage": "http://kirklareli.tsf.org.tr"
+  }
+ },
+ "1559250": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Kırklareli GSİM & Kırklareli Satranç İl Temsilciliği",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Kırklareli Dr Sadık Ahmet Gençlik Merkezi",
+   "homepage": "http://kirklareli.tsf.org.tr"
+  }
+ },
+ "1559251": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Kırklareli GSİM & Kırklareli Satranç İl Temsilciliği",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Kırklareli Dr Sadık Ahmet Gençlik Merkezi",
+   "homepage": "http://kirklareli.tsf.org.tr"
+  }
+ },
+ "1559252": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Orleans Park School, TWICKENHAM"
+  }
+ },
+ "1559253": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Kırklareli GSİM & Kırklareli Satranç İl Temsilciliği",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Kırklareli Dr Sadık Ahmet Gençlik Merkezi",
+   "homepage": "http://kirklareli.tsf.org.tr"
+  }
+ },
+ "1559257": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "TJ Aero Odolena Voda",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Stehelčeves",
+   "homepage": "https://ovsachy.webnode.cz/"
+  }
+ },
+ "1559258": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Kırklareli GSİM & Kırklareli Satranç İl Temsilciliği",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Kırklareli Dr Sadık Ahmet Gençlik Merkezi",
+   "homepage": "http://kirklareli.tsf.org.tr"
+  }
+ },
+ "1559259": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Chess Union of Skopje",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Hotel \"CONTINENTA\" Skopje"
+  }
+ },
+ "1559260": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Šahovski klub Krapina",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "fideId": "510242",
+   "address": "Krapina, Restoran KTC Krapina",
+   "homepage": "http://www.skkrapina.hr"
+  }
+ },
+ "1559262": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Šahovski klub Krapina",
+   "rounds": 11,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "fideId": "510240",
+   "address": "Krapina, Restoran KTC Krapina",
+   "homepage": "http://www.skkrapina.hr"
+  }
+ },
+ "1559263": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "TJ Aero Odolena Voda",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Stehelčeves",
+   "homepage": "https://ovsachy.webnode.cz/"
+  }
+ },
+ "1559268": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Școala Gimnazială Tompa László din Odorheiu Secuiesc. CSS Odorheiu Secuiesc",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "Scoala G. Tompa Laszlo Odorheiu Secuiesc"
+  }
+ },
+ "1559269": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "rounds": 7,
+   "system": "Swiss-System for teams",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Mykolaiv"
+  }
+ },
+ "1559275": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Școala Gimnazială Tompa László din Odorheiu Secuiesc. CSS Odorheiu Secuiesc",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "Scoala G. Tompa Laszlo Odorheiu Secuiesc"
+  }
+ },
+ "1559278": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Wrocław",
+   "homepage": "https://www.chessmanager.com/tournaments/5047830742958080"
+  }
+ },
+ "1559280": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Școala Gimnazială Tompa László din Odorheiu Secuiesc. CSS Odorheiu Secuiesc",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "Scoala G. Tompa Laszlo Odorheiu Secuiesc"
+  }
+ },
+ "1559299": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "ΣΚΑΚΙΣΤΙΚΗ ΑΚΑΔΗΜΙΑ ΧΑΝΙΩΝ - ΑΠΟ ΜΙΚΗΣ ΘΕΟΔΩΡΑΚΗΣ",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Γηροκομείο Χανίων",
+   "homepage": "http://www.chaniachess.gr"
+  }
+ },
+ "1559314": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "rounds": 6,
+   "system": "Swiss-System"
+  }
+ },
+ "1559323": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "C.S. Micul Sahist",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "PALAS MALL IASI"
+  }
+ },
+ "1559324": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "C.S. Micul Sahist",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "PALAS MALL IASI"
+  }
+ },
+ "1559328": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Σ.Α.ΞΑΝΘΗΣ Ο ΔΗΜΟΚΡΙΤΟΣ",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "address": "ΟΙΚΙΑ ΜΑΝΟΥ ΧΑΤΖΙΔΑΚΙ",
+   "homepage": "http://chessxanthi.gr"
+  }
+ },
+ "1559347": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "rounds": 6,
+   "system": "Swiss-System"
+  }
+ },
+ "1559367": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "rounds": 6,
+   "system": "Swiss-System"
+  }
+ },
+ "1559381": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Jiskra Králíky",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Králíky"
+  }
+ },
+ "1559387": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Arciscacchi Bolzano",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "address": "Bolzano, ITA",
+   "homepage": "https://vesus.org/tournament/AfZRwhbb"
+  }
+ },
+ "1559392": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Primăria Comunei Țuțora & Șah în școală",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "Școala Gimnazială Țuțora",
+   "homepage": "http://sahinscoala.org"
+  }
+ },
+ "1559412": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Pest Megyei Sakkszövetség",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Dunaharaszti",
+   "homepage": "https://pmssz.hu"
+  }
+ },
+ "1559414": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Chess Club \"Slavija\" Istocno Sarajevo",
+   "system": "Round robin",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Hotel Beograd, Istocno Sarajevo"
+  }
+ },
+ "1559416": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Chess Club \"Slavija\" Istocno Sarajevo",
+   "system": "Round robin",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Hotel Beograd, Istocno Sarajevo"
+  }
+ },
+ "1559419": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "ZANGLA GIUSEPPE",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Barcellona P.G., ITA",
+   "homepage": "https://vesus.org/tournament/1796318493676_mfk9"
+  }
+ },
+ "1559427": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "KM ŠSPK, SŠK HeřNýř",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Heřmanova Huť",
+   "homepage": "https://www.sachyplzen.cz/events/turnaj-sachovych-nadeji-2-5/"
+  }
+ },
+ "1559441": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Šahovski klub Ruščica",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "Šahovski klub Ruščica Ivane Brlić Mažuranić 3."
+  }
+ },
+ "1559444": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "ŠK Příbram - Baník, DDM příbram",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Příbram"
+  }
+ },
+ "1559449": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "FA Alexander Hart (1735829) & IM Emil Hermansson (1701878)",
+   "system": "Round robin",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Boden"
+  }
+ },
+ "1559466": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Σ.Ε.Κ.Δ.'ΟΙ ΜΑΧΗΤΕΣ’",
+   "rounds": 6,
+   "system": "Round robin",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Γαληνού 86 Κερατσίνι, 18758"
+  }
+ },
+ "1559469": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Σ.Ε.Κ.Δ.'ΟΙ ΜΑΧΗΤΕΣ’",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Γαληνού 86 Κερατσίνι, 18758"
+  }
+ },
+ "1559475": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Sokol Nebušice",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Praha 6-Nebušice"
+  }
+ },
+ "1559484": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Nottingham Central Chess Club Enquiries to: Wayne McAneaney",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Sharphill Community Hall, Cornelia Grove, Edwalton, Nottingham, NG12 4HB",
+   "homepage": "https://congress.org.uk/congress/870/home"
+  }
+ },
+ "1559492": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Sokol Nebušice",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Praha 6-Nebušice"
+  }
+ },
+ "1559497": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Svarta Hästen SK",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "address": "Svarta Hästen Schack & Vin, Biblioteksgatan 21, Stockholm",
+   "homepage": "http://chessunited.org/sccf21/"
+  }
+ },
+ "1559500": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Grupo de Xadrez Alekhine",
+   "rounds": 11,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "homepage": "http://gxalekhine.weebly.com"
+  }
+ },
+ "1559524": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Maróczy SE Szeged, Csongrád-Csanád Megyei Sakkszövetség",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Szeged [HUN]"
+  }
+ },
+ "1559542": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "SKAKISTIKOS OMILOS PETRALONON",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Alkminis 57 , Kato Petralona",
+   "homepage": "http://www.instagram.com/sopetralonon/"
+  }
+ },
+ "1559548": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Svarta Hästen SK",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "address": "Svarta Hästen Schack & Vin, Biblioteksgatan 21, Stockholm",
+   "homepage": "http://chessunited.org/sccf22/"
+  }
+ },
+ "1559555": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Grupo de Xadrez Alekhine",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "homepage": "http://gxalekhine.weebly.com"
+  }
+ },
+ "1559567": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "SSNS",
+   "rounds": 11,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Svetozara Miletica 28, Novi Sad",
+   "homepage": "http://www.sahovsksavezns.com"
+  }
+ },
+ "1559575": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "rounds": 11,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Place Albert 1er, 16, 7160 Godarville",
+   "homepage": "https://echiquier-du-centre.clubeo.com/"
+  }
+ },
+ "1559578": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Tallinna Haridusamet koostöös Tallinna Maleklubiga",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ]
+  }
+ },
+ "1559579": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Tallinna Haridusamet koostöös Tallinna Maleklubiga",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ]
+  }
+ },
+ "1559580": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Tallinna Haridusamet koostöös Tallinna Maleklubiga",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ]
+  }
+ },
+ "1559583": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "DJC Stein",
+   "system": "Round robin",
+   "address": "Café 't Trefpunt (Elsloo)",
+   "homepage": "https://www.djc-stein.nl/lk-snelschaken"
+  }
+ },
+ "1559593": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Mugla Satranç İl Temsilciliği&Bodrum İlçe Temsilciliği&Bodrum İlçe MEM",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Fuat Erten İlköğretim Okulu",
+   "homepage": "https://mugla.tsf.org.tr"
+  }
+ },
+ "1559598": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Kielce",
+   "homepage": "https://www.chessmanager.com/tournaments/6223460717166592"
+  }
+ },
+ "1559599": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Kielce",
+   "homepage": "https://www.chessmanager.com/tournaments/5361021016473600"
+  }
+ },
+ "1559601": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Kielce",
+   "homepage": "https://www.chessmanager.com/tournaments/5189784629805056"
+  }
+ },
+ "1559607": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "rounds": 9,
+   "system": "Round robin"
+  }
+ },
+ "1559613": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "\"Radvis\"",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Gedimino g. 26B, Radviliškis"
+  }
+ },
+ "1559625": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Sussex Junior Chess",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Burgess Hill",
+   "homepage": "https://sussexjuniorchess.org/"
+  }
+ },
+ "1559626": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "SC Pernegg",
+   "rounds": 22,
+   "system": "Round robin",
+   "address": "Pernegg",
+   "homepage": "https://www.schach-pernegg.at/"
+  }
+ },
+ "1559627": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Martin Hunčár",
+   "rounds": 8,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Stará jedáleň, Pekná cesta 4/A, Bratislava"
+  }
+ },
+ "1559631": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Sussex Junior Chess",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Burgess Hill",
+   "homepage": "https://sussexjuniorchess.org/"
+  }
+ },
+ "1559632": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Martin Hunčár",
+   "rounds": 12,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Stará jedáleň, Pekná cesta 4/A, Bratislava"
+  }
+ },
+ "1559641": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Martin Hunčár",
+   "rounds": 12,
+   "system": "Swiss-System",
+   "address": "Stará jedáleň, Pekná cesta 4/A, Bratislava"
+  }
+ },
+ "1559655": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "rounds": 6,
+   "system": "Swiss-System",
+   "address": "Nancy"
+  }
+ },
+ "1559661": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "ШК Марица-Изток, Раднево със съдействието на ШК Чесбомб, Пловдив",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Plovdiv, Grand Hotel Plovdiv ****"
+  }
+ },
+ "1559665": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "ШК Марица-Изток, Раднево със съдействието на ШК Чесбомб, Пловдив",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Plovdiv, Grand Hotel Plovdiv ****"
+  }
+ },
+ "1559673": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "ШК Марица-Изток, Раднево със съдействието на ШК Чесбомб, Пловдив",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Plovdiv, Grand Hotel Plovdiv ****"
+  }
+ },
+ "1559676": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "SF Essen-Werden",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Essen",
+   "homepage": "https://sf-werden.de/"
+  }
+ },
+ "1559681": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {}
+ },
+ "1559682": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {}
+ },
+ "1559684": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {}
+ },
+ "1559705": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Cavalier des 3 pays",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "address": "Redon",
+   "homepage": "https://sharly-chess.com/o/cavalier-des-3-pays"
+  }
+ },
+ "1559706": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Fejér Megyei Sakkszövetség",
+   "rounds": 7,
+   "system": "Round robin for teams",
+   "rated": [
+    "Rating international"
+   ]
+  }
+ },
+ "1559709": {
+  "fetched": "2026-12-06T00:35:28+00:00",
+  "details": {
+   "organizer": "Schachverein Goerlitz 1990 e.V. - Thomas Liebs - 24609145",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Goerlitz"
   }
  },
  "247960": {
