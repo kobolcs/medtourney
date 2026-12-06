@@ -116,6 +116,8 @@ for (const [input, expected] of [
     ['10+1', 'Rapid'], ['59+0', 'Rapid'], ['60+0', 'Classical'],
     ['cinco minutos finish', 'Blitz'], ['', null], ['10', null], ['Standard', null],
     ['15+10 / 3+2', null], ['40/90+30, 30+30', null],
+    ['10 minutes', 'Blitz'], ['10 minutes + 5 seconds', 'Rapid'], ['0+5', 'Blitz'],
+    ['!0 minutes', null], ['0+0', null],
 ]) {
     const actual = classifySingleClock(input);
     if (actual === expected) passed++;
@@ -135,6 +137,9 @@ for (const [source, expected] of [
     [{ name: 'Open', category: 'Open, Classical', timeControl: '10' }, 'Open, Unknown'],
     [{ name: 'Open', category: 'Open, Classical', timeControl: 'Fischer Kurz' }, 'Open, Unknown'],
     [{ name: 'Open RapidPlay', category: 'Open, Classical' }, 'Open, Rapid'],
+    [{ name: 'Çesk Jubani Rapid Open 2026 Youths - U8, U10, U14, U16',
+        category: 'Blitz, Open, Youth, U8, U10, U14, U16', timeControl: '!0 minutes' },
+    'Open, Youth, U8, U10, U14, U16, Rapid'],
     [{ name: 'Open Blitz', category: 'Open, Unknown', timeControl: '10' }, 'Open, Blitz'],
     [{ name: 'Open Classical', category: 'Open, Classical' }, 'Open, Classical'],
     [{ name: 'Women Open', category: 'Women, Open, Classical', timeControl: 'Rapid' }, 'Women, Open, Rapid'],
