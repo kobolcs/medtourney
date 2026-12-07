@@ -17,7 +17,7 @@ function page() {
     return new JSDOM(INDEX_HTML).window.document;
 }
 
-/** { 'Mediterranean': ['ALB', ...], ... } from the checklist markup */
+/** { 'Mediterranean countries': ['ALB', ...], ... } from the checklist markup */
 function groups(doc) {
     const result = {};
     doc.querySelectorAll('#countryList .country-group-label').forEach(label => {
@@ -85,7 +85,7 @@ function runTests() {
     });
 
     test('Mediterranean: only countries with a Mediterranean coast (+ San Marino, with Italy)', () => {
-        const med = groups(page())['Mediterranean'];
+        const med = groups(page())['Mediterranean countries'];
         for (const code of ['ESP', 'FRA', 'ITA', 'SMR', 'GRE', 'CRO', 'TUR', 'CYP', 'MLT']) {
             assert(med.includes(code), `${code} in Mediterranean`);
         }
@@ -96,7 +96,7 @@ function runTests() {
 
     test('Atlantic has Spain, Portugal and France; Western and Central Europe are split', () => {
         const g = groups(page());
-        assertEqual(g['Atlantic (Spain, Portugal & France)'].sort(), ['ESP', 'FRA', 'POR']);
+        assertEqual(g['Atlantic countries (Spain, Portugal & France)'].sort(), ['ESP', 'FRA', 'POR']);
         for (const code of ['FRA', 'SUI', 'BEL', 'NED', 'LUX', 'AND']) {
             assert(g['Western Europe'].includes(code), `${code} in Western Europe`);
             assert(!g['Central Europe'].includes(code), `${code} not in Central Europe`);

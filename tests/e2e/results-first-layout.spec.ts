@@ -145,6 +145,12 @@ for (const width of [1440, 390, 320]) {
     expect(bounds!.x).toBeGreaterThanOrEqual(0);
     expect(bounds!.x + bounds!.width).toBeLessThanOrEqual(width + 1);
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width + 1);
+    // Location + airport context must also fit inside the card, not just the page.
+    const overflows = await page.locator('.tournament-place').evaluateAll(places =>
+      places.map(place => place.getBoundingClientRect().right -
+        place.closest('.tournament-body')!.getBoundingClientRect().right));
+    expect(overflows.length).toBeGreaterThan(0);
+    expect(Math.max(...overflows)).toBeLessThanOrEqual(1);
     await testInfo.attach(`workspace-${width}`, { body: await page.screenshot({ fullPage: true }), contentType: 'image/png' });
   });
 }

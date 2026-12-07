@@ -214,22 +214,20 @@ test.describe('Accessibility Tests', () => {
   });
 
   test('should support dark mode without accessibility issues', async ({ page }) => {
-    // Toggle dark mode
+    await expect(page.locator('.tournament-card').first()).toBeVisible();
     await page.getByRole('button', { name: /dark mode/i }).click();
 
-    // Wait for theme to apply
-    await page.waitForTimeout(500);
+    // Check the actual canvas, not just the class: the body background must
+    // change with the text colors instead of fading behind them.
+    const body = page.locator('body');
+    await expect(body).toHaveClass(/dark-theme/);
+    expect(await body.evaluate(el => getComputedStyle(el).backgroundColor)).toBe('rgb(11, 24, 39)');
 
     const accessibilityScanResults = await new AxeBuilder({ page })
       .withTags(['wcag2a', 'wcag2aa'])
       .analyze();
 
     expect(accessibilityScanResults.violations).toEqual([]);
-
-    // Verify dark theme is applied
-    const body = page.locator('body');
-    const hasClass = await body.evaluate((el) => el.classList.contains('dark-theme'));
-    expect(hasClass).toBe(true);
   });
 
   test('should have accessible mobile navigation', async ({ page, isMobile }) => {

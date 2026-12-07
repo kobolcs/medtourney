@@ -121,6 +121,7 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 
+/* Apply foreground and canvas together so theme changes preserve contrast. */
 body {
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
   font-size: var(--text-base);
@@ -129,7 +130,6 @@ body {
   background-color: var(--bg);
   min-height: 100vh;
   min-height: 100svh;
-  transition: background-color .25s, color .25s;
 }
 
 /* Force bg on dark mode at the html level so full viewport is covered */
@@ -418,7 +418,7 @@ header h1 {
   font-weight: 600;
   cursor: pointer;
   white-space: nowrap;
-  transition: color .15s, border-color .15s, background .15s;
+  transition: border-color .15s;
   flex-shrink: 0;
   min-height: 28px;
 }
@@ -551,7 +551,6 @@ header h1 {
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: background .15s, color .15s;
 }
 
 .mode-switch-btn:hover {
@@ -754,7 +753,7 @@ details#advancedFilters[open] > .advanced-summary::before {
   font-family: inherit;
   font-weight: 600;
   cursor: pointer;
-  transition: background .15s, color .15s, border-color .15s;
+  transition: border-color .15s;
 }
 
 .date-preset-btn:hover {
@@ -807,7 +806,7 @@ details#advancedFilters[open] > .advanced-summary::before {
   font-family: inherit;
   font-weight: 600;
   cursor: pointer;
-  transition: color .15s, border-color .15s, background .15s;
+  transition: border-color .15s;
   white-space: nowrap;
 }
 
@@ -1547,6 +1546,11 @@ body.dark-theme .error-message.success-type {
   gap: var(--sp-2);
 }
 
+.tournament-place {
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+
 /* Travel context: nearest airport, subdued so it doesn't compete with the
    place itself. Inline after the place name (inside .tournament-place), so
    it simply wraps like text on narrow screens. */
@@ -1560,6 +1564,12 @@ body.dark-theme .error-message.success-type {
 
 .airport-hint--none {
   font-weight: 400;
+}
+
+@media (max-width: 480px) {
+  .airport-hint {
+    white-space: normal;
+  }
 }
 
 /* The calendar button's menu (src/utils/calendarMenu.ts) */
@@ -1709,7 +1719,7 @@ body.dark-theme .error-message.success-type {
 
 .tournament-actions .calendar-export-btn {
   opacity: 0;
-  transition: opacity .15s, background .15s, color .15s, border-color .15s, transform .1s;
+  transition: opacity .15s, border-color .15s, transform .1s;
 }
 
 .tournament-card:hover .tournament-actions .calendar-export-btn,
@@ -1763,7 +1773,7 @@ body.dark-theme .error-message.success-type {
   font-family: inherit;
   font-weight: 600;
   cursor: pointer;
-  transition: background .15s, color .15s, transform .1s;
+  transition: transform .1s;
   display: inline-flex;
   align-items: center;
   gap: var(--sp-2);
@@ -2110,7 +2120,7 @@ body.dark-theme .confidence-medium {
   font-size: var(--text-sm);
   font-family: inherit;
   font-weight: 500;
-  transition: all .15s;
+  transition: border-color .15s;
   min-width: 38px;
   min-height: 38px;
 }
