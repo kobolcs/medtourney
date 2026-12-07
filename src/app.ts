@@ -377,11 +377,6 @@ class TournamentFinder extends ResultsViewPart {
 
         this.applyDisplayFilters();
         this.renderActiveFilterChips();
-
-        // Featured tournament (always computed from full unfiltered set)
-        this.uiManager.renderFeaturedTournament(
-            this.filterService.pickFeatured(this.allTournaments, this.mediterraneanLocations)
-        );
     }
 
     /**
@@ -403,9 +398,6 @@ class TournamentFinder extends ResultsViewPart {
             this.logger.info('Preloaded tournament data for shortlist export', {
                 count: this.allTournaments.length
             });
-            this.uiManager.renderFeaturedTournament(
-                this.filterService.pickFeatured(this.allTournaments, this.mediterraneanLocations)
-            );
         } catch (error) {
             this.logger.warn('Background preload of tournament data failed', {
                 error: error instanceof Error ? error.message : 'Unknown error'

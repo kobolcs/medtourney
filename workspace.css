@@ -70,7 +70,6 @@ body.dark-theme { --label: #a1bacb; --border: #35506b; }
   .results-container { padding: 1rem; }
   .tournament-card { padding: 1rem .75rem; }
   .tournament-name { font-size: 1rem; }
-  .tournament-date-badge { min-width: 48px; width: 48px; }
   .featured-suggestion { margin-bottom: .65rem; }
 }
 @media (prefers-reduced-motion: reduce) {

@@ -22,6 +22,8 @@ export interface FilterElements {
     excludeYouth: HTMLInputElement | null;
     mediterraneanOnly: HTMLInputElement | null;
     seniorCategory: HTMLInputElement | null;
+    excludeWomen: HTMLInputElement | null;
+    excludeSeniors: HTMLInputElement | null;
     womenOnly: HTMLInputElement | null;
     includeTeamTournaments: HTMLInputElement | null;
     includeLongEvents: HTMLInputElement | null;

@@ -149,28 +149,18 @@
 
                 <div id="activeFilterChips" class="active-filter-chips" aria-live="polite" hidden></div>
 
-                <div class="date-range" role="group" aria-label="Date range selection">
-                    <div class="date-input">
-                        <label for="startDate">Start Date</label>
-                        <input type="date" id="startDate" aria-label="Tournament start date from">
-                    </div>
-                    <div class="date-input">
-                        <label for="endDate">End Date</label>
-                        <input type="date" id="endDate" aria-label="Tournament start date until">
-                    </div>
-                </div>
-                <div class="date-presets" role="group" aria-label="Date range presets">
-                    <span class="date-presets-label">Quick:</span>
-                    <button type="button" class="date-preset-btn" data-preset="month">Next Month</button>
-                    <button type="button" class="date-preset-btn" data-preset="3months">3 Months</button>
-                    <button type="button" class="date-preset-btn" data-preset="6months">6 Months</button>
-                </div>
+                <nav class="filter-shortcuts" aria-label="Find a filter">
+                    <a href="#dateFilters">Dates</a>
+                    <a href="#countryFilters">Country</a>
+                    <a href="#advancedFilters">Who can play</a>
+                </nav>
 
                 <!-- Which seas the Seaside mode counts (src/utils/seaPicker.ts). Shown
                      only in the Seaside / Both modes; defaults to Mediterranean +
                      Atlantic, what Seaside meant before the other seas were added. -->
                 <fieldset id="seaPicker" class="sea-picker" hidden>
-                    <legend class="filter-section-title">Seas</legend>
+                    <legend class="filter-section-title">Coastal regions</legend>
+                    <p class="filter-section-note">Narrow Seaside results by coast.</p>
                     <div class="filter-grid filter-grid-compact">
                         <div class="filter-group"><label><input type="checkbox" name="sea" value="med" checked><span class="checkbox-label">Mediterranean</span></label></div>
                         <div class="filter-group"><label><input type="checkbox" name="sea" value="atlantic" checked><span class="checkbox-label">Atlantic</span></label></div>
@@ -186,142 +176,148 @@
                 <input type="checkbox" id="mediterraneanOnly" hidden>
             </div>
 
-                <h3 class="filter-section-title">Duration</h3>
-                <div class="filter-grid">
-                    <div class="filter-group">
-                        <label for="minDays">Minimum length</label>
-                        <select id="minDays" aria-label="Minimum tournament duration">
-                            <option value="0">Any duration</option>
-                            <option value="just-weekend">Weekend only (Sat/Sun, ≤2 days)</option>
-                            <option value="weekend">Long weekend (Sat–Sun, ≤5 days)</option>
-                            <option value="5">5+ days</option>
-                            <option value="7">1 week (7+ days)</option>
-                            <option value="14">2 weeks (14+ days)</option>
-                        </select>
+            <section id="dateFilters" class="filter-block" aria-labelledby="date-filter-heading" tabindex="-1">
+                <h3 id="date-filter-heading" class="filter-block-title">Dates</h3>
+                <div class="date-range" role="group" aria-label="Date range selection">
+                    <div class="date-input">
+                        <label for="startDate">Start Date</label>
+                        <input type="date" id="startDate" aria-label="Tournament start date from">
+                    </div>
+                    <div class="date-input">
+                        <label for="endDate">End Date</label>
+                        <input type="date" id="endDate" aria-label="Tournament start date until">
                     </div>
                 </div>
+                <div class="date-presets" role="group" aria-label="Date range presets">
+                    <span class="date-presets-label">Quick:</span>
+                    <button type="button" class="date-preset-btn" data-preset="month">Next Month</button>
+                    <button type="button" class="date-preset-btn" data-preset="3months">3 Months</button>
+                    <button type="button" class="date-preset-btn" data-preset="6months">6 Months</button>
+                    <button type="button" class="date-preset-btn" data-preset="year">12 Months</button>
+                </div>
+            </section>
 
-                <div class="country-filter-section">
-                    <div class="country-filter-header">
-                        <span class="country-filter-label">Country</span>
-                        <div class="country-filter-header-right">
-                            <span id="countryFilterSummary" class="country-filter-summary">All</span>
-                            <button type="button" id="clearCountriesBtn" class="clear-countries-btn" aria-label="Clear all country filters" hidden>Clear</button>
-                        </div>
-                    </div>
-                    <span id="country-scroll-hint" class="sr-only">Scrollable list — use arrow keys or scroll to see all countries</span>
-                    <label for="countrySearch" class="sr-only">Type to filter the country list</label>
-                    <input type="search" id="countrySearch" class="country-search-input" placeholder="Type to filter countries…">
-                    <p id="noCountriesMessage" class="no-countries-message" hidden>No countries match your other filters.</p>
-                    <div id="countryList" class="country-checkbox-list" role="group" aria-label="Filter by country" aria-describedby="country-scroll-hint">
-                        <label class="country-group-label"><input type="checkbox" class="country-group-toggle" aria-label="Select all Mediterranean countries"> Mediterranean</label>
-                        <div class="filter-grid">
-                            <div class="country-item filter-group" data-country="ALB"><label><input type="checkbox" name="countryFilter" value="ALB"><span class="checkbox-label">Albania</span></label></div>
-                            <div class="country-item filter-group" data-country="CRO"><label><input type="checkbox" name="countryFilter" value="CRO"><span class="checkbox-label">Croatia</span></label></div>
-                            <div class="country-item filter-group" data-country="CYP"><label><input type="checkbox" name="countryFilter" value="CYP"><span class="checkbox-label">Cyprus</span></label></div>
-                            <div class="country-item filter-group" data-country="FRA"><label><input type="checkbox" name="countryFilter" value="FRA"><span class="checkbox-label">France</span></label></div>
-                            <div class="country-item filter-group" data-country="GIB"><label><input type="checkbox" name="countryFilter" value="GIB"><span class="checkbox-label">Gibraltar</span></label></div>
-                            <div class="country-item filter-group" data-country="GRE"><label><input type="checkbox" name="countryFilter" value="GRE"><span class="checkbox-label">Greece</span></label></div>
-                            <div class="country-item filter-group" data-country="ITA"><label><input type="checkbox" name="countryFilter" value="ITA"><span class="checkbox-label">Italy</span></label></div>
-                            <div class="country-item filter-group" data-country="MLT"><label><input type="checkbox" name="countryFilter" value="MLT"><span class="checkbox-label">Malta</span></label></div>
-                            <div class="country-item filter-group" data-country="MNC"><label><input type="checkbox" name="countryFilter" value="MNC"><span class="checkbox-label">Monaco</span></label></div>
-                            <div class="country-item filter-group" data-country="MNE"><label><input type="checkbox" name="countryFilter" value="MNE"><span class="checkbox-label">Montenegro</span></label></div>
-                            <div class="country-item filter-group" data-country="SMR"><label><input type="checkbox" name="countryFilter" value="SMR"><span class="checkbox-label">San Marino</span></label></div>
-                            <div class="country-item filter-group" data-country="SLO"><label><input type="checkbox" name="countryFilter" value="SLO"><span class="checkbox-label">Slovenia</span></label></div>
-                            <div class="country-item filter-group" data-country="ESP"><label><input type="checkbox" name="countryFilter" value="ESP"><span class="checkbox-label">Spain</span></label></div>
-                            <div class="country-item filter-group" data-country="TUR"><label><input type="checkbox" name="countryFilter" value="TUR"><span class="checkbox-label">Turkey</span></label></div>
-                        </div>
-
-                        <label class="country-group-label"><input type="checkbox" class="country-group-toggle" aria-label="Select all Atlantic (Spain, Portugal &amp; France) countries"> Atlantic (Spain, Portugal &amp; France)</label>
-                        <div class="filter-grid">
-                            <div class="country-item filter-group" data-country="FRA"><label><input type="checkbox" name="countryFilter" value="FRA"><span class="checkbox-label">France</span></label></div>
-                            <div class="country-item filter-group" data-country="POR"><label><input type="checkbox" name="countryFilter" value="POR"><span class="checkbox-label">Portugal</span></label></div>
-                            <div class="country-item filter-group" data-country="ESP"><label><input type="checkbox" name="countryFilter" value="ESP"><span class="checkbox-label">Spain</span></label></div>
-                        </div>
-
-                        <label class="country-group-label"><input type="checkbox" class="country-group-toggle" aria-label="Select all Western Europe countries"> Western Europe</label>
-                        <div class="filter-grid">
-                            <div class="country-item filter-group" data-country="AND"><label><input type="checkbox" name="countryFilter" value="AND"><span class="checkbox-label">Andorra</span></label></div>
-                            <div class="country-item filter-group" data-country="BEL"><label><input type="checkbox" name="countryFilter" value="BEL"><span class="checkbox-label">Belgium</span></label></div>
-                            <div class="country-item filter-group" data-country="FRA"><label><input type="checkbox" name="countryFilter" value="FRA"><span class="checkbox-label">France</span></label></div>
-                            <div class="country-item filter-group" data-country="LIE"><label><input type="checkbox" name="countryFilter" value="LIE"><span class="checkbox-label">Liechtenstein</span></label></div>
-                            <div class="country-item filter-group" data-country="LUX"><label><input type="checkbox" name="countryFilter" value="LUX"><span class="checkbox-label">Luxembourg</span></label></div>
-                            <div class="country-item filter-group" data-country="NED"><label><input type="checkbox" name="countryFilter" value="NED"><span class="checkbox-label">Netherlands</span></label></div>
-                            <div class="country-item filter-group" data-country="SUI"><label><input type="checkbox" name="countryFilter" value="SUI"><span class="checkbox-label">Switzerland</span></label></div>
-                        </div>
-
-                        <label class="country-group-label"><input type="checkbox" class="country-group-toggle" aria-label="Select all Central Europe countries"> Central Europe</label>
-                        <div class="filter-grid">
-                            <div class="country-item filter-group" data-country="AUT"><label><input type="checkbox" name="countryFilter" value="AUT"><span class="checkbox-label">Austria</span></label></div>
-                            <div class="country-item filter-group" data-country="CZE"><label><input type="checkbox" name="countryFilter" value="CZE"><span class="checkbox-label">Czech Republic</span></label></div>
-                            <div class="country-item filter-group" data-country="GER"><label><input type="checkbox" name="countryFilter" value="GER"><span class="checkbox-label">Germany</span></label></div>
-                            <div class="country-item filter-group" data-country="HUN"><label><input type="checkbox" name="countryFilter" value="HUN"><span class="checkbox-label">Hungary</span></label></div>
-                            <div class="country-item filter-group" data-country="POL"><label><input type="checkbox" name="countryFilter" value="POL"><span class="checkbox-label">Poland</span></label></div>
-                            <div class="country-item filter-group" data-country="SVK"><label><input type="checkbox" name="countryFilter" value="SVK"><span class="checkbox-label">Slovakia</span></label></div>
-                        </div>
-
-                        <label class="country-group-label"><input type="checkbox" class="country-group-toggle" aria-label="Select all Balkans countries"> Balkans</label>
-                        <div class="filter-grid">
-                            <div class="country-item filter-group" data-country="BIH"><label><input type="checkbox" name="countryFilter" value="BIH"><span class="checkbox-label">Bosnia &amp; Herzegovina</span></label></div>
-                            <div class="country-item filter-group" data-country="BUL"><label><input type="checkbox" name="countryFilter" value="BUL"><span class="checkbox-label">Bulgaria</span></label></div>
-                            <div class="country-item filter-group" data-country="KOS"><label><input type="checkbox" name="countryFilter" value="KOS"><span class="checkbox-label">Kosovo</span></label></div>
-                            <div class="country-item filter-group" data-country="MKD"><label><input type="checkbox" name="countryFilter" value="MKD"><span class="checkbox-label">North Macedonia</span></label></div>
-                            <div class="country-item filter-group" data-country="ROU"><label><input type="checkbox" name="countryFilter" value="ROU"><span class="checkbox-label">Romania</span></label></div>
-                            <div class="country-item filter-group" data-country="SRB"><label><input type="checkbox" name="countryFilter" value="SRB"><span class="checkbox-label">Serbia</span></label></div>
-                        </div>
-
-                        <label class="country-group-label"><input type="checkbox" class="country-group-toggle" aria-label="Select all Eastern Europe &amp; Caucasus countries"> Eastern Europe &amp; Caucasus</label>
-                        <div class="filter-grid">
-                            <div class="country-item filter-group" data-country="ARM"><label><input type="checkbox" name="countryFilter" value="ARM"><span class="checkbox-label">Armenia</span></label></div>
-                            <div class="country-item filter-group" data-country="AZE"><label><input type="checkbox" name="countryFilter" value="AZE"><span class="checkbox-label">Azerbaijan</span></label></div>
-                            <div class="country-item filter-group" data-country="GEO"><label><input type="checkbox" name="countryFilter" value="GEO"><span class="checkbox-label">Georgia</span></label></div>
-                            <div class="country-item filter-group" data-country="MDA"><label><input type="checkbox" name="countryFilter" value="MDA"><span class="checkbox-label">Moldova</span></label></div>
-                            <div class="country-item filter-group" data-country="UKR"><label><input type="checkbox" name="countryFilter" value="UKR"><span class="checkbox-label">Ukraine</span></label></div>
-                        </div>
-
-                        <label class="country-group-label"><input type="checkbox" class="country-group-toggle" aria-label="Select all Black Sea &amp; Caspian countries"> Black Sea &amp; Caspian</label>
-                        <div class="filter-grid">
-                            <div class="country-item filter-group" data-country="AZE"><label><input type="checkbox" name="countryFilter" value="AZE"><span class="checkbox-label">Azerbaijan</span></label></div>
-                            <div class="country-item filter-group" data-country="BUL"><label><input type="checkbox" name="countryFilter" value="BUL"><span class="checkbox-label">Bulgaria</span></label></div>
-                            <div class="country-item filter-group" data-country="GEO"><label><input type="checkbox" name="countryFilter" value="GEO"><span class="checkbox-label">Georgia</span></label></div>
-                            <div class="country-item filter-group" data-country="ROU"><label><input type="checkbox" name="countryFilter" value="ROU"><span class="checkbox-label">Romania</span></label></div>
-                            <div class="country-item filter-group" data-country="TUR"><label><input type="checkbox" name="countryFilter" value="TUR"><span class="checkbox-label">Turkey</span></label></div>
-                            <div class="country-item filter-group" data-country="UKR"><label><input type="checkbox" name="countryFilter" value="UKR"><span class="checkbox-label">Ukraine</span></label></div>
-                        </div>
-
-                        <label class="country-group-label"><input type="checkbox" class="country-group-toggle" aria-label="Select all Nordic &amp; Baltic countries"> Nordic &amp; Baltic</label>
-                        <div class="filter-grid">
-                            <div class="country-item filter-group" data-country="DEN"><label><input type="checkbox" name="countryFilter" value="DEN"><span class="checkbox-label">Denmark</span></label></div>
-                            <div class="country-item filter-group" data-country="EST"><label><input type="checkbox" name="countryFilter" value="EST"><span class="checkbox-label">Estonia</span></label></div>
-                            <div class="country-item filter-group" data-country="FAI"><label><input type="checkbox" name="countryFilter" value="FAI"><span class="checkbox-label">Faroe Islands</span></label></div>
-                            <div class="country-item filter-group" data-country="FIN"><label><input type="checkbox" name="countryFilter" value="FIN"><span class="checkbox-label">Finland</span></label></div>
-                            <div class="country-item filter-group" data-country="ISL"><label><input type="checkbox" name="countryFilter" value="ISL"><span class="checkbox-label">Iceland</span></label></div>
-                            <div class="country-item filter-group" data-country="LAT"><label><input type="checkbox" name="countryFilter" value="LAT"><span class="checkbox-label">Latvia</span></label></div>
-                            <div class="country-item filter-group" data-country="LTU"><label><input type="checkbox" name="countryFilter" value="LTU"><span class="checkbox-label">Lithuania</span></label></div>
-                            <div class="country-item filter-group" data-country="NOR"><label><input type="checkbox" name="countryFilter" value="NOR"><span class="checkbox-label">Norway</span></label></div>
-                            <div class="country-item filter-group" data-country="SWE"><label><input type="checkbox" name="countryFilter" value="SWE"><span class="checkbox-label">Sweden</span></label></div>
-                        </div>
-
-                        <label class="country-group-label"><input type="checkbox" class="country-group-toggle" aria-label="Select all British Isles countries"> British Isles</label>
-                        <div class="filter-grid">
-                            <div class="country-item filter-group" data-country="ENG"><label><input type="checkbox" name="countryFilter" value="ENG"><span class="checkbox-label">England</span></label></div>
-                            <div class="country-item filter-group" data-country="GBR"><label><input type="checkbox" name="countryFilter" value="GBR"><span class="checkbox-label">Great Britain</span></label></div>
-                            <div class="country-item filter-group" data-country="GCI"><label><input type="checkbox" name="countryFilter" value="GCI"><span class="checkbox-label">Guernsey</span></label></div>
-                            <div class="country-item filter-group" data-country="IRL"><label><input type="checkbox" name="countryFilter" value="IRL"><span class="checkbox-label">Ireland</span></label></div>
-                            <div class="country-item filter-group" data-country="IOM"><label><input type="checkbox" name="countryFilter" value="IOM"><span class="checkbox-label">Isle of Man</span></label></div>
-                            <div class="country-item filter-group" data-country="JCI"><label><input type="checkbox" name="countryFilter" value="JCI"><span class="checkbox-label">Jersey</span></label></div>
-                            <div class="country-item filter-group" data-country="SCO"><label><input type="checkbox" name="countryFilter" value="SCO"><span class="checkbox-label">Scotland</span></label></div>
-                            <div class="country-item filter-group" data-country="WLS"><label><input type="checkbox" name="countryFilter" value="WLS"><span class="checkbox-label">Wales</span></label></div>
-                        </div>
+            <section id="countryFilters" class="country-filter-section filter-block" aria-labelledby="country-filter-heading" tabindex="-1">
+                <div class="country-filter-header">
+                    <h3 id="country-filter-heading" class="filter-block-title country-filter-label">Country</h3>
+                    <div class="country-filter-header-right">
+                        <span id="countryFilterSummary" class="country-filter-summary">All</span>
+                        <button type="button" id="clearCountriesBtn" class="clear-countries-btn" aria-label="Clear all country filters" hidden>Clear</button>
                     </div>
                 </div>
+                <span id="country-scroll-hint" class="sr-only">Scrollable list — use arrow keys or scroll to see all countries</span>
+                <label for="countrySearch" class="sr-only">Type to filter the country list</label>
+                <input type="search" id="countrySearch" class="country-search-input" placeholder="Type to filter countries…">
+                <p id="noCountriesMessage" class="no-countries-message" hidden>No countries match your other filters.</p>
+                <div id="countryList" class="country-checkbox-list" role="group" aria-label="Filter by country" aria-describedby="country-scroll-hint">
+                    <label class="country-group-label"><input type="checkbox" class="country-group-toggle" aria-label="Select all Mediterranean countries"> Mediterranean countries</label>
+                    <div class="filter-grid">
+                        <div class="country-item filter-group" data-country="ALB"><label><input type="checkbox" name="countryFilter" value="ALB"><span class="checkbox-label">Albania</span></label></div>
+                        <div class="country-item filter-group" data-country="CRO"><label><input type="checkbox" name="countryFilter" value="CRO"><span class="checkbox-label">Croatia</span></label></div>
+                        <div class="country-item filter-group" data-country="CYP"><label><input type="checkbox" name="countryFilter" value="CYP"><span class="checkbox-label">Cyprus</span></label></div>
+                        <div class="country-item filter-group" data-country="FRA"><label><input type="checkbox" name="countryFilter" value="FRA"><span class="checkbox-label">France</span></label></div>
+                        <div class="country-item filter-group" data-country="GIB"><label><input type="checkbox" name="countryFilter" value="GIB"><span class="checkbox-label">Gibraltar</span></label></div>
+                        <div class="country-item filter-group" data-country="GRE"><label><input type="checkbox" name="countryFilter" value="GRE"><span class="checkbox-label">Greece</span></label></div>
+                        <div class="country-item filter-group" data-country="ITA"><label><input type="checkbox" name="countryFilter" value="ITA"><span class="checkbox-label">Italy</span></label></div>
+                        <div class="country-item filter-group" data-country="MLT"><label><input type="checkbox" name="countryFilter" value="MLT"><span class="checkbox-label">Malta</span></label></div>
+                        <div class="country-item filter-group" data-country="MNC"><label><input type="checkbox" name="countryFilter" value="MNC"><span class="checkbox-label">Monaco</span></label></div>
+                        <div class="country-item filter-group" data-country="MNE"><label><input type="checkbox" name="countryFilter" value="MNE"><span class="checkbox-label">Montenegro</span></label></div>
+                        <div class="country-item filter-group" data-country="SMR"><label><input type="checkbox" name="countryFilter" value="SMR"><span class="checkbox-label">San Marino</span></label></div>
+                        <div class="country-item filter-group" data-country="SLO"><label><input type="checkbox" name="countryFilter" value="SLO"><span class="checkbox-label">Slovenia</span></label></div>
+                        <div class="country-item filter-group" data-country="ESP"><label><input type="checkbox" name="countryFilter" value="ESP"><span class="checkbox-label">Spain</span></label></div>
+                        <div class="country-item filter-group" data-country="TUR"><label><input type="checkbox" name="countryFilter" value="TUR"><span class="checkbox-label">Turkey</span></label></div>
+                    </div>
 
-            <details id="advancedFilters">
-                <summary class="advanced-summary">
-                    More filters
-                    <span id="advancedFilterCount" class="advanced-filter-count" hidden>0</span>
-                </summary>
+                    <label class="country-group-label"><input type="checkbox" class="country-group-toggle" aria-label="Select all Atlantic (Spain, Portugal &amp; France) countries"> Atlantic countries (Spain, Portugal &amp; France)</label>
+                    <div class="filter-grid">
+                        <div class="country-item filter-group" data-country="FRA"><label><input type="checkbox" name="countryFilter" value="FRA"><span class="checkbox-label">France</span></label></div>
+                        <div class="country-item filter-group" data-country="POR"><label><input type="checkbox" name="countryFilter" value="POR"><span class="checkbox-label">Portugal</span></label></div>
+                        <div class="country-item filter-group" data-country="ESP"><label><input type="checkbox" name="countryFilter" value="ESP"><span class="checkbox-label">Spain</span></label></div>
+                    </div>
 
+                    <label class="country-group-label"><input type="checkbox" class="country-group-toggle" aria-label="Select all Western Europe countries"> Western Europe</label>
+                    <div class="filter-grid">
+                        <div class="country-item filter-group" data-country="AND"><label><input type="checkbox" name="countryFilter" value="AND"><span class="checkbox-label">Andorra</span></label></div>
+                        <div class="country-item filter-group" data-country="BEL"><label><input type="checkbox" name="countryFilter" value="BEL"><span class="checkbox-label">Belgium</span></label></div>
+                        <div class="country-item filter-group" data-country="FRA"><label><input type="checkbox" name="countryFilter" value="FRA"><span class="checkbox-label">France</span></label></div>
+                        <div class="country-item filter-group" data-country="LIE"><label><input type="checkbox" name="countryFilter" value="LIE"><span class="checkbox-label">Liechtenstein</span></label></div>
+                        <div class="country-item filter-group" data-country="LUX"><label><input type="checkbox" name="countryFilter" value="LUX"><span class="checkbox-label">Luxembourg</span></label></div>
+                        <div class="country-item filter-group" data-country="NED"><label><input type="checkbox" name="countryFilter" value="NED"><span class="checkbox-label">Netherlands</span></label></div>
+                        <div class="country-item filter-group" data-country="SUI"><label><input type="checkbox" name="countryFilter" value="SUI"><span class="checkbox-label">Switzerland</span></label></div>
+                    </div>
+
+                    <label class="country-group-label"><input type="checkbox" class="country-group-toggle" aria-label="Select all Central Europe countries"> Central Europe</label>
+                    <div class="filter-grid">
+                        <div class="country-item filter-group" data-country="AUT"><label><input type="checkbox" name="countryFilter" value="AUT"><span class="checkbox-label">Austria</span></label></div>
+                        <div class="country-item filter-group" data-country="CZE"><label><input type="checkbox" name="countryFilter" value="CZE"><span class="checkbox-label">Czech Republic</span></label></div>
+                        <div class="country-item filter-group" data-country="GER"><label><input type="checkbox" name="countryFilter" value="GER"><span class="checkbox-label">Germany</span></label></div>
+                        <div class="country-item filter-group" data-country="HUN"><label><input type="checkbox" name="countryFilter" value="HUN"><span class="checkbox-label">Hungary</span></label></div>
+                        <div class="country-item filter-group" data-country="POL"><label><input type="checkbox" name="countryFilter" value="POL"><span class="checkbox-label">Poland</span></label></div>
+                        <div class="country-item filter-group" data-country="SVK"><label><input type="checkbox" name="countryFilter" value="SVK"><span class="checkbox-label">Slovakia</span></label></div>
+                    </div>
+
+                    <label class="country-group-label"><input type="checkbox" class="country-group-toggle" aria-label="Select all Balkans countries"> Balkans</label>
+                    <div class="filter-grid">
+                        <div class="country-item filter-group" data-country="BIH"><label><input type="checkbox" name="countryFilter" value="BIH"><span class="checkbox-label">Bosnia &amp; Herzegovina</span></label></div>
+                        <div class="country-item filter-group" data-country="BUL"><label><input type="checkbox" name="countryFilter" value="BUL"><span class="checkbox-label">Bulgaria</span></label></div>
+                        <div class="country-item filter-group" data-country="KOS"><label><input type="checkbox" name="countryFilter" value="KOS"><span class="checkbox-label">Kosovo</span></label></div>
+                        <div class="country-item filter-group" data-country="MKD"><label><input type="checkbox" name="countryFilter" value="MKD"><span class="checkbox-label">North Macedonia</span></label></div>
+                        <div class="country-item filter-group" data-country="ROU"><label><input type="checkbox" name="countryFilter" value="ROU"><span class="checkbox-label">Romania</span></label></div>
+                        <div class="country-item filter-group" data-country="SRB"><label><input type="checkbox" name="countryFilter" value="SRB"><span class="checkbox-label">Serbia</span></label></div>
+                    </div>
+
+                    <label class="country-group-label"><input type="checkbox" class="country-group-toggle" aria-label="Select all Eastern Europe &amp; Caucasus countries"> Eastern Europe &amp; Caucasus</label>
+                    <div class="filter-grid">
+                        <div class="country-item filter-group" data-country="ARM"><label><input type="checkbox" name="countryFilter" value="ARM"><span class="checkbox-label">Armenia</span></label></div>
+                        <div class="country-item filter-group" data-country="AZE"><label><input type="checkbox" name="countryFilter" value="AZE"><span class="checkbox-label">Azerbaijan</span></label></div>
+                        <div class="country-item filter-group" data-country="GEO"><label><input type="checkbox" name="countryFilter" value="GEO"><span class="checkbox-label">Georgia</span></label></div>
+                        <div class="country-item filter-group" data-country="MDA"><label><input type="checkbox" name="countryFilter" value="MDA"><span class="checkbox-label">Moldova</span></label></div>
+                        <div class="country-item filter-group" data-country="UKR"><label><input type="checkbox" name="countryFilter" value="UKR"><span class="checkbox-label">Ukraine</span></label></div>
+                    </div>
+
+                    <label class="country-group-label"><input type="checkbox" class="country-group-toggle" aria-label="Select all Black Sea &amp; Caspian countries"> Black Sea &amp; Caspian</label>
+                    <div class="filter-grid">
+                        <div class="country-item filter-group" data-country="AZE"><label><input type="checkbox" name="countryFilter" value="AZE"><span class="checkbox-label">Azerbaijan</span></label></div>
+                        <div class="country-item filter-group" data-country="BUL"><label><input type="checkbox" name="countryFilter" value="BUL"><span class="checkbox-label">Bulgaria</span></label></div>
+                        <div class="country-item filter-group" data-country="GEO"><label><input type="checkbox" name="countryFilter" value="GEO"><span class="checkbox-label">Georgia</span></label></div>
+                        <div class="country-item filter-group" data-country="ROU"><label><input type="checkbox" name="countryFilter" value="ROU"><span class="checkbox-label">Romania</span></label></div>
+                        <div class="country-item filter-group" data-country="TUR"><label><input type="checkbox" name="countryFilter" value="TUR"><span class="checkbox-label">Turkey</span></label></div>
+                        <div class="country-item filter-group" data-country="UKR"><label><input type="checkbox" name="countryFilter" value="UKR"><span class="checkbox-label">Ukraine</span></label></div>
+                    </div>
+
+                    <label class="country-group-label"><input type="checkbox" class="country-group-toggle" aria-label="Select all Nordic &amp; Baltic countries"> Nordic &amp; Baltic</label>
+                    <div class="filter-grid">
+                        <div class="country-item filter-group" data-country="DEN"><label><input type="checkbox" name="countryFilter" value="DEN"><span class="checkbox-label">Denmark</span></label></div>
+                        <div class="country-item filter-group" data-country="EST"><label><input type="checkbox" name="countryFilter" value="EST"><span class="checkbox-label">Estonia</span></label></div>
+                        <div class="country-item filter-group" data-country="FAI"><label><input type="checkbox" name="countryFilter" value="FAI"><span class="checkbox-label">Faroe Islands</span></label></div>
+                        <div class="country-item filter-group" data-country="FIN"><label><input type="checkbox" name="countryFilter" value="FIN"><span class="checkbox-label">Finland</span></label></div>
+                        <div class="country-item filter-group" data-country="ISL"><label><input type="checkbox" name="countryFilter" value="ISL"><span class="checkbox-label">Iceland</span></label></div>
+                        <div class="country-item filter-group" data-country="LAT"><label><input type="checkbox" name="countryFilter" value="LAT"><span class="checkbox-label">Latvia</span></label></div>
+                        <div class="country-item filter-group" data-country="LTU"><label><input type="checkbox" name="countryFilter" value="LTU"><span class="checkbox-label">Lithuania</span></label></div>
+                        <div class="country-item filter-group" data-country="NOR"><label><input type="checkbox" name="countryFilter" value="NOR"><span class="checkbox-label">Norway</span></label></div>
+                        <div class="country-item filter-group" data-country="SWE"><label><input type="checkbox" name="countryFilter" value="SWE"><span class="checkbox-label">Sweden</span></label></div>
+                    </div>
+
+                    <label class="country-group-label"><input type="checkbox" class="country-group-toggle" aria-label="Select all British Isles countries"> British Isles</label>
+                    <div class="filter-grid">
+                        <div class="country-item filter-group" data-country="ENG"><label><input type="checkbox" name="countryFilter" value="ENG"><span class="checkbox-label">England</span></label></div>
+                        <div class="country-item filter-group" data-country="GBR"><label><input type="checkbox" name="countryFilter" value="GBR"><span class="checkbox-label">Great Britain</span></label></div>
+                        <div class="country-item filter-group" data-country="GCI"><label><input type="checkbox" name="countryFilter" value="GCI"><span class="checkbox-label">Guernsey</span></label></div>
+                        <div class="country-item filter-group" data-country="IRL"><label><input type="checkbox" name="countryFilter" value="IRL"><span class="checkbox-label">Ireland</span></label></div>
+                        <div class="country-item filter-group" data-country="IOM"><label><input type="checkbox" name="countryFilter" value="IOM"><span class="checkbox-label">Isle of Man</span></label></div>
+                        <div class="country-item filter-group" data-country="JCI"><label><input type="checkbox" name="countryFilter" value="JCI"><span class="checkbox-label">Jersey</span></label></div>
+                        <div class="country-item filter-group" data-country="SCO"><label><input type="checkbox" name="countryFilter" value="SCO"><span class="checkbox-label">Scotland</span></label></div>
+                        <div class="country-item filter-group" data-country="WLS"><label><input type="checkbox" name="countryFilter" value="WLS"><span class="checkbox-label">Wales</span></label></div>
+                    </div>
+                </div>
+            </section>
+
+            <details id="advancedFilters" class="eligibility-filters" tabindex="-1" open>
+                <summary class="advanced-summary">Who can play <span id="advancedFilterCount" class="advanced-filter-count" hidden>0</span></summary>
+                <div class="filter-grid" role="group" aria-label="Eligibility exclusions">
+                    <div class="filter-group"><label><input type="checkbox" id="excludeWomen"><span class="checkbox-label">Exclude women-only</span></label></div>
+                    <div class="filter-group"><label><input type="checkbox" id="excludeSeniors"><span class="checkbox-label">Exclude senior-only</span></label></div>
+                </div>
                 <div class="filter-grid">
                     <div class="filter-group">
                         <label>
@@ -364,7 +360,7 @@
                     </div>
                 </div>
 
-                <h3 id="age-group-heading" class="filter-section-title">Age Group</h3>
+                <h3 id="age-group-heading" class="filter-section-title">Age and rating sections</h3>
                 <div class="filter-grid" role="group" aria-labelledby="age-group-heading">
                     <div class="filter-group">
                         <label>
@@ -383,7 +379,7 @@
                     </div>
 
                     <div class="filter-group">
-                        <label for="ratingCategory">Rating ceiling</label>
+                        <label for="ratingCategory">Rating sections</label>
                         <select id="ratingCategory" aria-label="Filter by rating ceiling" aria-describedby="rating-cat-desc">
                             <option value="">Any rating class</option>
                             <option value="U1200">Under 1200 rating</option>
@@ -401,7 +397,7 @@
                             <option value="U2250">Under 2250 rating</option>
                             <option value="U2400">Under 2400 rating</option>
                         </select>
-                        <span id="rating-cat-desc" class="sr-only">Match the exact published rating ceiling, not your personal rating</span>
+                        <span id="rating-cat-desc" class="sr-only">Show sections with the selected published rating ceiling.</span>
                     </div>
 
                     <div class="filter-group">
@@ -431,6 +427,23 @@
 
             </details>
 
+            <section class="filter-block" aria-labelledby="duration-filter-heading">
+                <h3 id="duration-filter-heading" class="filter-block-title">Duration</h3>
+                <div class="filter-grid">
+                    <div class="filter-group">
+                        <label for="minDays">Minimum length</label>
+                        <select id="minDays" aria-label="Minimum tournament duration">
+                            <option value="0">Any duration</option>
+                            <option value="just-weekend">Weekend only (Sat/Sun, ≤2 days)</option>
+                            <option value="weekend">Long weekend (Sat–Sun, ≤5 days)</option>
+                            <option value="5">5+ days</option>
+                            <option value="7">1 week (7+ days)</option>
+                            <option value="14">2 weeks (14+ days)</option>
+                        </select>
+                    </div>
+                </div>
+            </section>
+
             <!-- Filtering is live, so there's no Search button. Below 1024px the
                  filters sit above the results; this jumps down to them and
                  carries the live match count (hidden on the desktop sidebar). -->
@@ -443,7 +456,7 @@
         <!-- Phones: the mode switch and active-filter chips are moved here from
              the filters card, which becomes a bottom sheet (FilterSheet.ts) -->
         <div id="mobileQuickFilters" class="mobile-quick-filters" hidden></div>
-        <fieldset class="time-control-toolbar" aria-describedby="tempoHint">
+        <fieldset class="time-control-toolbar filter-tempo" aria-describedby="tempoHint">
             <legend>Time control</legend>
             <div class="tempo-options">
                 <button type="button" id="allTimeControls" aria-pressed="true">All tempos</button>
@@ -454,7 +467,7 @@
             <p id="tempoHint" class="tempo-hint" aria-live="polite">Choose one or more. Clocks show minutes + seconds per move.</p>
         </fieldset>
 
-        <details class="featured-suggestion" open hidden><summary>Seaside suggestion · independent of your filters</summary><div id="featuredTournament" style="display: none;" aria-live="polite"></div></details>
+        <details class="featured-suggestion" hidden><summary>Seaside suggestion</summary><div id="featuredTournament" style="display: none;" aria-live="polite"></div></details>
 
         <div id="loading" class="loading" style="display: none;" role="status" aria-live="polite" aria-busy="true">
             <div class="spinner" aria-hidden="true"></div>
@@ -568,7 +581,7 @@
             <div class="help-modal-body">
                 <div class="help-section">
                     <h3>What is this?</h3>
-                    <p>MedTourney is a search tool for European chess tournaments, with a focus on Mediterranean seaside locations and senior-friendly events. Listings cover the next 6 months and are refreshed regularly.</p>
+                    <p>MedTourney is a search tool for European chess tournaments, with a focus on Mediterranean seaside locations and senior-friendly events. Listings default to the next 6 months and are refreshed regularly. Use the 12 Months preset to see announced events further ahead.</p>
                 </div>
 
                 <div class="help-section">
@@ -594,7 +607,7 @@
 
                 <div class="help-section">
                     <h3>Featured card</h3>
-                    <p>When a seaside tournament you could plan a trip around starts within 30 days (an Open event of 5–16 days, not a club league, team or youth event), it appears highlighted in amber above the results — independently of your active filters. Beachfront venues are preferred.</p>
+                    <p>In Seaside mode, an eligible seaside tournament starting within 30 days can appear above the results when it matches your filters. The suggestion highlights Open events of 5–16 days; club leagues, team and youth events are excluded and beachfront venues are preferred.</p>
                 </div>
 
                 <div class="help-section">

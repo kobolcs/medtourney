@@ -369,6 +369,7 @@ header h1 {
 /* ─────────────────────────────────────────
    FILTERS PANEL
 ────────────────────────────────────────── */
+.filters-card.collapsed .eligibility-filters,
 .filters-card.collapsed .filter-grid,
 .filters-card.collapsed .filter-section-title,
 .filters-card.collapsed .date-range,
@@ -1442,37 +1443,39 @@ body.dark-theme .error-message.success-type {
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  width: 56px;
+  width: 4.75rem;
+  min-width: max-content;
   min-height: 52px;
   height: max-content;
-  padding: var(--sp-2) 2px;
+  padding: var(--sp-2) .25rem;
   border-radius: var(--r-md);
   background: var(--mist-light);
   color: var(--text);
-}
-
-.tournament-date-badge-day {
-  font-family: 'Spectral', Georgia, serif;
-  font-size: var(--text-lg);
-  font-weight: 700;
-  line-height: 1.1;
-}
-
-.tournament-date-badge-month {
   font-size: var(--text-xs);
+  line-height: 1.2;
+  letter-spacing: .02em;
+  font-variant-numeric: tabular-nums;
+}
+
+.tournament-date-badge-start,
+.tournament-date-badge-end,
+.tournament-date-badge-year {
+  white-space: nowrap;
+}
+
+.tournament-date-badge-start {
   font-weight: 700;
+}
+
+.tournament-date-badge-month,
+.tournament-date-badge-end {
   text-transform: uppercase;
-  letter-spacing: .04em;
 }
 
 .tournament-date-badge-end,
 .tournament-date-badge-year {
   margin-top: 2px;
-  font-size: var(--text-xs);
   font-weight: 600;
-  line-height: 1.2;
-  white-space: nowrap;
-  opacity: .8;
 }
 
 .tournament-body {
@@ -3366,5 +3369,127 @@ body.dark-theme .map-cluster {
 
   .results-controls .search-within {
     flex: 1 1 100%;
+  }
+}
+
+
+/* Distinct groups help players scan eligibility without reading every label. */
+.eligibility-filters {
+  margin-block: var(--sp-5);
+  padding: var(--sp-4);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--surface-2);
+}
+.eligibility-filters .filter-section-title { margin-top: var(--sp-4); }
+.chess-results-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: var(--sp-3);
+  color: var(--sea);
+  text-decoration: underline;
+  font-weight: 600;
+}
+.chess-results-link:focus-visible { outline: 2px solid var(--sea); outline-offset: 2px; }
+
+/* Search controls that are easy to scan in the sidebar and the phone sheet. */
+.filter-shortcuts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  margin-block: 0 var(--sp-4);
+}
+
+.filter-shortcuts a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: var(--sp-2);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  color: var(--sea);
+  background: var(--surface-2);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.filter-shortcuts a:hover {
+  text-decoration: underline;
+}
+
+.filter-shortcuts a:focus-visible,
+.filter-block:focus-visible,
+.eligibility-filters:focus-visible {
+  outline: 2px solid var(--sea);
+  outline-offset: 2px;
+}
+
+.filter-block {
+  margin-bottom: var(--sp-4);
+  padding: var(--sp-3);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  scroll-margin-block: var(--sp-3);
+}
+
+.filter-block-title {
+  color: var(--text);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  margin: 0 0 var(--sp-2);
+}
+
+.country-filter-header .filter-block-title {
+  margin: 0;
+}
+
+.filter-block .date-range {
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--sp-3);
+}
+
+.filter-block .date-presets,
+.filter-block .filter-grid:last-child,
+.eligibility-filters .filter-grid:last-child {
+  margin-bottom: 0;
+}
+
+.filter-primary .sea-picker:not([hidden]) {
+  margin-bottom: var(--sp-4);
+  padding: 0 var(--sp-3) var(--sp-2);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+}
+
+.filter-primary .sea-picker > legend {
+  margin: 0 0 var(--sp-1);
+  padding-inline: var(--sp-1);
+}
+
+.filter-section-note {
+  margin: 0 0 var(--sp-2);
+  color: var(--label);
+  font-size: var(--text-xs);
+}
+
+.time-control-toolbar.filter-tempo {
+  border-inline-start: 3px solid var(--sea);
+}
+
+.time-control-toolbar.filter-tempo > legend {
+  font-weight: 700;
+}
+
+.filters-card.collapsed .filter-block,
+.filters-card.collapsed .filter-shortcuts,
+.filters-card.collapsed .sea-picker {
+  display: none;
+}
+
+@media (min-width: 375px) and (max-width: 1023px) {
+  .filter-block .date-range {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
