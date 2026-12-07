@@ -43,27 +43,27 @@ export abstract class CardPart extends UIState {
         return `${dateFrom.toLocaleDateString('en-GB', opts)}–${to.toLocaleDateString('en-GB', opts)}`;
     }
 
-    /**
-     * The card's left-hand date badge: day, 3-letter month, an end line for
-     * multi-day events ("→ 27", or "→ 6 Nov" across months) and the year
-     * when it isn't this year (list sorts other than date have no month
-     * headers to show it). It is the card's only visible date.
-     */
+    /** Compact visible date; the accessible label spells out the full range. */
     protected formatDateBadge(date: Date, dateTo?: string): { day: string; month: string; end: string; year: string } {
         const month3 = (d: Date): string =>
             // en-GB renders September as "Sept" (4 chars) - slice to a consistent 3.
             d.toLocaleDateString('en-GB', { month: 'short', timeZone: 'UTC' }).slice(0, 3);
-        const day = date.toLocaleDateString('en-GB', { day: 'numeric', timeZone: 'UTC' });
+        const fromYear = date.getUTCFullYear();
+        let year = fromYear !== new Date().getUTCFullYear() ? String(fromYear) : '';
+        let day = String(date.getUTCDate());
         const month = month3(date);
-
         let end = '';
+
         const to = dateTo ? new Date(dateTo) : null;
-        if (to && !isNaN(to.getTime()) && to.getTime() > date.getTime()) {
-            const toDay = to.toLocaleDateString('en-GB', { day: 'numeric', timeZone: 'UTC' });
-            const sameMonth = to.getUTCMonth() === date.getUTCMonth() && to.getUTCFullYear() === date.getUTCFullYear();
-            end = sameMonth ? `→ ${toDay}` : `→ ${toDay} ${month3(to)}`;
+        if (to && to.getTime() > date.getTime()) {
+            const toYear = to.getUTCFullYear();
+            if (fromYear === toYear && date.getUTCMonth() === to.getUTCMonth()) {
+                day = `${day}–${to.getUTCDate()}`;
+            } else {
+                end = `– ${to.getUTCDate()} ${month3(to)}`;
+                if (fromYear !== toYear) year = `${fromYear}–${toYear}`;
+            }
         }
-        const year = date.getUTCFullYear() !== new Date().getUTCFullYear() ? String(date.getUTCFullYear()) : '';
         return { day, month, end, year };
     }
 
@@ -124,7 +124,10 @@ export abstract class CardPart extends UIState {
         const container = document.getElementById('featuredTournament');
         if (!container) return;
         const suggestion = container.closest<HTMLElement>('.featured-suggestion');
-        if (suggestion) suggestion.hidden = !tournament;
+        if (suggestion) {
+            suggestion.hidden = !tournament;
+            if (!tournament) suggestion.removeAttribute('open');
+        }
 
         if (!tournament) {
             container.style.display = 'none';
@@ -207,8 +210,9 @@ export abstract class CardPart extends UIState {
         card.innerHTML = `
             <div class="tournament-date-badge" title="${escapeHTML(dateStr)}">
                 <span class="sr-only">${escapeHTML(dateStr)}</span>
-                <span class="tournament-date-badge-day" aria-hidden="true">${day}</span>
-                <span class="tournament-date-badge-month" aria-hidden="true">${month}</span>
+                <span class="tournament-date-badge-start" aria-hidden="true">
+                    <span class="tournament-date-badge-day">${day}</span> <span class="tournament-date-badge-month">${month}</span>
+                </span>
                 ${end ? `<span class="tournament-date-badge-end" aria-hidden="true">${escapeHTML(end)}</span>` : ''}
                 ${year ? `<span class="tournament-date-badge-year" aria-hidden="true">${year}</span>` : ''}
             </div>
@@ -243,6 +247,8 @@ export abstract class CardPart extends UIState {
                 ${tournamentFormatHTML(tournament)}
                 ${travelTagsHTML}
                 <div class="tournament-actions">
+                    <a class="chess-results-link" href="${escapeHTML(tournament.url)}" target="_blank" rel="noopener noreferrer"
+                       aria-label="Chess-Results for ${escapeHTML(tournament.name)} (opens in a new tab)">Chess-Results ↗</a>
                     <button class="calendar-export-btn" aria-haspopup="menu" aria-expanded="false"
                             data-tournament-url="${escapeHTML(tournament.url)}"
                             aria-label="Add ${escapeHTML(tournament.name)} to calendar">

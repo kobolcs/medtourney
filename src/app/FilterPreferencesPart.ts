@@ -53,6 +53,12 @@ export abstract class FilterPreferencesPart extends DataFreshnessPart {
         if (preferences.seniorCategory !== undefined && filterElements.seniorCategory) {
             filterElements.seniorCategory.checked = preferences.seniorCategory;
         }
+        if (preferences.excludeWomen !== undefined && filterElements.excludeWomen) {
+            filterElements.excludeWomen.checked = preferences.excludeWomen;
+        }
+        if (preferences.excludeSeniors !== undefined && filterElements.excludeSeniors) {
+            filterElements.excludeSeniors.checked = preferences.excludeSeniors;
+        }
         if (preferences.womenOnly !== undefined && filterElements.womenOnly) {
             filterElements.womenOnly.checked = preferences.womenOnly;
         }
@@ -80,6 +86,14 @@ export abstract class FilterPreferencesPart extends DataFreshnessPart {
         }
         if (preferences.seniorS60 !== undefined && filterElements.seniorS60) {
             filterElements.seniorS60.checked = preferences.seniorS60;
+        }
+        // Shared links and older saved filters may contain contradictory flags.
+        if (filterElements.womenOnly?.checked && filterElements.excludeWomen) {
+            filterElements.excludeWomen.checked = false;
+        }
+        if ((filterElements.seniorCategory?.checked || filterElements.seniorS60?.checked)
+            && filterElements.excludeSeniors) {
+            filterElements.excludeSeniors.checked = false;
         }
         if (preferences.youthCategory !== undefined && filterElements.youthCategory) {
             filterElements.youthCategory.value = preferences.youthCategory;

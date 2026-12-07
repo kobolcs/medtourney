@@ -48,23 +48,21 @@ class TestScraperOptimization:
         # Check for DATE_RANGE_MONTHS variable
         assert "${DATE_RANGE_MONTHS}" in content, "DATE_RANGE_MONTHS variable should exist"
 
-    def test_date_range_set_to_6_months(self):
-        """Test that date range is configured for 6 months"""
+    def test_date_range_set_to_12_months(self):
+        """Test that date range is configured for 12 months"""
         robot_file = self.get_robot_file_path()
         content = robot_file.read_text()
 
-        # Check for 6 month configuration
-        assert "${DATE_RANGE_MONTHS}    6" in content, "DATE_RANGE_MONTHS should be 6"
+        # Check the annual planning horizon
+        assert "${DATE_RANGE_MONTHS}    12" in content, "DATE_RANGE_MONTHS should be 12"
 
     def test_date_calculation_uses_variable(self):
         """Test that date calculation uses DATE_RANGE_MONTHS variable"""
         robot_file = self.get_robot_file_path()
         content = robot_file.read_text()
 
-        # Check that date calculation uses the variable
-        assert "${DATE_RANGE_MONTHS} * 30" in content or \
-               "${DATE_RANGE_MONTHS}*30" in content, \
-               "Date calculation should use DATE_RANGE_MONTHS variable"
+        assert "${DATE_RANGE_MONTHS} * 365.25 / 12" in content
+        assert "Add Time To Date    ${today_iso}    ${forward_days} days" in content
 
     def test_old_90_days_removed(self):
         """Test that old hardcoded 90 days was removed"""
@@ -74,12 +72,10 @@ class TestScraperOptimization:
         # Old version had "90 days" hardcoded
         assert "90 days" not in content, "Old hardcoded 90 days should be removed"
 
-    def test_date_range_calculation_accuracy(self):
-        """Test that 6 months * 30 days = 180 days is correct calculation"""
-        # This is a unit test of the calculation logic
-        months = 6
-        days = months * 30
-        assert days == 180, "6 months should equal 180 days"
+    def test_annual_forward_horizon_preserves_existing_lookback(self):
+        content = self.get_robot_file_path().read_text()
+        assert "${DATE_LOOKBACK_DAYS}    180" in content
+        assert "Subtract Time From Date    ${today_iso}    ${DATE_LOOKBACK_DAYS} days" in content
 
     def test_logging_includes_month_info(self):
         """Test that logging shows the number of months"""
@@ -164,21 +160,9 @@ class TestScraperOptimization:
         # Check for updated Fill Search Form
         assert "Fill Search Form" in content, "Fill Search Form keyword should exist"
 
-        # Check for dynamic calculation
-        pattern = r"\$\{days\}\s*=\s*Evaluate\s+\$\{DATE_RANGE_MONTHS\}\s*\*\s*30"
-        assert re.search(pattern, content), \
-               "Should calculate days from DATE_RANGE_MONTHS"
-
-    def test_configuration_scalability(self):
-        """Test that configuration can easily scale to different ranges"""
-        # Test that changing DATE_RANGE_MONTHS would automatically adjust
-        # This validates the design decision to use a variable
-
-        test_ranges = [3, 6, 9, 12]
-        for months in test_ranges:
-            expected_days = months * 30
-            assert expected_days > 0, f"Range of {months} months should be valid"
-            assert expected_days <= 365, "Range should be reasonable (<= 1 year)"
+        # The forward window covers leap years, without doubling past results.
+        pattern = r"\$\{forward_days\}\s*=\s*Evaluate\s+math\.ceil\(\$\{DATE_RANGE_MONTHS\} \* 365\.25 / 12\)"
+        assert re.search(pattern, content), "Should calculate calendar-length forward window"
 
 
 class TestScraperIntegration:

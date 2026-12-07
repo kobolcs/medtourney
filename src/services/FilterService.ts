@@ -10,7 +10,7 @@
  */
 
 import { federationCode } from '../utils/countries';
-import { Tournament, FilterState } from '../types';
+import { Tournament, FilterState, type Sea } from '../types';
 import { DEFAULT_SEAS, SEA_LABELS, seaOf } from '../utils/seas';
 import { isRestrictedEvent } from '../utils/openEvents';
 import { OrderingPart } from './filter/OrderingPart';
@@ -115,6 +115,10 @@ export class FilterService extends OrderingPart {
                 return false;
             }
 
+            if (filterState.excludeWomen && this.isWomenTournament(categoryLower, nameLower)) return false;
+            if (filterState.excludeSeniors && (this.isSeniorCategory(tournament.category, tournament.name)
+                || this.isSeniorS60Category(tournament.category, tournament.name))) return false;
+
             // Women's tournament filter
             if (filterState.womenOnly && !this.isWomenTournament(categoryLower, nameLower)) {
                 return false;
@@ -178,6 +182,8 @@ export class FilterService extends OrderingPart {
             med: filterState.mediterraneanOnly,
             seas: (filterState.seas ?? DEFAULT_SEAS).join(','),
             senior: filterState.seniorCategory,
+            excludeWomen: filterState.excludeWomen ?? false,
+            excludeSeniors: filterState.excludeSeniors ?? false,
             women: filterState.womenOnly,
             team: filterState.includeTeamTournaments,
             long: filterState.includeLongEvents ?? false,
@@ -233,7 +239,7 @@ export class FilterService extends OrderingPart {
      * and isn't a club/league, team or youth event.
      * Beachfront venues first, then the soonest start, then the longer one.
      */
-    pickFeatured(tournaments: Tournament[], mediterraneanLocations: Set<string>): Tournament | null {
+    pickFeatured(tournaments: Tournament[], mediterraneanLocations: Set<string>, seas: readonly Sea[] = DEFAULT_SEAS): Tournament | null {
         const now = new Date();
         // Compare at day granularity (tournament dates are stored as UTC midnight)
         const todayUtc = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()));
@@ -242,7 +248,7 @@ export class FilterService extends OrderingPart {
         const candidates = tournaments.filter(t => {
             if (t.date < todayUtc || t.date > cutoff) return false;
             if (!t.dateTo) return false;
-            if (!this.isSeaside(t, mediterraneanLocations, DEFAULT_SEAS)) return false;
+            if (!this.isSeaside(t, mediterraneanLocations, seas)) return false;
             const days = this.getTournamentDays(t);
             if (days < FilterService.FEATURED_MIN_DAYS || days > FilterService.FEATURED_MAX_DAYS) return false;
             const name = t.name.toLowerCase();

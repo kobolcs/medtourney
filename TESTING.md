@@ -717,3 +717,6 @@ open coverage/index.html
 **Pass Rate**: 100%
 **Coverage**: JS ~88% of services/UI/utils
 **Status**: ✅ All tests passing
+
+
+Player feedback regressions: `npm run test:feedback` checks eligibility exclusions, filter cache isolation, existing rating categories, URL round trips and unconfirmed FIDE rating status. The Playwright player-feedback, discoverability, seaside and date-badge specs cover navigation, annual planning, eligible recommendations and readable date ranges.

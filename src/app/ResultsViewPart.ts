@@ -53,6 +53,10 @@ export abstract class ResultsViewPart extends FilterFormPart {
     protected applyDisplayFilters(): void {
         const toDisplay = this.narrowForDisplay(this.filteredTournaments);
         this.displayedTournaments = toDisplay;
+        const { mediterraneanOnly, seas } = this.getFilterState();
+        this.uiManager.renderFeaturedTournament(mediterraneanOnly
+            ? this.filterService.pickFeatured(toDisplay, this.mediterraneanLocations, seas)
+            : null);
         this.uiManager.setShortlistedUrls(this.shortlist);
 
         if (toDisplay.length === 0) {
