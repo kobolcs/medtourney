@@ -122,6 +122,12 @@
   "miss": "unplaceable",
   "tried": "2026-11-29T00:46:22.924611+00:00"
  },
+ "1117 Budapest, HUN": {
+  "lat": 47.4984,
+  "lng": 19.0404,
+  "q": "budapest",
+  "src": "geonames"
+ },
  "1123 Bp. Alkostás utca 48. Magyar Testnevelési és Sporttudományi Egyetem, HUN": {
   "miss": "no match",
   "tried": "2026-11-22T00:45:02.941475+00:00"
@@ -236,6 +242,10 @@
  "2ο Δημοτικό Σχολείο,οδός Τερψιχόρης 6 & Ανδρέα Παπανδρέου, GRE": {
   "miss": "no match",
   "tried": "2026-10-28T00:45:30.727446+00:00"
+ },
+ "3-I SINIFI, TUR": {
+  "miss": "no match",
+  "tried": "2026-12-07T00:46:02.563238+00:00"
  },
  "3073 Gümligen, SUI": {
   "miss": "no match",
@@ -2432,6 +2442,10 @@
   "town": "Yerevan",
   "tried": "2026-10-05T04:23:23.438279+00:00"
  },
+ "@town:40.211,-8.429": {
+  "town": "Coimbra",
+  "tried": "2026-12-07T00:46:02.563238+00:00"
+ },
  "@town:40.214,28.916": {
   "town": "Nilüfer",
   "tried": "2026-11-20T00:41:26.522386+00:00"
@@ -2659,6 +2673,10 @@
  "@town:40.571,45.812": {
   "town": null,
   "tried": "2026-11-06T00:43:16.464644+00:00"
+ },
+ "@town:40.576,-6.561": {
+  "town": "Ciudad Rodrigo",
+  "tried": "2026-12-07T00:46:02.563238+00:00"
  },
  "@town:40.583,22.950": {
   "town": "Thessaloniki",
@@ -2951,6 +2969,10 @@
  "@town:40.986,29.110": {
   "town": "Ataşehir",
   "tried": "2026-10-25T00:55:26.510282+00:00"
+ },
+ "@town:40.991,28.771": {
+  "town": "Küçükçekmece",
+  "tried": "2026-12-07T00:46:02.563238+00:00"
  },
  "@town:40.992,45.628": {
   "town": "Tovuz",
@@ -3868,6 +3890,10 @@
   "town": "Pavlikeni",
   "tried": "2026-09-25T03:51:13.867488+00:00"
  },
+ "@town:43.262,-4.067": {
+  "town": "Los Corrales de Buelna",
+  "tried": "2026-12-07T00:46:02.563238+00:00"
+ },
  "@town:43.264,19.664": {
   "town": "Prijepolje",
   "tried": "2026-10-08T04:52:31.743267+00:00"
@@ -3875,6 +3901,10 @@
  "@town:43.271,26.923": {
   "town": "Shumen",
   "tried": "2026-09-25T03:51:13.867488+00:00"
+ },
+ "@town:43.273,17.641": {
+  "town": "Čitluk",
+  "tried": "2026-12-07T00:46:02.563238+00:00"
  },
  "@town:43.279,-1.952": {
   "town": "Astigarraga",
@@ -3887,6 +3917,10 @@
  "@town:43.293,22.007": {
   "town": "Градска општина Нишка Бања",
   "tried": "2026-11-25T00:45:17.705834+00:00"
+ },
+ "@town:43.294,-2.354": {
+  "town": "Deba",
+  "tried": "2026-12-07T00:46:02.563238+00:00"
  },
  "@town:43.297,17.018": {
   "town": "Makarska",
@@ -4548,6 +4582,10 @@
   "town": "Ploiești",
   "tried": "2026-09-25T20:23:19.444670+00:00"
  },
+ "@town:44.960,13.850": {
+  "town": "Vodnjan",
+  "tried": "2026-12-07T00:46:02.563238+00:00"
+ },
  "@town:44.967,15.942": {
   "town": null,
   "tried": "2026-11-23T00:46:30.009484+00:00"
@@ -4555,6 +4593,10 @@
  "@town:44.967,15.943": {
   "town": null,
   "tried": "2026-11-11T00:41:21.316383+00:00"
+ },
+ "@town:44.975,16.732": {
+  "town": "MZ Orlovača",
+  "tried": "2026-12-07T00:46:02.563238+00:00"
  },
  "@town:44.976,19.612": {
   "town": "Sremska Mitrovica",
@@ -5688,6 +5730,10 @@
   "town": "Le Vaud",
   "tried": "2026-10-13T05:49:28.345217+00:00"
  },
+ "@town:46.484,30.732": {
+  "town": "Odesa",
+  "tried": "2026-12-07T00:46:02.563238+00:00"
+ },
  "@town:46.491,11.340": {
   "town": "Bolzano",
   "tried": "2026-10-07T04:38:42.974244+00:00"
@@ -5999,6 +6045,10 @@
  "@town:46.976,31.994": {
   "town": "Mykolaiv",
   "tried": "2026-09-30T04:23:48.986869+00:00"
+ },
+ "@town:46.985,26.511": {
+  "town": "Ștefan cel Mare",
+  "tried": "2026-12-07T00:46:02.563238+00:00"
  },
  "@town:46.987,18.937": {
   "town": "Dunaújváros",
@@ -6775,6 +6825,10 @@
  "@town:48.006,16.271": {
   "town": "Traiskirchen",
   "tried": "2026-10-05T04:23:23.438279+00:00"
+ },
+ "@town:48.014,16.294": {
+  "town": "Traiskirchen",
+  "tried": "2026-12-07T00:46:02.563238+00:00"
  },
  "@town:48.017,16.265": {
   "town": "Pfaffstätten",
@@ -9108,6 +9162,10 @@
   "town": "Aachen",
   "tried": "2026-09-25T03:51:13.867488+00:00"
  },
+ "@town:50.782,14.215": {
+  "town": "Děčín",
+  "tried": "2026-12-07T00:46:02.563238+00:00"
+ },
  "@town:50.809,7.150": {
   "town": "Troisdorf",
   "tried": "2026-11-04T00:42:56.883125+00:00"
@@ -9347,6 +9405,10 @@
  "@town:51.275,1.341": {
   "town": "Dover",
   "tried": "2026-10-10T04:41:02.934515+00:00"
+ },
+ "@town:51.288,-0.726": {
+  "town": "Surrey Heath",
+  "tried": "2026-12-07T00:46:02.563238+00:00"
  },
  "@town:51.288,-0.729": {
   "town": "Surrey Heath",
@@ -11470,6 +11532,10 @@
   "lng": 18.2117,
   "q": "Frenštát pod Radhoštěm"
  },
+ "ATA SPORLARI GENÇLİK MERKEZİ, TUR": {
+  "miss": "no match",
+  "tried": "2026-12-07T00:46:02.563238+00:00"
+ },
  "ATAGEN KOLEJİ - KAĞITHANE, TUR": {
   "miss": "no match",
   "tried": "2026-11-07T00:40:29.248157+00:00"
@@ -12217,6 +12283,12 @@
   "miss": "no match",
   "tried": "2026-12-03T00:50:06.980603+00:00"
  },
+ "Aula der Mittelschule I, Fischergries32, 6330 Kufstein, AUT": {
+  "lat": 47.5833,
+  "lng": 12.1667,
+  "q": "kufstein",
+  "src": "geonames"
+ },
  "Aupark tower, Bratislava, Slovakia, SVK": {
   "lat": 48.1341,
   "lng": 17.1056,
@@ -12587,7 +12659,7 @@
  },
  "BKM, HUN": {
   "miss": "no match",
-  "tried": "2026-11-07T00:40:29.248157+00:00"
+  "tried": "2026-12-07T00:46:02.563238+00:00"
  },
  "BORSA İSTANBUL SALONU, TUR": {
   "lat": 41.0138,
@@ -14908,7 +14980,7 @@
   "seafront": {
    "venue": null,
    "seaM": null,
-   "tried": "2026-11-07T00:40:29.248157+00:00"
+   "tried": "2026-12-07T00:46:02.563238+00:00"
   }
  },
  "Castel del Rio - Bologna, ITA": {
@@ -15805,6 +15877,11 @@
   "lng": 27.3904,
   "q": "Cogeasca"
  },
+ "Coimbra, POR": {
+  "lat": 40.2112,
+  "lng": -8.4291,
+  "q": "Coimbra"
+ },
  "Cokethorpe School, ENG": {
   "miss": "no match",
   "tried": "2026-10-11T04:18:40.934791+00:00"
@@ -16434,6 +16511,16 @@
   "miss": "no match",
   "tried": "2026-11-11T00:41:21.316383+00:00"
  },
+ "Deba, ESP": {
+  "lat": 43.2941,
+  "lng": -2.3539,
+  "q": "Deba",
+  "seafront": {
+   "venue": null,
+   "seaM": null,
+   "tried": "2026-12-07T00:46:02.563238+00:00"
+  }
+ },
  "Debrecen DSZC Brassai Sámuel Műszaki Technikum, HUN": {
   "lat": 47.5317,
   "lng": 21.6244,
@@ -16704,6 +16791,10 @@
   "lat": 44.9195,
   "lng": 18.9109,
   "q": "Drenovci"
+ },
+ "Dom kultúry Považské Podhradie, SVK": {
+  "miss": "no match",
+  "tried": "2026-12-07T00:46:02.563238+00:00"
  },
  "Dom kultúry v Čadci, Matičné námestie 1434/11 - Estrádna sála, SVK": {
   "miss": "no match",
@@ -17590,6 +17681,10 @@
    "tried": "2026-09-30T04:23:48.986869+00:00"
   }
  },
+ "Estesna, AZE": {
+  "miss": "no match",
+  "tried": "2026-12-07T00:46:02.563238+00:00"
+ },
  "Estádio Municipal de Abrantes- Cidade Desportiva., POR": {
   "lat": 39.4667,
   "lng": -8.2,
@@ -17659,7 +17754,7 @@
   "seafront": {
    "venue": null,
    "seaM": null,
-   "tried": "2026-11-07T00:40:29.248157+00:00"
+   "tried": "2026-12-07T00:46:02.563238+00:00"
   }
  },
  "Evripidou 11 & Kefallinias, GRE": {
@@ -17924,9 +18019,25 @@
    "tried": "2026-10-31T00:41:14.734418+00:00"
   }
  },
+ "Feuerwehrsaal Tillmitsch, AUT": {
+  "lat": 46.812,
+  "lng": 15.5168,
+  "q": "tillmitsch",
+  "src": "geonames"
+ },
  "Feyruz Hacılı Küç giriş 53C, AZE": {
   "miss": "no match",
   "tried": "2026-10-25T00:55:26.510282+00:00"
+ },
+ "Firma Trigonos ZT-GmbH (Innsbrucker Straße 77, 6130 Schwaz), AUT": {
+  "lat": 47.3517,
+  "lng": 11.7101,
+  "q": "schwaz",
+  "src": "geonames"
+ },
+ "Firma Trigonos ZT-GmbH (Innsbrucker Straße 77, AUT": {
+  "miss": "no match",
+  "tried": "2026-12-07T00:46:02.563238+00:00"
  },
  "Fizuli 2-15 Baku, AZE": {
   "lat": 40.3777,
@@ -18576,6 +18687,12 @@
   "lng": 19.1053,
   "q": "Danilovgrad"
  },
+ "Gimnazija Mirche Acev Prilep, MKD": {
+  "lat": 41.3456,
+  "lng": 21.5537,
+  "q": "prilep",
+  "src": "geonames"
+ },
  "Gimnásio Clube da Covilhã, POR": {
   "lat": 40.2811,
   "lng": -7.505,
@@ -18741,7 +18858,7 @@
  },
  "Grafeia SO Dramas, GRE": {
   "miss": "no match",
-  "tried": "2026-11-07T00:40:29.248157+00:00"
+  "tried": "2026-12-07T00:46:02.563238+00:00"
  },
  "Gran Hotel Bali (Benidorm), ESP": {
   "lat": 38.5315,
@@ -19863,11 +19980,11 @@
  },
  "Hotel Chesscom, Bp. XIX. Bartók Béla u. 5., HUN": {
   "miss": "no match",
-  "tried": "2026-11-07T00:40:29.248157+00:00"
+  "tried": "2026-12-07T00:46:02.563238+00:00"
  },
  "Hotel Chesscom, HUN": {
   "miss": "no match",
-  "tried": "2026-11-07T00:40:29.248157+00:00"
+  "tried": "2026-12-07T00:46:02.563238+00:00"
  },
  "Hotel Colorado, SUI": {
   "miss": "no match",
@@ -20426,6 +20543,16 @@
   "lat": 40.4453,
   "lng": -3.631,
   "q": "salvador",
+  "src": "geonames"
+ },
+ "INSTALACIONES TUSSAM – Avenida de Andalucía, ESP": {
+  "miss": "no match",
+  "tried": "2026-12-07T00:46:02.563238+00:00"
+ },
+ "INSTALACIONES TUSSAM – Avenida de Andalucía, Nº 11 – 41007 Sevilla, ESP": {
+  "lat": 37.3828,
+  "lng": -5.9732,
+  "q": "sevilla",
   "src": "geonames"
  },
  "IOM": {
@@ -21329,7 +21456,7 @@
   "seafront": {
    "venue": null,
    "seaM": null,
-   "tried": "2026-11-07T00:40:29.248157+00:00"
+   "tried": "2026-12-07T00:46:02.563238+00:00"
   }
  },
  "Karpathou 8, Petroupoli, GRE": {
@@ -21339,7 +21466,7 @@
   "seafront": {
    "venue": null,
    "seaM": null,
-   "tried": "2026-11-07T00:40:29.248157+00:00"
+   "tried": "2026-12-07T00:46:02.563238+00:00"
   }
  },
  "Kasino Zaharra, ESP": {
@@ -21611,6 +21738,14 @@
  "Klaipėdos Universiteto Sveikatos mokslų fakultetas, LTU": {
   "miss": "no match",
   "tried": "2026-11-07T00:40:29.248157+00:00"
+ },
+ "Klaipėdos universiteto Sveikatos mokslų fakultetas, H. Manto 84, 313a., LTU": {
+  "miss": "no match",
+  "tried": "2026-12-07T00:46:02.563238+00:00"
+ },
+ "Klaipėdos universiteto Sveikatos mokslų fakultetas, LTU": {
+  "miss": "no match",
+  "tried": "2026-12-07T00:46:02.563238+00:00"
  },
  "Klatovy, CZE": {
   "lat": 49.3951,
@@ -22474,10 +22609,23 @@
   "q": "oberstrass",
   "src": "geonames"
  },
+ "LOCAL SOCIAL PAP, C/ FCO. COSSI OCHOA, S/N EN EL PTO. STA. Mª, ESP": {
+  "miss": "no match",
+  "tried": "2026-12-07T00:46:02.563238+00:00"
+ },
+ "LOCAL SOCIAL PAP, ESP": {
+  "miss": "no match",
+  "tried": "2026-12-07T00:46:02.563238+00:00"
+ },
  "LOGROÑO, ESP": {
   "lat": 42.4661,
   "lng": -2.4397,
   "q": "LOGROÑO"
+ },
+ "LOS CORRALES DE BUELNA, ESP": {
+  "lat": 43.262,
+  "lng": -4.0668,
+  "q": "LOS CORRALES DE BUELNA"
  },
  "LTU": {
   "miss": "unplaceable",
@@ -22967,7 +23115,7 @@
  },
  "Local Clubs, GRE": {
   "miss": "no match",
-  "tried": "2026-11-07T00:40:29.248157+00:00"
+  "tried": "2026-12-07T00:46:02.563238+00:00"
  },
  "London Mindsports Centre 21 Dalling Road, ENG": {
   "lat": 51.5085,
@@ -23121,7 +23269,7 @@
   "seafront": {
    "venue": null,
    "seaM": null,
-   "tried": "2026-11-07T00:40:29.248157+00:00"
+   "tried": "2026-12-07T00:46:02.563238+00:00"
   }
  },
  "Lymm High School, ENG": {
@@ -23570,7 +23718,7 @@
   "seafront": {
    "venue": null,
    "seaM": null,
-   "tried": "2026-11-07T00:40:29.248157+00:00"
+   "tried": "2026-12-07T00:46:02.563238+00:00"
   }
  },
  "Makrinitsas 3, GRE": {
@@ -24589,7 +24737,7 @@
   "seafront": {
    "venue": null,
    "seaM": null,
-   "tried": "2026-11-07T00:40:29.248157+00:00"
+   "tried": "2026-12-07T00:46:02.563238+00:00"
   }
  },
  "Nesibe Aydın Okulları Mersin Kampüsü, TUR": {
@@ -25018,6 +25166,16 @@
    "tried": "2026-11-02T00:43:46.477590+00:00"
   }
  },
+ "Odessa, UKR": {
+  "lat": 46.4843,
+  "lng": 30.7323,
+  "q": "Odessa",
+  "seafront": {
+   "venue": null,
+   "seaM": null,
+   "tried": "2026-12-07T00:46:02.563238+00:00"
+  }
+ },
  "Oehmestraße 1, 01277 Dresden, GER": {
   "lat": 51.0484,
   "lng": 13.8124,
@@ -25167,7 +25325,7 @@
  },
  "Oskar-Morgenstern-Platz 1, AUT": {
   "miss": "no match",
-  "tried": "2026-11-07T00:40:29.248157+00:00"
+  "tried": "2026-12-07T00:46:02.563238+00:00"
  },
  "Osnabrück, GER": {
   "lat": 52.272,
@@ -25744,7 +25902,7 @@
   "seafront": {
    "venue": null,
    "seaM": null,
-   "tried": "2026-11-07T00:40:29.248157+00:00"
+   "tried": "2026-12-07T00:46:02.563238+00:00"
   }
  },
  "Panevėžio šachmatų klubas, LTU": {
@@ -26169,8 +26327,8 @@
   "q": "Perpignan"
  },
  "Pest County region, HUN": {
-  "lat": 47.5,
-  "lng": 19.0833,
+  "lat": 47.4984,
+  "lng": 19.0404,
   "q": "pest",
   "src": "geonames"
  },
@@ -26685,6 +26843,11 @@
   "lng": -1.7812,
   "q": "swindon",
   "src": "geonames"
+ },
+ "Polígono Industrial La Viña, ESP": {
+  "lat": 40.5756,
+  "lng": -6.5608,
+  "q": "Polígono Industrial La Viña"
  },
  "Pontelagoscuro, ITA": {
   "lat": 44.8783,
@@ -28121,7 +28284,7 @@
  },
  "SCC, MLT": {
   "miss": "no match",
-  "tried": "2026-10-29T00:47:02.754314+00:00"
+  "tried": "2026-12-07T00:46:02.563238+00:00"
  },
  "SCO": {
   "miss": "unplaceable",
@@ -29696,7 +29859,7 @@
   "seafront": {
    "venue": null,
    "seaM": null,
-   "tried": "2026-11-07T00:40:29.248157+00:00"
+   "tried": "2026-12-07T00:46:02.563238+00:00"
   }
  },
  "Spetson 81B, GRE": {
@@ -29998,6 +30161,11 @@
   "lng": 16.3333,
   "q": "korneuburg",
   "src": "geonames"
+ },
+ "Stadtsäle Traiskirchen (Hauptplatz 18, AUT": {
+  "lat": 48.0136,
+  "lng": 16.2941,
+  "q": "Stadtsäle Traiskirchen (Hauptplatz 18"
  },
  "Staines Preparatory School and Nursery, ENG": {
   "lat": 51.4309,
@@ -30562,6 +30730,12 @@
    "tried": "2026-11-08T00:44:39.164896+00:00"
   }
  },
+ "SİİRT EVİN DEMİRHAN SPOR KOMPLEKSİ SATRANÇ SALONU, TUR": {
+  "lat": 37.9293,
+  "lng": 41.9413,
+  "q": "siirt",
+  "src": "geonames"
+ },
  "SİİRT EVİN DEMİRHAN SPOR KOMPLEKSİ, TUR": {
   "lat": 37.9293,
   "lng": 41.9413,
@@ -31072,8 +31246,8 @@
   "src": "geonames"
  },
  "The Mytchett Centre, ENG": {
-  "lat": 51.2882,
-  "lng": -0.7287,
+  "lat": 51.288,
+  "lng": -0.726,
   "q": "mytchett",
   "src": "geonames"
  },
@@ -31669,7 +31843,7 @@
  },
  "U Staré pošty, CZE": {
   "miss": "no match",
-  "tried": "2026-11-07T00:40:29.248157+00:00"
+  "tried": "2026-12-07T00:46:02.563238+00:00"
  },
  "U Staré pošty, Praha 4, Braník, CZE": {
   "lat": 50.0362,
@@ -31781,6 +31955,12 @@
   "lat": 53.197,
   "lng": 9.9765,
   "q": "Undeloh"
+ },
+ "Universitatea „Ștefan Cel Mare” din Suceava, ROU": {
+  "lat": 46.9848,
+  "lng": 26.5107,
+  "q": "stefan cel mare",
+  "src": "geonames"
  },
  "University of Northampton, ENG": {
   "lat": 52.25,
@@ -32525,6 +32705,16 @@
    "venue": null,
    "seaM": null,
    "tried": "2026-11-17T00:44:35.550193+00:00"
+  }
+ },
+ "Vodnjan, CRO": {
+  "lat": 44.9603,
+  "lng": 13.8498,
+  "q": "Vodnjan",
+  "seafront": {
+   "venue": null,
+   "seaM": null,
+   "tried": "2026-12-07T00:46:02.563238+00:00"
   }
  },
  "Vodárenská Věž Letná, CZE": {
@@ -34180,6 +34370,11 @@
   "q": "adnan menderes",
   "src": "geonames"
  },
+ "Čerin, BIH": {
+  "lat": 43.2731,
+  "lng": 17.6406,
+  "q": "Čerin"
+ },
  "Černyševského 8, Bratislava, SVK": {
   "lat": 48.1293,
   "lng": 17.1095,
@@ -35102,8 +35297,12 @@
   "seafront": {
    "venue": null,
    "seaM": null,
-   "tried": "2026-11-07T00:40:29.248157+00:00"
+   "tried": "2026-12-07T00:46:02.563238+00:00"
   }
+ },
+ "ΚΙΝΗΣΗ ΜΑΤ, GRE": {
+  "miss": "no match",
+  "tried": "2026-12-07T00:46:02.563238+00:00"
  },
  "ΚΡΗΤΗΣ 1, GRE": {
   "miss": "no match",
@@ -35121,7 +35320,7 @@
  },
  "ΚΡΗΤΗΣ 1, ΣΤΡΟΓΓΥΛΗ ΠΛΑΤΕΙΑ ΠΕΤΡΟΥΠΟΛΗΣ, GRE": {
   "miss": "no match",
-  "tried": "2026-11-07T00:40:29.248157+00:00"
+  "tried": "2026-12-07T00:46:02.563238+00:00"
  },
  "ΚΡΗΤΗΣ 1- ΣΤΡΟΓΓΥΛΗ ΠΛΑΤΕΙΑ ΠΕΤΡΟΥΠΟΛΗΣ, GRE": {
   "miss": "no match",
@@ -35149,7 +35348,7 @@
  },
  "Καρπάθου 8, GRE": {
   "miss": "no match",
-  "tried": "2026-11-07T00:40:29.248157+00:00"
+  "tried": "2026-12-07T00:46:02.563238+00:00"
  },
  "Καρπάθου 8, ΠΕΤΡΟΥΠΟΛΗ, GRE": {
   "lat": 38.0435,
@@ -35283,7 +35482,7 @@
  },
  "ΜΑΚΡΥΝΙΤΣΑΣ 3, GRE": {
   "miss": "no match",
-  "tried": "2026-11-07T00:40:29.248157+00:00"
+  "tried": "2026-12-07T00:46:02.563238+00:00"
  },
  "ΜΑΚΡΥΝΙΤΣΗΣ 152, GRE": {
   "miss": "no match",
@@ -35803,6 +36002,15 @@
   "lng": 23.7927,
   "q": "ботевград",
   "src": "geonames"
+ },
+ "Могльов, UKR": {
+  "miss": "no match",
+  "tried": "2026-12-07T00:46:02.563238+00:00"
+ },
+ "Мотел \"Атлантис\" - Приједор, BIH": {
+  "lat": 44.9753,
+  "lng": 16.7317,
+  "q": "Мотел \"Атлантис\" - Приједор"
  },
  "Мукачево, UKR": {
   "lat": 48.4421,
