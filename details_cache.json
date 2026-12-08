@@ -63,6 +63,14 @@
    "address": "Bardejov"
   }
  },
+ "1207714": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Nadácia 42",
+   "system": "Round robin",
+   "address": "Chata pod Rysmi"
+  }
+ },
  "1208309": {
   "fetched": "2026-12-02T00:37:55+00:00",
   "details": {
@@ -4405,6 +4413,18 @@
    "homepage": "https://www.chessmanager.com/tournaments/5075353580208128"
   }
  },
+ "1432186": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Shoqata Akademia e Shahut Teuta",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Crowne Plaza Durres by IHG, Durres"
+  }
+ },
  "1432293": {
   "fetched": "2026-10-29T00:36:26+00:00",
   "details": {
@@ -4559,6 +4579,20 @@
     "Rating international"
    ],
    "address": "Hotel Serpiano - Via Serpiano, CH-6867 Serpiano",
+   "homepage": "http://www.swisschesstour.com"
+  }
+ },
+ "1434273": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Claudio Boschetti - Swiss CHess Tour",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Hotel Lido San Bernardino, Strada del Lido 2, CH-6565 Mesocco",
    "homepage": "http://www.swisschesstour.com"
   }
  },
@@ -5106,6 +5140,20 @@
    ],
    "address": "Hotel FitFun Harachov",
    "homepage": "https://sachovaskola.eu/turnaje/mcech-2026/"
+  }
+ },
+ "1442290": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 11,
+   "system": "Round robin"
+  }
+ },
+ "1442366": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 44,
+   "system": "Round robin"
   }
  },
  "1442998": {
@@ -5898,6 +5946,19 @@
    "rounds": 7,
    "system": "Swiss-System",
    "address": "Münster / GER"
+  }
+ },
+ "1450646": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Schweizer Schach Senioren",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Hotel Laaxerhof, Via Murschetg 35, 7032 Laax, 081 920 82 00",
+   "homepage": "http://www.schweizer-schach-senioren.ch"
   }
  },
  "1450923": {
@@ -7086,6 +7147,21 @@
    "homepage": "http://www.chessorg.de"
   }
  },
+ "1457671": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "ChessOrg Hoffmann Reisen",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "fideId": "486869",
+   "address": "Bischofsgruen im Hotel Kaiseralm",
+   "homepage": "http://www.chessorg.de"
+  }
+ },
  "1457704": {
   "fetched": "2026-10-29T00:36:26+00:00",
   "details": {
@@ -7611,6 +7687,30 @@
     "Rating national"
    ],
    "address": "Friedrich-Solle-Regelschule, Zeulenroda, Giengener Str. 18",
+   "homepage": "http://www.koenig-plauen.de"
+  }
+ },
+ "1460791": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "SK König Plauen",
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Karl-Marx-Schule, Plauen, Forststr. 60",
+   "homepage": "http://www.koenig-plauen.de"
+  }
+ },
+ "1460792": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "SK König Plauen",
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Karl-Marx-Schule, Plauen, Forststr. 60",
    "homepage": "http://www.koenig-plauen.de"
   }
  },
@@ -8268,6 +8368,20 @@
    "address": "Monika Centrum Hotels telpās, Elizabetes ielā 21, Rīgā."
   }
  },
+ "1466513": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Szigetközi Sakkozók Sportegyesülete",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "fideId": "491293",
+   "address": "9178 Hédervár, Fő utca 42.",
+   "homepage": "https://chess.hu/iii-szigetkoz-standard-open/"
+  }
+ },
  "1466552": {
   "fetched": "2026-09-26T09:48:38+00:00",
   "details": {
@@ -8553,6 +8667,32 @@
    "address": "various",
    "homepage": "https://s3.chess-results.com/tnr1467913.aspx?lan=5",
    "regulationsUrl": "https://db2.chess.cz/Uploads/Competitions/Files/3474/UZ_RSD.pdf"
+  }
+ },
+ "1467917": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Claudio Boschetti - Swiss CHess Tour",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Sunstar Hotel, Voa Sportz 8, CH-7078 Lenzerheide",
+   "homepage": "http://www.swisschesstour.com"
+  }
+ },
+ "1467924": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Claudio Boschetti - Swiss CHess Tour",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Hotel Fravi CH–7440 Andeer",
+   "homepage": "http://www.swisschesstour.com"
   }
  },
  "1467950": {
@@ -8981,6 +9121,15 @@
    "homepage": "http://www.xadrezasburgas.net"
   }
  },
+ "1469134": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "SC Bamberg1868",
+   "rounds": 5,
+   "system": "Round robin",
+   "address": "Bamberg"
+  }
+ },
  "1469141": {
   "fetched": "2026-12-02T00:37:55+00:00",
   "details": {
@@ -9263,6 +9412,32 @@
     "Rating national"
    ],
    "address": "Kamp-Lintfort"
+  }
+ },
+ "1469831": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Downend Chess Club",
+   "rounds": 5,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Bristol",
+   "homepage": "https://downendchess.com/"
+  }
+ },
+ "1469832": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Downend Chess Club",
+   "rounds": 5,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Bristol",
+   "homepage": "https://downendchess.com/"
   }
  },
  "1469833": {
@@ -9737,6 +9912,15 @@
    "address": "Hilden"
   }
  },
+ "1471116": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Sascha Klimczak",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Hilden"
+  }
+ },
  "1471319": {
   "fetched": "2026-11-11T00:32:56+00:00",
   "details": {
@@ -9807,6 +9991,20 @@
    "fideId": "493538",
    "address": "Prague",
    "homepage": "https://gambittournament.com/"
+  }
+ },
+ "1471577": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Schachmaty Ruden",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Bildungszentrum Ruden, Obermitterdorf 50, 9113 Ruden",
+   "regulationsUrl": "https://chess-results.com/Download\\Kalender\\2027_07_31_2027_SAVE THE DATE.pdf"
   }
  },
  "1471613": {
@@ -10156,6 +10354,27 @@
    ],
    "address": "Various",
    "homepage": "http://www.joukkueshakki.fi"
+  }
+ },
+ "1473968": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 2,
+   "system": "Round robin for teams"
+  }
+ },
+ "1473969": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 7,
+   "system": "Round robin for teams"
+  }
+ },
+ "1473970": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 14,
+   "system": "Round robin for teams"
   }
  },
  "1474194": {
@@ -10515,6 +10734,24 @@
     "Rating international"
    ],
    "address": "LARISA"
+  }
+ },
+ "1476574": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Schachjugend RLP",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "Pirmasens"
+  }
+ },
+ "1476577": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Schachjugend RLP",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "Pirmasens"
   }
  },
  "1476650": {
@@ -11119,6 +11356,19 @@
    "address": "2045 Törökbálint, Munkácsy Mihály utca 83."
   }
  },
+ "1478875": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Claudio Boschetti - Swiss CHess Tour",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Hotel Seedamm Plaza, Seedammstrasse 3, 8808 Pfäffikon (SZ)",
+   "homepage": "http://www.swisschesstour.com"
+  }
+ },
  "1478905": {
   "fetched": "2026-11-05T00:34:06+00:00",
   "details": {
@@ -11579,6 +11829,19 @@
     "Rating international"
    ],
    "homepage": "https://chess-results.com/tnr1480116.aspx?lan=5"
+  }
+ },
+ "1480141": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Schweizer Schach Senioren",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Hotel Hari im Schlegeli, Gartenweg 5, 3715 Adelboden, 033 673 60 60",
+   "homepage": "http://www.schweizer-schach-senioren.ch"
   }
  },
  "1480144": {
@@ -12550,6 +12813,15 @@
    "regulationsUrl": "https://www.4ncl.co.uk/data/4NCL-O_Congress_Lichess_Playing_Guide.pdf"
   }
  },
+ "1483622": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Gosforth Chess Club",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "homepage": "https://gosforthchessclub.uk/gosforth-club-championship/"
+  }
+ },
  "1483718": {
   "fetched": "2026-11-24T00:35:43+00:00",
   "details": {
@@ -12562,6 +12834,46 @@
    ],
    "address": "SK Rockaden Umeås klubblokal, Moritzvägen 2, Umeå",
    "homepage": "http://www.rockaden.nu"
+  }
+ },
+ "1483727": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "ASKÖ Bad Goisern - Sektion Schach",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Festsaal der Gemeinde Bad Goisern, Obere Marktstraße 11",
+   "homepage": "https://www.askoe-schachclub-bad-goisern.at/",
+   "regulationsUrl": "https://chess-results.com/Download\\Kalender\\2027_06_27_Goiserer_Schachopen_2027_Faltblatt_web.pdf"
+  }
+ },
+ "1483728": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "ASKÖ Bad Goisern - Sektion Schach",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Festsaal der Gemeinde Bad Goisern, Obere Marktstraße 11",
+   "homepage": "https://www.askoe-schachclub-bad-goisern.at/",
+   "regulationsUrl": "https://chess-results.com/Download\\Kalender\\2027_06_27_Goiserer_Schachopen_2027_Faltblatt_web.pdf"
+  }
+ },
+ "1483729": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "ASKÖ Bad Goisern - Sektion Schach",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "Festsaal der Gemeinde Bad Goisern, Obere Marktstraße 11",
+   "homepage": "https://www.askoe-schachclub-bad-goisern.at/",
+   "regulationsUrl": "https://chess-results.com/Download\\Kalender\\2027_06_27_Goiserer_Schachopen_2027_Faltblatt_web.pdf"
   }
  },
  "1483742": {
@@ -13817,6 +14129,19 @@
    "homepage": "https://schachclub-mutschellen.ch"
   }
  },
+ "1487741": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Husumer Schachverein von 1898 e.V.",
+   "rounds": 9,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Husum",
+   "homepage": "http://husumer-schachverein.de"
+  }
+ },
  "1487766": {
   "fetched": "2026-11-16T00:38:02+00:00",
   "details": {
@@ -14062,6 +14387,20 @@
    "system": "Swiss-System",
    "address": "Stäfa, Schweiz",
    "homepage": "http://www.schachstaefa.ch"
+  }
+ },
+ "1488076": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "ASKÖ FINKENSTEIN",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Latschach ober dem Faaker See",
+   "homepage": "http://www.faakerseeopen.at"
   }
  },
  "1488078": {
@@ -15061,6 +15400,15 @@
    "fideId": "495683",
    "address": "Barton Peveril College, Chestnut Avenue, Chestnut Ave, Eastleigh SO50 5ZA",
    "homepage": "https://www.englishchess.org.uk/uk-open-blitz-championships-2026/"
+  }
+ },
+ "1488949": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "René Werner",
+   "rounds": 13,
+   "system": "Round robin",
+   "address": "Kiel"
   }
  },
  "1488951": {
@@ -16617,6 +16965,19 @@
    ],
    "address": "various",
    "homepage": "https://s2.chess-results.com/tnr1491891.aspx"
+  }
+ },
+ "1491902": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Schachclub Bayreuth e.V.",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Bayreuth",
+   "homepage": "https://schachclub-bayreuth.de/"
   }
  },
  "1491905": {
@@ -19858,6 +20219,15 @@
    "address": "Banskobystrický kraj"
   }
  },
+ "1496980": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Dortmunder Schachverein 1875 e.V.",
+   "rounds": 8,
+   "system": "Swiss-System",
+   "address": "Dortmund, Ardeyschoppen"
+  }
+ },
  "1496981": {
   "fetched": "2026-11-01T00:36:53+00:00",
   "details": {
@@ -20588,6 +20958,14 @@
     "Rating international"
    ],
    "homepage": "http://gxalekhine.weebly.com"
+  }
+ },
+ "1497672": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 18,
+   "system": "Swiss-System",
+   "address": "Nancy"
   }
  },
  "1497697": {
@@ -21602,6 +21980,19 @@
    "homepage": "https://www.shropshirechess.org/shropshire-primary-schools-chess-championship/"
   }
  },
+ "1499162": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Shropshire Chess Association",
+   "rounds": 5,
+   "system": "Swiss-System for teams",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "TBA",
+   "homepage": "https://www.shropshirechess.org/shropshire-primary-schools-chess-championship/"
+  }
+ },
  "1499167": {
   "fetched": "2026-09-26T09:48:38+00:00",
   "details": {
@@ -21626,6 +22017,16 @@
    "address": "Broseley Primary School"
   }
  },
+ "1499177": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Shropshire Chess Association",
+   "rounds": 5,
+   "system": "Swiss-System for teams",
+   "address": "Broseley Primary School",
+   "homepage": "https://www.shropshirechess.org/shropshire-primary-schools-chess-championship/"
+  }
+ },
  "1499179": {
   "fetched": "2026-11-02T00:33:57+00:00",
   "details": {
@@ -21634,6 +22035,18 @@
    "system": "Swiss-System for teams",
    "address": "Concord College, SY5 7PF",
    "homepage": "https://www.shropshirechess.org/shropshire-secondary-schools-chess-championships"
+  }
+ },
+ "1499180": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Shropshire Chess Association",
+   "rounds": 5,
+   "system": "Swiss-System for teams",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Burton Borough School, TF10 7DS"
   }
  },
  "1499225": {
@@ -22274,6 +22687,15 @@
    "address": "Panellinion Cafe, Mavromichali 16, 106 80, Athens, Greece"
   }
  },
+ "1500637": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Schachclub Baar",
+   "rounds": 11,
+   "system": "Round robin",
+   "address": "Baar"
+  }
+ },
  "1500659": {
   "fetched": "2026-12-04T00:40:02+00:00",
   "details": {
@@ -22746,6 +23168,19 @@
    "homepage": "http://www.bernerschach.com"
   }
  },
+ "1501594": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Beckenham and Bromley Chess Club",
+   "rounds": 9,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "The Parklangley Club",
+   "homepage": "https://beckenhamandbromleychessclub.wordpress.com/internal-competition/"
+  }
+ },
  "1501595": {
   "fetched": "2026-12-03T00:40:39+00:00",
   "details": {
@@ -22806,6 +23241,15 @@
    "rounds": 5,
    "system": "Round robin for teams",
    "homepage": "http://www.bernerschach.com"
+  }
+ },
+ "1501609": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Alwin Schwerdt",
+   "rounds": 4,
+   "system": "Swiss-System for teams",
+   "address": "Schleswig-Holstein"
   }
  },
  "1501618": {
@@ -22957,6 +23401,21 @@
    "system": "Swiss-System"
   }
  },
+ "1501722": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Verlinden Willem, FIDE-ID: 205281",
+   "rounds": 18,
+   "system": "Round robin",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "fideId": "501825",
+   "address": "Brasschaat",
+   "homepage": "https://"
+  }
+ },
  "1501728": {
   "fetched": "2026-10-29T00:36:26+00:00",
   "details": {}
@@ -22977,6 +23436,19 @@
  "1501731": {
   "fetched": "2026-12-03T00:40:39+00:00",
   "details": {}
+ },
+ "1501741": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Schweizer Schach Senioren",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Sporthotel Pontresina, Via Maistra 145, 7504 Pontresina, 081 838 94 00",
+   "homepage": "http://www.schweizer-schach-senioren.ch"
+  }
  },
  "1501946": {
   "fetched": "2026-12-01T00:40:48+00:00",
@@ -23149,6 +23621,16 @@
    "rounds": 7,
    "system": "Swiss-System",
    "address": "Valladolid"
+  }
+ },
+ "1502071": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "ASK Réti",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Zürich, Klublokal des ASK Réti",
+   "homepage": "https://www.screti.ch/reti-klubmeisterschaft.html"
   }
  },
  "1502076": {
@@ -23686,6 +24168,13 @@
    "rounds": 6,
    "system": "Swiss-System",
    "address": "Варна ул. Евлоги Георгиев 14"
+  }
+ },
+ "1502563": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 22,
+   "system": "Round robin"
   }
  },
  "1502564": {
@@ -25006,6 +25495,16 @@
    "system": "Swiss-System",
    "fideId": "484015",
    "address": "Gosheim"
+  }
+ },
+ "1504064": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Jean Bausch 4620682",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "fideId": "502330",
+   "address": "Bergen Chiemgau, Weißachener Str. 23"
   }
  },
  "1504076": {
@@ -27354,6 +27853,21 @@
    "regulationsUrl": "https://chess-results.com/Download\\Kalender\\2027_06_05_Ausschreibung_STM_2027_RAPID_DE.pdf"
   }
  },
+ "1507403": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Österreichischer Schachbund",
+   "rounds": 13,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "fideId": "503751",
+   "address": "Stadtsäle Traiskirchen (Hauptplatz 18, 2514 Traiskirchen)",
+   "homepage": "http://noe-schach.at",
+   "regulationsUrl": "https://chess-results.com/Download\\Kalender\\2027_06_06_Ausschreibung_STM_2027_BLITZ_DE.pdf"
+  }
+ },
  "1507404": {
   "fetched": "2026-10-13T05:40:23+00:00",
   "details": {
@@ -28140,6 +28654,19 @@
    "address": "к.к. Боровец , Hotel IGLIKA****"
   }
  },
+ "1507792": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Stephen Welch",
+   "rounds": 13,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "London",
+   "homepage": "https://www.batterseachessclub.org.uk/"
+  }
+ },
  "1507793": {
   "fetched": "2026-12-03T00:40:39+00:00",
   "details": {
@@ -28603,6 +29130,79 @@
    "system": "Swiss-System",
    "address": "Iulius Mall Suceava",
    "homepage": "http://sahinscoala.org"
+  }
+ },
+ "1508155": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "De Bosscher Peter, FIDE-ID: 214205",
+   "rounds": 9,
+   "system": "Round robin",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "fideId": "14",
+   "address": "Belgium",
+   "homepage": "https://www.skdworp.be/"
+  }
+ },
+ "1508162": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "SC Noris-Tarrasch Nürnberg 1873 e.V. via ChessProfi.com",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Nürnberg, Bayern",
+   "homepage": "https://chessprofi.com/turnier/vereinsmeisterschaft-202627-8d80746f#runden"
+  }
+ },
+ "1508166": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "SC Noris-Tarrasch Nürnberg 1873 e.V. via ChessProfi.com",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Nürnberg, Bayern",
+   "homepage": "https://chessprofi.com/turnier/vereinsmeisterschaft-202627-8d80746f#runden"
+  }
+ },
+ "1508179": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "De Bosscher Peter, FIDE-ID: 214205",
+   "rounds": 9,
+   "system": "Round robin",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "fideId": "14",
+   "address": "Belgium",
+   "homepage": "https://www.skdworp.be/"
+  }
+ },
+ "1508184": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "De Bosscher Peter, FIDE-ID: 214205",
+   "rounds": 9,
+   "system": "Round robin",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "fideId": "1",
+   "address": "Belgium",
+   "homepage": "https://www.skdworp.be/"
   }
  },
  "1508218": {
@@ -29161,6 +29761,13 @@
   "fetched": "2026-10-06T05:03:35+00:00",
   "details": {}
  },
+ "1508516": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 36,
+   "system": "Round robin"
+  }
+ },
  "1508517": {
   "fetched": "2026-10-01T04:32:54+00:00",
   "details": {
@@ -29172,6 +29779,32 @@
    ],
    "address": "Halwill Community hall, Halwill Junction, Devon",
    "homepage": "http://www.budechess.co.uk"
+  }
+ },
+ "1508526": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "system": "Round robin"
+  }
+ },
+ "1508531": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 28,
+   "system": "Round robin"
+  }
+ },
+ "1508534": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 36,
+   "system": "Round robin"
+  }
+ },
+ "1508537": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "system": "Round robin"
   }
  },
  "1508538": {
@@ -29705,6 +30338,32 @@
    ],
    "address": "Salone Monumentale di Palazzo Gotico, Piazza Cavalli, Piacenza",
    "homepage": "https://scacchiclubpiacenza.org/"
+  }
+ },
+ "1508727": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "SC Noris-Tarrasch Nürnberg1873 e.V.",
+   "rounds": 7,
+   "system": "Swiss-System"
+  }
+ },
+ "1508728": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "SC Noris-Tarrasch Nürnberg1873 e.V.",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Loni, Nürnberg"
+  }
+ },
+ "1508729": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "SC Noris-Tarrasch Nürnberg1873 e.V.",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Loni, Nürnberg"
   }
  },
  "1508730": {
@@ -33750,6 +34409,15 @@
    "homepage": "http://www.corum.tsf.org.tr"
   }
  },
+ "1510761": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Schachverband Unterfranken e.V.",
+   "rounds": 3,
+   "system": "Swiss-System for teams",
+   "address": "Unterfranken"
+  }
+ },
  "1510772": {
   "fetched": "2026-10-07T04:29:03+00:00",
   "details": {
@@ -35633,6 +36301,16 @@
    "homepage": "https://www.chessmanager.com/tournaments/5357438922522624"
   }
  },
+ "1511894": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Hermann Lorenz",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Mainz",
+   "regulationsUrl": "https://chess-results.com/Download\\Kalender\\2027_06_26_2027 Ausschreibung Vereinsmeisterschaft Sfr. Mainz.pdf"
+  }
+ },
  "1511896": {
   "fetched": "2026-10-08T04:42:07+00:00",
   "details": {
@@ -36364,6 +37042,14 @@
    ],
    "address": "Kingston Upon Thames",
    "homepage": "https://www.chessmanager.com/tournaments/6234007525261312"
+  }
+ },
+ "1512375": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Essen"
   }
  },
  "1512377": {
@@ -37497,6 +38183,20 @@
    ],
    "address": "Kyiv",
    "homepage": "https://www.chessmanager.com/tournaments/4944549492424704"
+  }
+ },
+ "1512829": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "1. SK Ottakring",
+   "rounds": 11,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "HTL Wien West Bibliothek 2. OG, 1160 Wien, Thaliastraße 125,",
+   "homepage": "http://www.sk-ottakring.at",
+   "regulationsUrl": "https://chess-results.com/Download\\Kalender\\2027_06_10_Ottakring_2026_2027_Blitzserie_Ausschreibung.pdf"
   }
  },
  "1512830": {
@@ -40748,6 +41448,16 @@
    "address": "Comrat, Scoala sportiva regionala de sah"
   }
  },
+ "1514692": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "ASK Réti",
+   "rounds": 7,
+   "system": "Round robin",
+   "address": "Zürich, Klublokal des ASK Réti",
+   "homepage": "https://www.screti.ch/reti-klubmeisterschaft.html"
+  }
+ },
  "1514696": {
   "fetched": "2026-11-09T00:34:35+00:00",
   "details": {
@@ -40909,6 +41619,19 @@
    "rounds": 5,
    "system": "Swiss-System",
    "address": "Križevci, prostorija kluba ŠK Križevci, Potočka 26"
+  }
+ },
+ "1514777": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Schachbund Rheinland-Pfalz e.V. via ChessProfi.com",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "homepage": "https://chessprofi.com/turnier/24-rheinland-pfalz-senioren-open-50-65-82c93def#r"
   }
  },
  "1514783": {
@@ -41816,6 +42539,14 @@
    "regulationsUrl": "https://jcss.cz/propozice/1-turnaj-26-27.pdf"
   }
  },
+ "1515165": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "SK GPOA Znojmo, spolek",
+   "rounds": 11,
+   "system": "Round robin"
+  }
+ },
  "1515166": {
   "fetched": "2026-10-10T04:31:48+00:00",
   "details": {
@@ -41865,6 +42596,22 @@
    ],
    "address": "TORIUM AVM",
    "homepage": "http://www.istanbul.tsf.org.tr/"
+  }
+ },
+ "1515173": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "SK GPOA Znojmo, spolek",
+   "rounds": 13,
+   "system": "Round robin"
+  }
+ },
+ "1515175": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "SK GPOA Znojmo, spolek",
+   "rounds": 11,
+   "system": "Round robin"
   }
  },
  "1515177": {
@@ -42418,6 +43165,14 @@
    ],
    "address": "SAMANDAĞ SAKLI ÇINAR DÜĞÜN SALONU",
    "homepage": "http://hatay.tsf.org.tr"
+  }
+ },
+ "1515564": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 11,
+   "system": "Round robin",
+   "address": "Sottrum"
   }
  },
  "1515566": {
@@ -45055,6 +45810,20 @@
    "homepage": "http://www.sachydobrovice.cz"
   }
  },
+ "1517057": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "SK Sparkasse Bad Vöslau",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "College Garden Hotel, 2540 Bad Vöslau, Johann Strauß-Str. 2",
+   "homepage": "https://skvoeslau.wordpress.com/",
+   "regulationsUrl": "https://chess-results.com/Download\\Kalender\\2027_06_20_2_1. Summer Summit Ausschreibung.pdf"
+  }
+ },
  "1517058": {
   "fetched": "2026-10-13T05:40:23+00:00",
   "details": {
@@ -45063,6 +45832,19 @@
    "system": "Swiss-System",
    "address": "Palazzolo Sull'Oglio",
    "homepage": "http://scacchifranciacorta.com"
+  }
+ },
+ "1517059": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Schachklub Sparkasse Bad Vöslau / Robert Baumfrisch",
+   "rounds": 11,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "College Garden Hotel, 2540 Bad Vöslau, Johann Strauß-Str. 2",
+   "regulationsUrl": "https://chess-results.com/Download\\Kalender\\2027_08_15_I__Penta Cup Ausschreibung.pdf"
   }
  },
  "1517060": {
@@ -47664,6 +48446,19 @@
    "homepage": "https://www.chessmanager.com/tournaments/5154951568424960"
   }
  },
+ "1518282": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Chatham",
+   "homepage": "https://www.chessmanager.com/tournaments/4706831706488832"
+  }
+ },
  "1518290": {
   "fetched": "2026-10-30T00:35:49+00:00",
   "details": {}
@@ -48845,6 +49640,32 @@
     "Rating international"
    ],
    "fideId": "505773"
+  }
+ },
+ "1519124": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Domenico Napolitano",
+   "rounds": 4,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "fideId": "505774"
+  }
+ },
+ "1519127": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Domenico Napolitano",
+   "rounds": 4,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "fideId": "505775"
   }
  },
  "1519128": {
@@ -53331,6 +54152,33 @@
    "address": "Espai Sociocultural - Sant Joan de Moró"
   }
  },
+ "1521297": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Wolfgang Fiedler",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "address": "Bodenmais"
+  }
+ },
+ "1521300": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Wolfgang Fiedler",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "address": "Bodenmais"
+  }
+ },
+ "1521302": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Wolfgang Fiedler",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "address": "Bodenmais"
+  }
+ },
  "1521312": {
   "fetched": "2026-10-18T03:13:55+00:00",
   "details": {
@@ -56410,6 +57258,17 @@
    "address": "Արտաշատ"
   }
  },
+ "1522891": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Ambrus Lajos AO",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ]
+  }
+ },
  "1522892": {
   "fetched": "2026-10-21T00:41:17+00:00",
   "details": {
@@ -58282,6 +59141,19 @@
     "Rating international"
    ],
    "address": "ASTRA, centrum volného času, Frenštát pod Radhoštěm"
+  }
+ },
+ "1523924": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Associação de Xadrez de Lisboa",
+   "rounds": 7,
+   "system": "Swiss-System for teams",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Vários (a inidicar ronda a ronda no campo GoogleMaps)",
+   "homepage": "https://axadrezlisboa.pt"
   }
  },
  "1523926": {
@@ -65235,6 +66107,48 @@
    "homepage": "https://londonfidecongress.com/southall-congress"
   }
  },
+ "1526880": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Sainbayar Tserendorj, IA, IO, FST",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Parkside Yards, Southall, UB1 1GH",
+   "homepage": "https://londonfidecongress.com/southall-congress"
+  }
+ },
+ "1526881": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Sainbayar Tserendorj, IA, IO, FST",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Parkside Yards, Southall, UB1 1GH",
+   "homepage": "https://londonfidecongress.com/southall-congress"
+  }
+ },
+ "1526882": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Sainbayar Tserendorj, IA, IO, FST",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Parkside Yards, Southall, UB1 1GH",
+   "homepage": "https://londonfidecongress.com/southall-congress"
+  }
+ },
  "1526905": {
   "fetched": "2026-10-26T00:43:05+00:00",
   "details": {
@@ -65284,6 +66198,13 @@
    ],
    "address": "Kaunas, Griunvaldo 8",
    "homepage": "https://www.facebook.com/G8Sachmatai"
+  }
+ },
+ "1526935": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 6,
+   "system": "Swiss-System"
   }
  },
  "1526961": {
@@ -66335,6 +67256,19 @@
     "Rating national"
    ],
    "address": "Club Ajedrez Puerta Elvira"
+  }
+ },
+ "1527542": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "A.Sainbayar",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Parkside Yards, UB1 1GH",
+   "homepage": "https://londonfidecongress.com/southall-junior-rapid"
   }
  },
  "1527545": {
@@ -68712,6 +69646,16 @@
    "regulationsUrl": "https://chess.hu/wp-content/uploads/2026/09/2026-2027-Rapid-sakkversenysorozat-2.-allomas.pdf"
   }
  },
+ "1528820": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Debreceni Sakkbarátok Klubja",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Wass Albert Kultúrház, Mikepércs Kossuth utca 1.",
+   "regulationsUrl": "https://chess.hu/wp-content/uploads/2026/09/2026-2027-Rapid-sakkversenysorozat-2.-allomas.pdf"
+  }
+ },
  "1528821": {
   "fetched": "2026-11-12T00:33:28+00:00",
   "details": {
@@ -69023,6 +69967,14 @@
    ],
    "address": "thermopulon 106 Haidari",
    "homepage": "https://mahiteshaidariou.blogspot.com/"
+  }
+ },
+ "1528947": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 4,
+   "system": "Swiss-System",
+   "address": "Essen"
   }
  },
  "1528949": {
@@ -70301,6 +71253,42 @@
    "rounds": 7,
    "system": "Swiss-System",
    "address": "Šiauliai"
+  }
+ },
+ "1529515": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "ŠK Casper, Zadar",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Zadar, Centar za mlade Zadar, Stjepana Radića 11c"
+  }
+ },
+ "1529516": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "ŠK Casper, Zadar",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Zadar, Centar za mlade Zadar, Stjepana Radića 11c"
+  }
+ },
+ "1529517": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "ŠK Casper, Zadar",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Zadar, Centar za mlade Zadar, Stjepana Radića 11c"
   }
  },
  "1529519": {
@@ -77346,6 +78334,71 @@
    "address": "Karpathou 8, PETROUPOLI"
   }
  },
+ "1532844": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Dassisti Alberto",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Gressoney-Saint-Jean, ITA",
+   "homepage": "https://vesus.org/tournament/yrJNyKX3"
+  }
+ },
+ "1532846": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Dassisti Alberto",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Gressoney-Saint-Jean, ITA",
+   "homepage": "https://vesus.org/tournament/MLOg_rJ_"
+  }
+ },
+ "1532847": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Dassisti Alberto",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Gressoney-Saint-Jean, ITA",
+   "homepage": "https://vesus.org/tournament/1GTCOEho"
+  }
+ },
+ "1532848": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Dassisti Alberto",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Gressoney-Saint-Jean, ITA",
+   "homepage": "https://vesus.org/tournament/-9NhnD13"
+  }
+ },
+ "1532849": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Dassisti Alberto",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Gressoney-Saint-Jean, ITA",
+   "homepage": "https://vesus.org/tournament/bFXls5EF"
+  }
+ },
  "1532850": {
   "fetched": "2026-11-02T00:33:57+00:00",
   "details": {
@@ -78466,6 +79519,18 @@
    "rounds": 5,
    "system": "Swiss-System",
    "address": "Holzkirchen"
+  }
+ },
+ "1533284": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "ŠK Casper, Zadar",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Zadar, Centar za mlade Zadar, Stjepana Radića 11c"
   }
  },
  "1533286": {
@@ -82323,6 +83388,20 @@
    "system": "Swiss-System"
   }
  },
+ "1535153": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Claudio Boschetti - Swiss CHess Tour",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "fideId": "507826",
+   "address": "Ex Amici Via delle Scuole 20, CH-6900 Lugano-Paradiso",
+   "homepage": "http://www.swisschesstour.com"
+  }
+ },
  "1535155": {
   "fetched": "2026-11-06T00:34:04+00:00",
   "details": {
@@ -82330,6 +83409,20 @@
    "rounds": 6,
    "system": "Swiss-System",
    "address": "Atrium Mall Arad"
+  }
+ },
+ "1535156": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Claudio Boschetti - Swiss CHess Tour",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "fideId": "507827",
+   "address": "Ex Amici Via delle Scuole 20, CH-6900 Lugano-Paradiso",
+   "homepage": "http://www.swisschesstour.com"
   }
  },
  "1535157": {
@@ -82439,6 +83532,18 @@
    "rounds": 6,
    "system": "Swiss-System",
    "address": "Atrium Mall Arad"
+  }
+ },
+ "1535177": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Murray Whyte",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Castlehill Chess Club, Dundee"
   }
  },
  "1535179": {
@@ -83239,6 +84344,33 @@
    ],
    "address": "Šenturška gora",
    "homepage": "http://sah-cerklje.si"
+  }
+ },
+ "1535666": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Claudio Boschetti - Swiss CHess Tour",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Chappelenhof, Kapellstrasse 4, 5610 Wohlen",
+   "homepage": "http://www.swisschesstour.com"
+  }
+ },
+ "1535671": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Claudio Boschetti - Swiss CHess Tour",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "fideId": "491617",
+   "address": "Albergo Ristorante Svizzero - Via Famiglia Avv. Scacchi 13 - CH-6825 Capolago",
+   "homepage": "http://www.swisschesstour.com"
   }
  },
  "1535709": {
@@ -84538,6 +85670,16 @@
    "homepage": "http://WWW.PALACIODEPIONEROS.ES"
   }
  },
+ "1536008": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Schachklub Sparkasse Bad Vöslau / Robert Baumfrisch",
+   "rounds": 1,
+   "system": "Swiss-System",
+   "address": "College Garden Hotel, 2540 Bad Vöslau, Johann Strauß-Str. 2",
+   "homepage": "http://www.schachclub.at/"
+  }
+ },
  "1536013": {
   "fetched": "2026-11-07T00:31:19+00:00",
   "details": {
@@ -85353,6 +86495,15 @@
    "system": "Swiss-System",
    "address": "EACM Calouste Gulbenkian de Braga",
    "homepage": "https://juventudecuriosa.wixsite.com/juventude-curiosa"
+  }
+ },
+ "1536226": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Phenn, Jan-Niklas",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "Reichenbach"
   }
  },
  "1536229": {
@@ -92555,6 +93706,62 @@
    "address": "Լոռի մարզ ,ք.Ստեփանավան"
   }
  },
+ "1539280": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "SV Raika Rapid Feffernitz",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "A-9710 Feistritz Drau",
+   "homepage": "http://www.schach-feffernitz.com/",
+   "regulationsUrl": "https://chess-results.com/Download\\Kalender\\2027_08_21_Ausschreibung Sommer 2027 web.pdf"
+  }
+ },
+ "1539281": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "SV Raika Rapid Feffernitz",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "A-9710 Feistritz Drau",
+   "homepage": "http://www.schach-feffernitz.com/",
+   "regulationsUrl": "https://chess-results.com/Download\\Kalender\\2027_08_21_Ausschreibung Sommer 2027 web.pdf"
+  }
+ },
+ "1539282": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "SV Raika Rapid Feffernitz",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "A-9710 Feistritz Drau",
+   "homepage": "http://www.schach-feffernitz.com/",
+   "regulationsUrl": "https://chess-results.com/Download\\Kalender\\2027_08_21_Ausschreibung Sommer 2027 web.pdf"
+  }
+ },
+ "1539283": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "SV Raika Rapid Feffernitz",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "9710 Feistritz Drau",
+   "homepage": "https://www.feffernitz-open-2015.com/"
+  }
+ },
  "1539292": {
   "fetched": "2026-11-12T00:33:28+00:00",
   "details": {
@@ -94615,6 +95822,14 @@
  "1540111": {
   "fetched": "2026-11-27T00:34:38+00:00",
   "details": {}
+ },
+ "1540112": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 8,
+   "system": "Swiss-System",
+   "address": "Vandoeuvre"
+  }
  },
  "1540113": {
   "fetched": "2026-11-13T00:33:14+00:00",
@@ -102010,6 +103225,15 @@
    "address": "Abdulezizli, 30 Feyruz Hajili, Baku"
   }
  },
+ "1543443": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Carl Stephens",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "Darlington Chess Club."
+  }
+ },
  "1543450": {
   "fetched": "2026-11-17T00:33:17+00:00",
   "details": {
@@ -102163,6 +103387,18 @@
    "rounds": 5,
    "system": "Swiss-System",
    "address": "KD Deskle, Srebrničeva 10, 5210 Deskle"
+  }
+ },
+ "1543540": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "FPX",
+   "rounds": 7,
+   "system": "KO-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Clubes"
   }
  },
  "1543541": {
@@ -108931,6 +110167,16 @@
    ],
    "fideId": "512543",
    "address": "Beograd"
+  }
+ },
+ "1546777": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Club Ajedrez Puerta Elvira",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "club ajedrez Puerta Elvira",
+   "homepage": "https://clubajedrezpuertaelvira.eu/"
   }
  },
  "1546779": {
@@ -116265,6 +117511,19 @@
   "fetched": "2026-11-25T00:35:16+00:00",
   "details": {}
  },
+ "1550071": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Grand Echiquier Lausanne",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Chemin de Renou 2, 1005 Lausanne",
+   "homepage": "https://www.gelchess.ch"
+  }
+ },
  "1550072": {
   "fetched": "2026-11-25T00:35:16+00:00",
   "details": {
@@ -116834,6 +118093,18 @@
    "system": "Swiss-System",
    "address": "Soc. Rec. OUTEIRENSE-Est. Principal do Outeiro 847, 2785-520 S. Domingos de Rana",
    "homepage": "https://axadrezlisboa.pt"
+  }
+ },
+ "1550227": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Chess Club Brda, Split",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Solta [CRO], Grohote, House of culture"
   }
  },
  "1550230": {
@@ -118979,6 +120250,19 @@
    "address": "Görlitz"
   }
  },
+ "1551269": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Schachclub Kirchberg",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Aula Sekundarschule, Solothurnstrasse 5, 3422 Kirchberg",
+   "homepage": "http://www.sckirchberg.ch"
+  }
+ },
  "1551278": {
   "fetched": "2026-11-27T00:34:38+00:00",
   "details": {
@@ -119032,6 +120316,18 @@
    "rounds": 7,
    "system": "Swiss-System",
    "address": "Görlitz"
+  }
+ },
+ "1551304": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Club des Amateurs d'Echecs Genève",
+   "rounds": 7,
+   "system": "Round robin",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Genève"
   }
  },
  "1551307": {
@@ -120586,6 +121882,90 @@
    "rounds": 3,
    "system": "Round robin for teams",
    "address": "Kulturni centar Rovišće, Trg hrvatskih branitelja 2"
+  }
+ },
+ "1551901": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Sainbayar Tserendorj, IA, IO, FST",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Parkside Yards, Southall, UB1 1GH",
+   "homepage": "https://londonfidecongress.com/southall-congress"
+  }
+ },
+ "1551902": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Sainbayar Tserendorj, IA, IO, FST",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Parkside Yards, Southall, UB1 1GH",
+   "homepage": "https://londonfidecongress.com/southall-congress"
+  }
+ },
+ "1551904": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Sainbayar Tserendorj, IA, IO, FST",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Parkside Yards, Southall, UB1 1GH",
+   "homepage": "https://londonfidecongress.com/southall-congress"
+  }
+ },
+ "1551908": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Sainbayar Tserendorj, IA, IO, FST",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Parkside Yards, Southall, UB1 1GH",
+   "homepage": "https://londonfidecongress.com/southall-congress"
+  }
+ },
+ "1551909": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Sainbayar Tserendorj, IA, IO, FST",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Parkside Yards, Southall, UB1 1GH",
+   "homepage": "https://londonfidecongress.com/southall-congress"
+  }
+ },
+ "1551910": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Sainbayar Tserendorj, IA, IO, FST",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Parkside Yards, Southall, UB1 1GH",
+   "homepage": "https://londonfidecongress.com/southall-congress"
   }
  },
  "1551928": {
@@ -126314,6 +127694,16 @@
    "homepage": "https://congress.org.uk/congress/856/home"
   }
  },
+ "1553891": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Colmar Echecs",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Colmar",
+   "homepage": "https://sharly-chess.com/o/colmar-echecs"
+  }
+ },
  "1553902": {
   "fetched": "2026-11-29T00:36:03+00:00",
   "details": {
@@ -127905,6 +129295,19 @@
    "homepage": "https://www.fsajedrez.com/"
   }
  },
+ "1554804": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "SK Bremen Nord",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Charlotte-Wolff-Allee 14, 28717 Bremen",
+   "homepage": "http://www.skbn-online.de"
+  }
+ },
  "1554808": {
   "fetched": "2026-11-30T00:36:46+00:00",
   "details": {
@@ -128605,6 +130008,21 @@
    ],
    "address": "Czeladź",
    "homepage": "https://www.chessmanager.com/tournaments/6311638425796608"
+  }
+ },
+ "1555161": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Nordic Chess Festival ry",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "fideId": "513757",
+   "address": "Kangasala Areena, Finnentie 37, Kangasala, Finland",
+   "homepage": "http://www.nordicchess.fi"
   }
  },
  "1555164": {
@@ -130234,6 +131652,33 @@
    "rated": [
     "Rating international"
    ]
+  }
+ },
+ "1555824": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "CC Pula, Pula",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "fideId": "514205",
+   "address": "Pula, Hotel Park Plaza Histria (Congress hall)",
+   "homepage": "http://www.skpula.hr"
+  }
+ },
+ "1555825": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "CC Pula, Pula",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Pula, Hotel Park Plaza Histria (Congress hall)",
+   "homepage": "http://www.skpula.hr"
   }
  },
  "1555827": {
@@ -132343,6 +133788,15 @@
    "rounds": 6,
    "system": "Swiss-System",
    "address": "Escuela Ajedrez Castellón (C/ Doctor Fleming, 21))"
+  }
+ },
+ "1556743": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Max Ramsauer",
+   "rounds": 10,
+   "system": "Swiss-System",
+   "address": "Romanshorn"
   }
  },
  "1556794": {
@@ -139783,6 +141237,15 @@
    "homepage": "https://sahovskisavezns.com/sr_rs/2026/12/05/ekipno-prvenstvo-srednjih-skola-voj"
   }
  },
+ "1559214": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Thomas Müller",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "address": "Bad HerrenAlb"
+  }
+ },
  "1559216": {
   "fetched": "2026-12-06T00:35:28+00:00",
   "details": {
@@ -141103,6 +142566,16 @@
    "address": "Čerin"
   }
  },
+ "1560141": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Wolfgang Kassubek",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "Schweinfurt",
+   "regulationsUrl": "https://chess-results.com/Download\\Kalender\\2027_01_24_Regionales Kinderschachturnier U8 Schweinfurt.pdf"
+  }
+ },
  "1560143": {
   "fetched": "2026-12-07T00:36:00+00:00",
   "details": {
@@ -141113,6 +142586,19 @@
    ],
    "address": "Firma Trigonos ZT-GmbH (Innsbrucker Straße 77, 6130 Schwaz)",
    "regulationsUrl": "https://chess-results.com/Download\\Kalender\\2027_01_06_Ausschreibung-Dreikoenig-2027.pdf"
+  }
+ },
+ "1560147": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "ZANGLA GIUSEPPE",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Barcellona P.G., ITA",
+   "homepage": "https://vesus.org/tournament/1796318493676_bvmn"
   }
  },
  "1560153": {
@@ -141781,6 +143267,32 @@
    "homepage": "http://www.sachkobylisy.com"
   }
  },
+ "1560386": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "ZANGLA GIUSEPPE",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Barcellona P.G., ITA",
+   "homepage": "https://vesus.org/tournament/1796318493676_j96j"
+  }
+ },
+ "1560388": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "ZANGLA GIUSEPPE",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Barcellona P.G., ITA",
+   "homepage": "https://vesus.org/tournament/1796318493676_s5u4"
+  }
+ },
  "1560389": {
   "fetched": "2026-12-07T00:36:00+00:00",
   "details": {
@@ -141798,6 +143310,18 @@
    "system": "Swiss-System",
    "address": "Dom kultúry Považské Podhradie",
    "homepage": "http://www.skpp.sk"
+  }
+ },
+ "1560407": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Húsavík",
+   "homepage": "https://www.chessmanager.com/tournaments/5091775371935744"
   }
  },
  "1560409": {
@@ -141841,6 +143365,1716 @@
    "homepage": "http://faroechess.com"
   }
  },
+ "1560477": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "ДИТЯЧИЙ ШАХОВИЙ ПРОСТІР \"ЕРУДИТ\"",
+   "rounds": 7,
+   "system": "Swiss-System for teams",
+   "address": "м.Миколаїв"
+  }
+ },
+ "1560479": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Thess C.A.“WHITE TOWER”-C.C. \"TO HRONIKO\"-C.A. \"Moudanion\"-E.S.S.T-H",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "fideId": "512129",
+   "address": "22 Papafi Street, P.O. 546 39, Thessaloniki",
+   "homepage": "https://skakithessaloniki.gr/"
+  }
+ },
+ "1560493": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Gerontopoulos Prodromos (4214463), C.C. Ionias Thessalonikis-C. A. Delta Axiou",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "fideId": "514244",
+   "address": "Public Library Neas Magnisias, P.O. 57008, Ionia - Thessaloniki",
+   "homepage": "https://chessioniasthess.wordpress.com/2026/12/02/6th-far-west-thessaloniki-ches"
+  }
+ },
+ "1560522": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "ŽŠK Maribor Poligram",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Srednja gradbena šola in gimnazija Maribor",
+   "homepage": "https://www.zsk.si/open-okt-2026/"
+  }
+ },
+ "1560544": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 7,
+   "system": "Swiss-System"
+  }
+ },
+ "1560546": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "OÖ Landesverband",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Aschacher Veranstaltungszentrum, Bahnhofstraße 6, 4082 Aschach/Donau"
+  }
+ },
+ "1560547": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "OÖ Landesverband",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Aschacher Veranstaltungszentrum, Bahnhofstraße 6, 4082 Aschach/Donau"
+  }
+ },
+ "1560548": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "OÖ Landesverband",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Aschacher Veranstaltungszentrum, Bahnhofstraße 6, 4082 Aschach/Donau"
+  }
+ },
+ "1560549": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "OÖ Landesverband",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Aschacher Veranstaltungszentrum, Bahnhofstraße 6, 4082 Aschach/Donau"
+  }
+ },
+ "1560550": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "OÖ Landesverband",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Aschacher Veranstaltungszentrum, Bahnhofstraße 6, 4082 Aschach/Donau"
+  }
+ },
+ "1560551": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 7,
+   "system": "Swiss-System"
+  }
+ },
+ "1560553": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "OÖ Landesverband",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Aschacher Veranstaltungszentrum, Bahnhofstraße 6, 4082 Aschach/Donau"
+  }
+ },
+ "1560574": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 9,
+   "system": "Round robin"
+  }
+ },
+ "1560588": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Streatham & Brixton Chess Club",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Thomas' Café, St Thomas' Church, Telford Avenue, SW2 4XW",
+   "homepage": "https://streathamchess.org/"
+  }
+ },
+ "1560594": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Primăria Comunei Țuțora & Șah în școală",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "Școala Gimnazială Țuțora",
+   "homepage": "http://sahinscoala.org"
+  }
+ },
+ "1560597": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Primăria Comunei Țuțora & Șah în școală",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "Școala Gimnazială Țuțora",
+   "homepage": "http://sahinscoala.org"
+  }
+ },
+ "1560598": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Haladás VSE, Szombathelyi SI, Győri Sakk-kör",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Haladás Sportkomplexum, Szombathely, Rohonci u. 3."
+  }
+ },
+ "1560600": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Haladás VSE, Szombathelyi SI, Győri Sakk-kör",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Haladás Sportkomplexum, Szombathely, Rohonci u. 3."
+  }
+ },
+ "1560603": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Primăria Comunei Țuțora & Șah în școală",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "Școala Gimnazială Țuțora",
+   "homepage": "http://sahinscoala.org"
+  }
+ },
+ "1560607": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "SV Turm Lahnstein - Friedhelm Schneider",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Lahnstein"
+  }
+ },
+ "1560608": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Ռաֆայել Վահանյանի ՇՄՄ",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "ք․Երևան , Ս․Տարոնցի 11"
+  }
+ },
+ "1560613": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Детски образователен център ЕЛИТ, Шахматен клуб ЕЛИТ, БФШ 2022",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "ул. „Хисаря“ 3А, ж.к. „Света Троица“, район Илинден, София",
+   "homepage": "https://elit4kids.com/detski-shahmaten-turnir-koledni-zvezdi-elit-20-12-2026/"
+  }
+ },
+ "1560621": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Sahovski klub Kralj",
+   "rounds": 5,
+   "system": "Round robin"
+  }
+ },
+ "1560622": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Sahovski klub Kralj",
+   "rounds": 5,
+   "system": "Round robin"
+  }
+ },
+ "1560623": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Sahovski klub Kralj",
+   "rounds": 5,
+   "system": "Round robin"
+  }
+ },
+ "1560625": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Sahovski klub Kralj",
+   "rounds": 5,
+   "system": "Round robin"
+  }
+ },
+ "1560626": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Sahovski klub Kralj",
+   "rounds": 5,
+   "system": "Round robin"
+  }
+ },
+ "1560627": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Sahovski klub Kralj",
+   "rounds": 5,
+   "system": "Round robin"
+  }
+ },
+ "1560628": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Sahovski klub Kralj",
+   "rounds": 5,
+   "system": "Round robin"
+  }
+ },
+ "1560629": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "THE ISLAND SCHOOL, SHAH MAT MASTERS CHESS ACADEMY",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "THE ISLAND SCHOOL"
+  }
+ },
+ "1560630": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Primăria Comunei Țuțora & Șah în școală",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "Școala Gimnazială Țuțora",
+   "homepage": "http://sahinscoala.org"
+  }
+ },
+ "1560631": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Sahovski klub Kralj",
+   "rounds": 5,
+   "system": "Round robin"
+  }
+ },
+ "1560632": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Sahovski klub Kralj",
+   "rounds": 5,
+   "system": "Round robin"
+  }
+ },
+ "1560633": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Sahovski klub Kralj",
+   "rounds": 5,
+   "system": "Round robin"
+  }
+ },
+ "1560634": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "THE ISLAND SCHOOL, SHAH MAT MASTERS CHESS ACADEMY",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "THE ISLAND SCHOOL"
+  }
+ },
+ "1560637": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "THE ISLAND SCHOOL, SHAH MAT MASTERS CHESS ACADEMY",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "THE ISLAND SCHOOL"
+  }
+ },
+ "1560642": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Primaria Comunei Țuțora & Șah în școală",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "Școala Gimnazială Țuțora",
+   "homepage": "http://sahinscoala.org"
+  }
+ },
+ "1560647": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Polichni Chess Club",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "Σκακιστικός Όμιλος Πολίχνης",
+   "homepage": "http://www.sopchess.gr"
+  }
+ },
+ "1560652": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 8,
+   "system": "Swiss-System"
+  }
+ },
+ "1560657": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Tehnički organizator ŠK Krapina",
+   "rounds": 11,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Restoran KTC Krapina, Bobovje 52C"
+  }
+ },
+ "1560658": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Tehnički organizator ŠK Krapina",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Restoran KTC Krapina, Bobovje 52C"
+  }
+ },
+ "1560660": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "სამეგრელო-ზემო სვანეთის ჭადრაკის ფედერაცია, ფოთის საჭადრაკო კლუბი ''ნანა''",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "ფოთი"
+  }
+ },
+ "1560663": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Ankara GSİM & TSF Ankara İl Temsilciliği",
+   "rounds": 5,
+   "system": "Swiss-System for teams",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Sincan Spor Kompleksi",
+   "homepage": "http://ankara.tsf.org.tr"
+  }
+ },
+ "1560664": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Ankara GSİM & TSF Ankara İl Temsilciliği",
+   "rounds": 6,
+   "system": "Swiss-System for teams",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Sincan Spor Kompleksi",
+   "homepage": "http://ankara.tsf.org.tr"
+  }
+ },
+ "1560666": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "SprengSchach Wil",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "address": "Wil (SG)",
+   "homepage": "http://sprengschach.ch"
+  }
+ },
+ "1560667": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "სამეგრელო-ზემო სვანეთის ჭადრაკის ფედერაცია, ფოთის საჭადრაკო კლუბი ''ნანა''",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "ფოთი"
+  }
+ },
+ "1560670": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "სამეგრელო-ზემო სვანეთის ჭადრაკის ფედერაცია, ფოთის საჭადრაკო კლუბი ''ნანა''",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "ფოთი"
+  }
+ },
+ "1560677": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "CLUB DE AJEDREZ CONIL",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "PABELLON TORRE DE GUZMAN",
+   "homepage": "http://WWW.CLUBDEAJEDREZCONIL.COM"
+  }
+ },
+ "1560680": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "სამეგრელო-ზემო სვანეთის ჭადრაკის ფედერაცია, ფოთის საჭადრაკო კლუბი ''ნანა''",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "ფოთი"
+  }
+ },
+ "1560682": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 7,
+   "system": "Swiss-System"
+  }
+ },
+ "1560690": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "სამეგრელო-ზემო სვანეთის ჭადრაკის ფედერაცია, ფოთის საჭადრაკო კლუბი ''ნანა''",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "ფოთი"
+  }
+ },
+ "1560697": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "CLUB DE AJEDREZ CONIL",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "PABELLON TORRE DE GUZMAN (CONIL DE LA FRONTERA)",
+   "homepage": "http://WWW.CLUBDEAJEDREZCONIL.COM"
+  }
+ },
+ "1560703": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "CLUB DE AJEDREZ CONIL",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "PABELLON TORRE DE GUZMAN",
+   "homepage": "http://WWW.CLUBDEAJEDREZCONIL.COM"
+  }
+ },
+ "1560706": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "Essen-Mülheim"
+  }
+ },
+ "1560708": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "Essen/Mülheim"
+  }
+ },
+ "1560709": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "Essen/Mülheim"
+  }
+ },
+ "1560714": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Dům dětí a mládeže Třebíč, ŠK Caissa Třebíč",
+   "rounds": 6,
+   "system": "Swiss-System for teams",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Třebíč",
+   "homepage": "http://www.ddmtrebic.cz"
+  }
+ },
+ "1560715": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Dům dětí a mládeže Třebíč, ŠK Caissa Třebíč",
+   "rounds": 6,
+   "system": "Swiss-System for teams",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Třebíč",
+   "homepage": "http://www.ddmtrebic.cz"
+  }
+ },
+ "1560716": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Dům dětí a mládeže Třebíč, ŠK Caissa Třebíč",
+   "rounds": 6,
+   "system": "Round robin for teams",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Třebíč",
+   "homepage": "http://www.ddmtrebic.cz"
+  }
+ },
+ "1560720": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "SC Mutschellen",
+   "rounds": 21,
+   "system": "Round robin",
+   "address": "AZB Widen",
+   "homepage": "http://schachclub-mutschellen.ch"
+  }
+ },
+ "1560721": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Община Карлово",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "fideId": "513610",
+   "address": "гр. Карлово, зала „Васил Караиванов“, в сградата на общината."
+  }
+ },
+ "1560723": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Община Карлово",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "fideId": "513610",
+   "address": "гр. Карлово, зала „Васил Караиванов“, в сградата на общината."
+  }
+ },
+ "1560724": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Ucar rayon UGİŞM",
+   "rounds": 11,
+   "system": "Swiss-System",
+   "address": "Ucar"
+  }
+ },
+ "1560732": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "SC Mutschellen",
+   "rounds": 21,
+   "system": "Round robin",
+   "address": "AZB Widen",
+   "homepage": "http://schachclub-mutschellen.ch"
+  }
+ },
+ "1560734": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "NEP & EAP",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Parko Eirinis, Patras University"
+  }
+ },
+ "1560741": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Zaqatala UGISM",
+   "rounds": 5,
+   "system": "Swiss-System"
+  }
+ },
+ "1560742": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Sak Argonaytis",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "3rd Dimotiko Sxoleio (Kyprou 119)",
+   "homepage": "https://drive.google.com/file/d/1YvzlMVcnthv-9B-ErSRarH67nmP_Y_5m/view"
+  }
+ },
+ "1560751": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "LINEŠA",
+   "rounds": 5,
+   "system": "Swiss-System for teams",
+   "address": "Visaginas"
+  }
+ },
+ "1560759": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Malbork",
+   "homepage": "https://www.chessmanager.com/tournaments/5976172666159104"
+  }
+ },
+ "1560760": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "ŠK ZIKUDA Turnov, z.s.",
+   "rounds": 7,
+   "system": "Swiss-System for teams",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "SUPŠ Turnov – Skálova 373, Turnov",
+   "homepage": "https://www.sachyturnov.cz"
+  }
+ },
+ "1560761": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "ŠK ZIKUDA Turnov, z.s.",
+   "rounds": 7,
+   "system": "Swiss-System for teams",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "SUPŠ Turnov – Skálova 373, Turnov",
+   "homepage": "https://www.sachyturnov.cz"
+  }
+ },
+ "1560762": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "ŠK ZIKUDA Turnov, z.s.",
+   "rounds": 7,
+   "system": "Swiss-System for teams",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "SUPŠ Turnov – Skálova 373, Turnov",
+   "homepage": "https://www.sachyturnov.cz"
+  }
+ },
+ "1560763": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "APO Kotinos Athinon",
+   "system": "Round robin",
+   "address": "Spetson 81B, Athina 11362"
+  }
+ },
+ "1560765": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Gehörlosensport Events GmbH , Schloß 2b , 2542 Kottingbrunn, Austria",
+   "rounds": 7,
+   "system": "Swiss-System for teams",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Foyer C , Olympiaworld Innsbruck, Olympiastreet 10, 6020 Innsbruck, Austria",
+   "homepage": "http://www.schachburg.at"
+  }
+ },
+ "1560767": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "TEPLICE CHESS CLUB, Srbice 139, 415 01 Teplice",
+   "rounds": 15,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "TEPLICE CHESS CLUB, Masarykova 1233/82, 415 01 Teplice (1. patro)",
+   "homepage": "http://www.teplicechessclub.cz"
+  }
+ },
+ "1560770": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Rodriguez Rodriguez, Luis J. 22249060",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Santurtzi (Bizkaia) SPAIN"
+  }
+ },
+ "1560773": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Gehörlosensport Events GmbH , Schloß 2b , 2542 Kottingbrunn, Austria",
+   "rounds": 13,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Foyer C , Olympiaworld Innsbruck, Olympiastreet 10, 6020 Innsbruck, Austria",
+   "homepage": "http://www.schachburg.at"
+  }
+ },
+ "1560778": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Rodriguez Rodriguez, Luis J. 22249060",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Santurtzi (Bizkaia) SPAIN"
+  }
+ },
+ "1560787": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Gehörlosensport Events GmbH , Schloß 2b , 2542 Kottingbrunn, Austria",
+   "rounds": 13,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Foyer C , Olympiaworld Innsbruck, Olympiastreet 10, 6020 Innsbruck, Austria",
+   "homepage": "http://www.schachburg.at"
+  }
+ },
+ "1560788": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Rodriguez Rodriguez, Luis J. 22249060",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Santurtzi (Bizkaia) SPAIN"
+  }
+ },
+ "1560793": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Deciji kulturno-obrazovni centar",
+   "rounds": 7,
+   "system": "Swiss-System"
+  }
+ },
+ "1560797": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Vladmoro",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "homepage": "https://my.chesspairings.org/t.php?c=oY1TLM0w"
+  }
+ },
+ "1560800": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Deciji kulturno rekreativni centar, Nis",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ]
+  }
+ },
+ "1560802": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "CE Sion",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Sion"
+  }
+ },
+ "1560803": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Schach am Attersee",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "Klimtschiff, Atterseerundfahrt",
+   "regulationsUrl": "https://chess-results.com/Download\\Kalender\\2027_04_24_Schwimmendes Schachturnier.pdf"
+  }
+ },
+ "1560817": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "C/Pastor Miguel Blanco Ferrer, Local 1"
+  }
+ },
+ "1560818": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Rodriguez Rodriguez, Luis J. 22249060",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Santurtzi (Bizkaia) SPAIN"
+  }
+ },
+ "1560821": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Komise mládeže SŠS",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ]
+  }
+ },
+ "1560823": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Helsingin Shakkiliitto (HSL)",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Helsinki",
+   "homepage": "http://www.shakki.net/liitot/HSL/"
+  }
+ },
+ "1560830": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Wolverhampton Chess Club",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "address": "Forty Four Club, Spring Road, Wolverhampton",
+   "homepage": "https://wolverhamptonchess.club/Christmas-Blitz/"
+  }
+ },
+ "1560844": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Schachjugend Bochum",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Hattingen"
+  }
+ },
+ "1560845": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "ШШ Перший хід",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "address": "м,Ужгород вул.Університетська 14"
+  }
+ },
+ "1560849": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Kalesis Nikolaos",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "KARPATHOU 8, PETROUPOLI"
+  }
+ },
+ "1560854": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "İdrisov Academy",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "address": "Nəcəfqulu Rəfiyev 25a"
+  }
+ },
+ "1560857": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "ФШВО",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Вінниця"
+  }
+ },
+ "1560864": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Casa do Povo de Mangualde",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ]
+  }
+ },
+ "1560866": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "SOXalandriou",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Averof 4, Chalandri, 152 32, Athens, Greece",
+   "homepage": "https://www.halandrichess.gr/"
+  }
+ },
+ "1560867": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "SOXalandriou",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "address": "Averof 4, Chalandri, 152 32, Athens, Greece",
+   "homepage": "https://www.halandrichess.gr/"
+  }
+ },
+ "1560873": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Α.Ο. ΑΓΡΙΑΣ ΜΑΓΝΗΣΙΑΣ «ΑΘΛΟΣ»",
+   "rounds": 6,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "fideId": "499233",
+   "address": "HOTEL VALIS AGRIA",
+   "homepage": "http://topionaki.blogspot.com/"
+  }
+ },
+ "1560879": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Wiener Schachverband",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Haus des Schachsports, Spielmannplatz 1, 1020 Wien"
+  }
+ },
+ "1560881": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Wiener Schachverband",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Haus des Schachsports, Spielmannplatz 1, 1020 Wien"
+  }
+ },
+ "1560893": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Под егида и с организация на Българска спортна федерация по шахмат ЕИК 207550917",
+   "rounds": 8,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "42.1381,24.7416",
+   "homepage": "https://www.youtube.com/watch?v=vP0GOQ2-Mzg&t=0s"
+  }
+ },
+ "1560897": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "GD BASQUETE DE LEÇA",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "address": "Sede do GD Basquete de Leça - Rua Moinho de Vento 88, Leça da Palmeira"
+  }
+ },
+ "1560899": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "ŠK Trzin",
+   "rounds": 7,
+   "system": "Round robin",
+   "address": "Trzin"
+  }
+ },
+ "1560908": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 5,
+   "system": "Swiss-System"
+  }
+ },
+ "1560909": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 5,
+   "system": "Swiss-System"
+  }
+ },
+ "1560912": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 5,
+   "system": "Swiss-System"
+  }
+ },
+ "1560914": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Talvsamband Føroyar",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "homepage": "http://www.faroechess.com"
+  }
+ },
+ "1560916": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Schachklub Styria TU Graz",
+   "rounds": 9,
+   "system": "Round robin",
+   "homepage": "https://www.schachklub-styriagraz.at"
+  }
+ },
+ "1560919": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Talvsamband Føroyar",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "homepage": "http://www.faroechess.com"
+  }
+ },
+ "1560928": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Ucar rayon UGİŞM",
+   "rounds": 9,
+   "system": "Round robin",
+   "address": "Ucar"
+  }
+ },
+ "1560929": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Gävle SA",
+   "rounds": 10,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "N. Köpmansgatan 12A, G ävle",
+   "homepage": "http://gavle.se"
+  }
+ },
+ "1560934": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "CVČ Nové Mesto nad Váhom, ŠK Osuské",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "C VČ Nové Mesto nad Váhom, Štúrova ulica 590, Nové Mesto nad Váhom",
+   "homepage": "http://gpxmladeze.sk"
+  }
+ },
+ "1560936": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "ΕΣΣΚ",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Heraklion",
+   "homepage": "http://www.essk.gr"
+  }
+ },
+ "1560937": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "ΕΣΣΚ",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Heraklion",
+   "homepage": "http://www.essk.gr"
+  }
+ },
+ "1560942": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Dečiji šahovski klub \"OSNOVAC\", Niš",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Osnovna škola Dušan Radović - Niš"
+  }
+ },
+ "1560943": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Riga Chess Federation and Latvian Chess Federation",
+   "rounds": 8,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Ganību dambis 21g, Rīga",
+   "homepage": "http://www.sahafederacija.lv"
+  }
+ },
+ "1560944": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Jürgen Kehr, Chessence GmbH",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "Willingen"
+  }
+ },
+ "1560946": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Dečiji šahovski klub \"OSNOVAC\", Niš",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Osnovna škola Dušan Radović - Niš"
+  }
+ },
+ "1560947": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Jürgen Kehr, Chessence GmbH",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "fideId": "496145",
+   "address": "Willingen"
+  }
+ },
+ "1560949": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Jürgen Kehr, Chessence GmbH",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "fideId": "496146",
+   "address": "Willingen"
+  }
+ },
+ "1560950": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Jürgen Kehr, Chessence GmbH",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "Willingen"
+  }
+ },
+ "1560954": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Управління спорту Коломийської міської ради; І-Ф обласна федерація шахів",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "address": "м.Коломия"
+  }
+ },
+ "1560956": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Oporów",
+   "homepage": "https://www.chessmanager.com/tournaments/6564597873115136"
+  }
+ },
+ "1560967": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Federación Insular de Tenerife",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Centro Sociocultural Fuente del Lomo, La Matanza de Acentejo",
+   "homepage": "http://www.ftajedrez.com"
+  }
+ },
+ "1560969": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "ŠK Strelec DNV",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Bratislava, Devínska Nová Ves, Istrijská 4, F-centrum; 17.00 zaciatok, reg 16.45",
+   "homepage": "http://www.chessdnv.sk"
+  }
+ },
+ "1560978": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "SC Bamberg1868",
+   "rounds": 5,
+   "system": "Round robin",
+   "address": "Bamberg"
+  }
+ },
+ "1560979": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "NOVOSADSKI SAHOVSKI KLUB",
+   "rounds": 11,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Novi sad, Nikole Pasica 26",
+   "homepage": "http://www.nsk1922.rs"
+  }
+ },
+ "1560980": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "KASTAMONU GSİM&KASTAMONU SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 7,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "MERKEZ SPOR SALONU",
+   "homepage": "http://kastamou.tsf.org.tr"
+  }
+ },
+ "1560982": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "KASTAMONU GSİM&KASTAMONU SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "MERKEZ SPOR SALONU",
+   "homepage": "http://kastamou.tsf.org.tr"
+  }
+ },
+ "1560983": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "KASTAMONU GSİM&KASTAMONU SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 5,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "MERKEZ SPOR SALONU",
+   "homepage": "http://kastamou.tsf.org.tr"
+  }
+ },
+ "1560984": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "KASTAMONU GSİM&KASTAMONU SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "MERKEZ SPOR SALONU",
+   "homepage": "http://kastamou.tsf.org.tr"
+  }
+ },
+ "1560985": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "KASTAMONU GSİM&KASTAMONU SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 5,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "MERKEZ SPOR SALONU",
+   "homepage": "http://kastamou.tsf.org.tr"
+  }
+ },
+ "1560986": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "KASTAMONU GSİM&KASTAMONU SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "MERKEZ SPOR SALONU",
+   "homepage": "http://kastamou.tsf.org.tr"
+  }
+ },
+ "1560987": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "KASTAMONU GSİM&KASTAMONU SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 5,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "MERKEZ SPOR SALONU",
+   "homepage": "http://kastamou.tsf.org.tr"
+  }
+ },
+ "1560988": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "KASTAMONU GSİM&KASTAMONU SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "MERKEZ SPOR SALONU",
+   "homepage": "http://kastamou.tsf.org.tr"
+  }
+ },
+ "1560989": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "KASTAMONU GSİM&KASTAMONU SATRANÇ İL TEMSİLCİLİĞİ",
+   "rounds": 7,
+   "system": "Round robin",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "MERKEZ SPOR SALONU",
+   "homepage": "http://kastamou.tsf.org.tr"
+  }
+ },
+ "1561001": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Pionýrská skupina Jince - oddíl Střelci",
+   "rounds": 3,
+   "system": "Swiss-System",
+   "address": "Společenské centrum Josefa Slavíka, Havlíčkova 19, Jince"
+  }
+ },
+ "1561011": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Sahovski Savez Pirotskog Okruga",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "fideId": "514988",
+   "address": "Pirot"
+  }
+ },
+ "1561013": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Martin Hunčár 14958635",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Stará jedáleň, Pekná cesta 4/A"
+  }
+ },
+ "1561015": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Martin Hunčár 14958635",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "address": "Stará jedáleň, Pekná cesta 4/A"
+  }
+ },
+ "1561019": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Kalesis Nikolaos",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "ΚΑΡΠΑΘΟΥ 8, ΠΕΤΡΟΥΠΟΛΗ"
+  }
+ },
+ "1561025": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Patronat d'Esports de Castelló",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "address": "Patronat, CALLE Columbretes 22 - TORNEO 5, 11 DIC., 17:45"
+  }
+ },
+ "1561030": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 5,
+   "system": "Swiss-System for teams",
+   "address": "Ataşehir Mustafa Saffet Kültür Merkezi",
+   "homepage": "http://www.istanbul.tsf.org.tr"
+  }
+ },
+ "1561031": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 5,
+   "system": "Swiss-System for teams",
+   "address": "Ataşehir Mustafa Saffet Kültür Merkezi",
+   "homepage": "http://www.istanbul.tsf.org.tr"
+  }
+ },
+ "1561032": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 6,
+   "system": "Swiss-System for teams",
+   "address": "Ataşehir Mustafa Saffet Kültür Merkezi",
+   "homepage": "http://www.istanbul.tsf.org.tr"
+  }
+ },
+ "1561033": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 5,
+   "system": "Swiss-System for teams",
+   "address": "Ataşehir Mustafa Saffet Kültür Merkezi",
+   "homepage": "http://www.istanbul.tsf.org.tr"
+  }
+ },
+ "1561034": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 5,
+   "system": "Swiss-System for teams",
+   "address": "Ataşehir Mustafa Saffet Kültür Merkezi",
+   "homepage": "http://www.istanbul.tsf.org.tr"
+  }
+ },
+ "1561035": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 5,
+   "system": "Swiss-System for teams",
+   "address": "Ataşehir Mustafa Saffet Kültür Merkezi",
+   "homepage": "http://www.istanbul.tsf.org.tr"
+  }
+ },
+ "1561036": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 5,
+   "system": "Swiss-System for teams",
+   "address": "Ataşehir Mustafa Saffet Kültür Merkezi",
+   "homepage": "http://www.istanbul.tsf.org.tr"
+  }
+ },
+ "1561037": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 6,
+   "system": "Swiss-System for teams",
+   "address": "Ataşehir Mustafa Saffet Kültür Merkezi",
+   "homepage": "http://www.istanbul.tsf.org.tr"
+  }
+ },
+ "1561038": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 6,
+   "system": "Swiss-System for teams",
+   "address": "Ataşehir Mustafa Saffet Kültür Merkezi",
+   "homepage": "http://www.istanbul.tsf.org.tr"
+  }
+ },
+ "1561039": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 7,
+   "system": "Swiss-System for teams",
+   "address": "Ataşehir Mustafa Saffet Kültür Merkezi",
+   "homepage": "http://www.istanbul.tsf.org.tr"
+  }
+ },
+ "1561040": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Mr. Jeszenszky Jozsef +36 30 640 3361",
+   "rounds": 7,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Hotel Fantastico, Arpadova 1, Senta, Serbia",
+   "homepage": "http://www.wellnesschesstour.com"
+  }
+ },
+ "1561041": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "J. Richter/LASK BZ",
+   "rounds": 11,
+   "system": "Round robin",
+   "address": "Bozen",
+   "homepage": "http://www.richter-lask.it"
+  }
+ },
+ "1561042": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "GSİM ŞİLE & ŞİLE SATRANÇ İLÇE TEMSİLCİLİĞİ",
+   "rounds": 6,
+   "system": "Swiss-System for teams",
+   "homepage": "http://www.istanbul.tsf.org.tr"
+  }
+ },
+ "1561043": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "GSİM ŞİLE & ŞİLE SATRANÇ İLÇE TEMSİLCİLİĞİ",
+   "rounds": 6,
+   "system": "Swiss-System for teams",
+   "homepage": "http://www.istanbul.tsf.org.tr"
+  }
+ },
+ "1561044": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "GSİM ŞİLE & ŞİLE SATRANÇ İLÇE TEMSİLCİLİĞİ",
+   "rounds": 6,
+   "system": "Swiss-System for teams",
+   "homepage": "http://www.istanbul.tsf.org.tr"
+  }
+ },
+ "1561045": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "GSİM ŞİLE & ŞİLE SATRANÇ İLÇE TEMSİLCİLİĞİ",
+   "rounds": 6,
+   "system": "Swiss-System for teams",
+   "homepage": "http://www.istanbul.tsf.org.tr"
+  }
+ },
+ "1561046": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "GSİM ŞİLE & ŞİLE SATRANÇ İLÇE TEMSİLCİLİĞİ",
+   "rounds": 6,
+   "system": "Swiss-System for teams",
+   "homepage": "http://www.istanbul.tsf.org.tr"
+  }
+ },
+ "1561047": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "GSİM ŞİLE & ŞİLE SATRANÇ İLÇE TEMSİLCİLİĞİ",
+   "rounds": 6,
+   "system": "Swiss-System for teams",
+   "homepage": "http://www.istanbul.tsf.org.tr"
+  }
+ },
+ "1561048": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "GSİM ŞİLE & ŞİLE SATRANÇ İLÇE TEMSİLCİLİĞİ",
+   "rounds": 6,
+   "system": "Swiss-System for teams",
+   "address": "ŞİLE GENÇLİK SPOR İLÇE MÜDÜRLÜĞÜ KAPALI SPOR SALONU - ŞİLE",
+   "homepage": "http://www.istanbul.tsf.org.tr"
+  }
+ },
+ "1561049": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "GSİM ŞİLE & ŞİLE SATRANÇ İLÇE TEMSİLCİLİĞİ",
+   "rounds": 6,
+   "system": "Swiss-System for teams",
+   "homepage": "http://www.istanbul.tsf.org.tr"
+  }
+ },
+ "1561057": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "Šachy Vyškov",
+   "rounds": 5,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national"
+   ],
+   "address": "MKS Vyškov"
+  }
+ },
+ "1561058": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "A.D. Circolo Pratese Degli Scacchi",
+   "rounds": 18,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating international"
+   ],
+   "fideId": "504620",
+   "address": "Prato (PO)"
+  }
+ },
  "247960": {
   "fetched": "2026-11-18T00:33:10+00:00",
   "details": {}
@@ -141859,6 +145093,30 @@
   "details": {
    "rounds": 5,
    "system": "Swiss-System"
+  }
+ },
+ "961640": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "rounds": 3,
+   "system": "Round robin for teams",
+   "rated": [
+    "Rating international"
+   ],
+   "address": "Palace Hotel & Spa Termas Bicanho, Rua João Henriques Foja Oliveira , 41 Soure"
+  }
+ },
+ "962277": {
+  "fetched": "2026-12-08T00:34:09+00:00",
+  "details": {
+   "organizer": "ACS Smartchess Sibiu",
+   "rounds": 9,
+   "system": "Swiss-System",
+   "rated": [
+    "Rating national",
+    "Rating international"
+   ],
+   "address": "Sibiu"
   }
  }
 }
