@@ -74,15 +74,18 @@ test.describe('Results-First Layout', () => {
     await expect(page.locator('.tournament-card').first()).toContainText('Barcelona');
   });
 
-  test('the first card begins above the fixed filters button on a phone', async ({ page }) => {
-    await page.setViewportSize({ width: 390, height: 844 });
-    await page.goto('/');
-    const firstCard = page.locator('.tournament-card').first();
-    await expect(firstCard).toBeVisible();
-    const card = (await firstCard.boundingBox())!;
-    const filters = (await page.locator('#openFiltersBtn').boundingBox())!;
-    expect(card.y).toBeLessThan(filters.y);
-  });
+  for (const width of [320, 390]) {
+    test(`the first tournament name is above the filters button at ${width}px`, async ({ page }) => {
+      await page.setViewportSize({ width, height: 844 });
+      await page.goto('/');
+      const name = page.locator('.tournament-name').first();
+      await expect(name).toBeVisible();
+      const bounds = (await name.boundingBox())!;
+      const filters = (await page.locator('#openFiltersBtn').boundingBox())!;
+      const lineHeight = await name.evaluate(el => parseFloat(getComputedStyle(el).lineHeight));
+      expect(bounds.y + lineHeight).toBeLessThan(filters.y);
+    });
+  }
 
   test('clicking "More filters" opens the drawer and reveals advanced controls', async ({ page }) => {
     await page.goto('/');

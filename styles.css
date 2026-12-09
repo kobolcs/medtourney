@@ -3518,3 +3518,29 @@ body.dark-theme .map-cluster {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+@media (max-width: 360px) {
+  .results-controls .export-button,
+  .results-controls .shortlist-toggle-label {
+    padding-inline: var(--sp-1);
+    font-size: var(--text-xs);
+  }
+
+  .results-controls .export-button > span[aria-hidden="true"] {
+    display: none;
+  }
+
+  .results-controls {
+    row-gap: var(--sp-1);
+  }
+
+  .tournament-name {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .results-container .results-header {
+    padding-bottom: var(--sp-2);
+    margin-bottom: var(--sp-2);
+  }
+}
