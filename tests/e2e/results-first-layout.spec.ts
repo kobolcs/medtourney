@@ -57,6 +57,33 @@ test.describe('Results-First Layout', () => {
     await expect(page.locator('header')).toHaveJSProperty('inert', false);
   });
 
+  test('phone filter sheet owns Escape and blocks the help shortcut', async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto('/');
+    const search = page.locator('#quickSearch');
+    await search.fill('Barcelona');
+    await openFilters(page);
+    const close = page.getByRole('button', { name: 'Close filters' });
+    await expect(close).toBeFocused();
+    await page.keyboard.press('F1');
+    await expect(page.locator('#helpModal')).toBeHidden();
+    await expect(close).toBeFocused();
+    await page.keyboard.press('Escape');
+    await expect(page.locator('#openFiltersBtn')).toBeFocused();
+    await expect(search).toHaveValue('Barcelona');
+    await expect(page.locator('.tournament-card').first()).toContainText('Barcelona');
+  });
+
+  test('the first card begins above the fixed filters button on a phone', async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto('/');
+    const firstCard = page.locator('.tournament-card').first();
+    await expect(firstCard).toBeVisible();
+    const card = (await firstCard.boundingBox())!;
+    const filters = (await page.locator('#openFiltersBtn').boundingBox())!;
+    expect(card.y).toBeLessThan(filters.y);
+  });
+
   test('clicking "More filters" opens the drawer and reveals advanced controls', async ({ page }) => {
     await page.goto('/');
     await openAdvancedFilters(page); // clicks the summary unless the phone sheet already opened it
