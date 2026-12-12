@@ -23,6 +23,8 @@ test.describe('Map view', () => {
     await expect(page.locator('.map-pin--sea')).toHaveCount(1); // Barcelona
     await expect(page.locator('.map-pin').first()).toContainText('12');
     await expect(page.locator('#tournamentList')).toBeHidden();
+    await expect(page.locator('#sortBy')).toBeHidden();
+    await expect(page.locator('#pageSizeSelect')).toBeHidden();
     await expect(page.getByRole('button', { name: 'Map', exact: true })).toHaveAttribute('aria-pressed', 'true');
     await expect(page.locator('.leaflet-control-attribution')).toContainText('OpenStreetMap');
     await expect(page.locator('#mapNote')).toBeHidden();
@@ -95,6 +97,37 @@ test.describe('Map view', () => {
     await openMap(page);
     await page.getByRole('button', { name: 'List', exact: true }).click();
     await expect(page.locator('#mapView')).toBeHidden();
+    await expect(page.locator('#sortBy')).toBeVisible();
+    await expect(page.locator('#pageSizeSelect')).toBeVisible();
     await expect(page.locator('.tournament-card').first()).toBeVisible();
+  });
+});
+
+test.describe('Tournament calendar dates', () => {
+  const date = '2027-01-03';
+  const tournament = { ...defaultFixtures()[0]!, date, dateTo: date };
+
+  test.describe('east of UTC', () => {
+    test.use({ timezoneId: 'Pacific/Kiritimati' });
+
+    test('an event ending on the lower date boundary is included', async ({ page }) => {
+      await stubTournaments(page, [tournament]);
+      await page.goto(`/?from=${date}&to=${date}`);
+      await expect(page.locator('.tournament-card')).toHaveCount(1);
+    });
+  });
+
+  test.describe('west of UTC', () => {
+    test.use({ timezoneId: 'America/Los_Angeles' });
+
+    test('the map popup shows the same calendar day as the list', async ({ page }) => {
+      await stubTournaments(page, [tournament]);
+      await stubMapTiles(page);
+      await page.goto(`/?from=${date}&to=${date}`);
+      await expect(page.locator('.tournament-card').first()).toContainText('3 Jan 2027');
+      await page.getByRole('button', { name: 'Map', exact: true }).click();
+      await page.locator('.map-pin').click();
+      await expect(page.locator('.map-popup-date')).toHaveText('3 Jan');
+    });
   });
 });
