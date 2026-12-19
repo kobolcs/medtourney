@@ -212,6 +212,10 @@ export abstract class FilterFormPart extends KeyboardPart {
         if (el.startDate) el.startDate.valueAsDate = sevenDaysAgo;
         if (el.endDate)   el.endDate.valueAsDate   = sixMonths;
 
+        this.currentQuickSearch = '';
+        const quickSearch = document.querySelector<HTMLInputElement>('#quickSearch');
+        if (quickSearch) quickSearch.value = '';
+
         this.saveFilterPreferences();
         this.syncFilterStateToURL();
         this.syncModeSwitch();

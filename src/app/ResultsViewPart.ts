@@ -78,8 +78,8 @@ export abstract class ResultsViewPart extends FilterFormPart {
         this.uiManager.displayTournaments(toDisplay, this.currentSort);
         this.uiManager.updateShowResultsButton(toDisplay.length);
         this.filterSheet?.setResultCount(toDisplay.length);
+        this.syncMapVisibility();
         if (this.currentView === 'map') {
-            this.syncMapVisibility();
             this.mapView?.update(toDisplay);
         }
 
@@ -136,6 +136,9 @@ export abstract class ResultsViewPart extends FilterFormPart {
         const list = document.getElementById('tournamentList');
         if (mapView) mapView.hidden = !showMap;
         if (list) list.hidden = showMap;
+        document.querySelectorAll<HTMLElement>('.list-only-control').forEach(control => {
+            control.hidden = showMap;
+        });
     }
 
     /**
