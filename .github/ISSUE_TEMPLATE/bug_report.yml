@@ -1,0 +1,22 @@
+name: Bug report
+description: Report a search, display or tournament-data problem.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Explain the problem and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: How can we reproduce it?
+      description: Include steps, the search URL or tournament source link, and browser/device if relevant. Remove personal information.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or additional context
+      description: Optional. Do not include passwords, tokens or personal data.

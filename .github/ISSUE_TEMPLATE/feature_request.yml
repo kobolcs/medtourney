@@ -1,0 +1,17 @@
+name: Feature request
+description: Suggest an improvement for chess players.
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do?
+      description: Describe the player need and the current obstacle.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested behavior
+      description: Explain the proposed improvement and alternatives you considered.
+    validations:
+      required: true
