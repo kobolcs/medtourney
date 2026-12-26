@@ -175,7 +175,16 @@ test('Share search copies the current filters without opening the source site', 
   await stubTournaments(page);
   await page.goto('/?senior=1');
   await expect(page.locator('.tournament-card').first()).toBeVisible({ timeout: 10000 });
+  await page.locator('#quickSearch').fill('Barcelona');
+  const resultsCount = await page.locator('#resultsCount').innerText();
   await page.locator('#shareSearchBtn').click();
   await expect.poll(() => page.evaluate(() => (window as any).__copiedText as string | undefined)).toContain('senior=1');
-  expect(await page.evaluate(() => (window as any).__copiedText)).not.toContain('chess-results.com');
+  const sharedUrl = new URL(await page.evaluate(() => (window as any).__copiedText));
+  expect(sharedUrl.searchParams.get('q')).toBe('Barcelona');
+  expect(sharedUrl.href).not.toContain('chess-results.com');
+
+  await page.goto(sharedUrl.href);
+  await expect(page.locator('#quickSearch')).toHaveValue('Barcelona');
+  await expect(page.locator('#resultsCount')).toHaveText(resultsCount);
+  await expect(page.locator('.tournament-card').first()).toContainText('Barcelona');
 });
