@@ -983,6 +983,10 @@
   "town": "Chiclana de la Frontera",
   "tried": "2026-11-13T00:42:46.200543+00:00"
  },
+ "@town:36.420,-6.144": {
+  "town": "Chiclana de la Frontera",
+  "tried": "2026-12-28T00:47:05.762165+00:00"
+ },
  "@town:36.422,-5.151": {
   "town": "Estepona",
   "tried": "2026-12-16T00:46:03.348422+00:00"
@@ -1410,6 +1414,10 @@
  "@town:37.386,-6.552": {
   "town": "La Palma del Condado",
   "tried": "2026-09-29T04:38:11.853933+00:00"
+ },
+ "@town:37.387,-6.078": {
+  "town": "Gines",
+  "tried": "2026-12-28T00:47:05.762165+00:00"
  },
  "@town:37.389,-2.150": {
   "town": "Albox",
@@ -2011,6 +2019,10 @@
   "town": "Bayraklı",
   "tried": "2026-12-05T00:45:12.226719+00:00"
  },
+ "@town:38.474,-1.329": {
+  "town": "Jumilla",
+  "tried": "2026-12-28T00:47:05.762165+00:00"
+ },
  "@town:38.476,-9.388": {
   "town": null,
   "tried": "2026-12-21T00:47:55.077127+00:00"
@@ -2551,6 +2563,10 @@
   "town": "Llucmajor",
   "tried": "2026-10-25T00:55:26.510282+00:00"
  },
+ "@town:39.493,-3.035": {
+  "town": "El Toboso",
+  "tried": "2026-12-28T00:47:05.762165+00:00"
+ },
  "@town:39.494,-0.684": {
   "town": "Cheste",
   "tried": "2026-09-30T04:23:48.986869+00:00"
@@ -2626,6 +2642,10 @@
  "@town:39.596,27.024": {
   "town": "Edremit",
   "tried": "2026-12-11T00:46:49.917886+00:00"
+ },
+ "@town:39.617,2.772": {
+  "town": "Marratxí",
+  "tried": "2026-12-28T00:47:05.762165+00:00"
  },
  "@town:39.627,2.736": {
   "town": "Marratxí",
@@ -3173,7 +3193,7 @@
  },
  "@town:40.517,44.756": {
   "town": null,
-  "tried": "2026-11-13T00:42:46.200543+00:00"
+  "tried": "2026-12-28T00:47:05.762165+00:00"
  },
  "@town:40.519,47.654": {
   "town": null,
@@ -3631,6 +3651,10 @@
   "town": "Istanbul",
   "tried": "2026-11-26T00:42:47.037194+00:00"
  },
+ "@town:41.021,28.585": {
+  "town": "Büyükçekmece",
+  "tried": "2026-12-28T00:47:05.762165+00:00"
+ },
  "@town:41.021,40.522": {
   "town": "Rize",
   "tried": "2026-10-31T00:41:14.734418+00:00"
@@ -3710,6 +3734,10 @@
  "@town:41.104,28.861": {
   "town": "Sultangazi",
   "tried": "2026-12-10T00:45:10.284421+00:00"
+ },
+ "@town:41.104,29.083": {
+  "town": "Beykoz",
+  "tried": "2026-12-28T00:47:05.762165+00:00"
  },
  "@town:41.106,28.791": {
   "town": "Başakşehir",
@@ -3985,7 +4013,7 @@
  },
  "@town:41.428,48.430": {
   "town": null,
-  "tried": "2026-11-28T00:46:40.608918+00:00"
+  "tried": "2026-12-28T00:47:05.762165+00:00"
  },
  "@town:41.434,-7.342": {
   "town": "Mirandela",
@@ -4042,6 +4070,10 @@
  "@town:41.558,1.581": {
   "town": "Santa Margarida de Montbui",
   "tried": "2026-10-09T04:56:06.485893+00:00"
+ },
+ "@town:41.559,-4.716": {
+  "town": "Laguna de Duero",
+  "tried": "2026-12-28T00:47:05.762165+00:00"
  },
  "@town:41.567,23.283": {
   "town": null,
@@ -4671,6 +4703,10 @@
   "town": "Varna",
   "tried": "2026-09-25T03:51:13.867488+00:00"
  },
+ "@town:43.211,23.563": {
+  "town": "Vratsa",
+  "tried": "2026-12-28T00:47:05.762165+00:00"
+ },
  "@town:43.214,-2.417": {
   "town": "Elgoibar",
   "tried": "2026-09-25T20:23:19.444670+00:00"
@@ -4702,6 +4738,10 @@
  "@town:43.243,25.322": {
   "town": "Pavlikeni",
   "tried": "2026-09-25T03:51:13.867488+00:00"
+ },
+ "@town:43.244,-3.263": {
+  "town": "Valle de Villaverde",
+  "tried": "2026-12-28T00:47:05.762165+00:00"
  },
  "@town:43.262,-4.067": {
   "town": "Los Corrales de Buelna",
@@ -5289,7 +5329,7 @@
  },
  "@town:44.534,18.532": {
   "town": null,
-  "tried": "2026-10-26T00:52:25.405877+00:00"
+  "tried": "2026-12-28T00:47:05.762165+00:00"
  },
  "@town:44.539,18.675": {
   "town": "Tuzla",
@@ -9147,6 +9187,10 @@
   "town": "Lipany",
   "tried": "2026-10-21T00:49:39.174028+00:00"
  },
+ "@town:49.164,13.890": {
+  "town": "Volyně",
+  "tried": "2026-12-28T00:47:05.762165+00:00"
+ },
  "@town:49.172,26.564": {
   "town": "Horodok",
   "tried": "2026-10-22T00:50:40.478489+00:00"
@@ -9218,6 +9262,10 @@
  "@town:49.212,16.608": {
   "town": "Brno",
   "tried": "2026-10-05T04:23:23.438279+00:00"
+ },
+ "@town:49.215,16.394": {
+  "town": "Říčany",
+  "tried": "2026-12-28T00:47:05.762165+00:00"
  },
  "@town:49.216,15.881": {
   "town": "Třebíč",
@@ -9366,6 +9414,10 @@
  "@town:49.339,17.996": {
   "town": "Vsetín",
   "tried": "2026-09-25T03:51:13.867488+00:00"
+ },
+ "@town:49.349,16.424": {
+  "town": "Tišnov",
+  "tried": "2026-12-28T00:47:05.762165+00:00"
  },
  "@town:49.350,8.139": {
   "town": "Neustadt an der Weinstraße",
@@ -9647,6 +9699,10 @@
   "town": "Rymanów",
   "tried": "2026-10-24T00:49:32.352156+00:00"
  },
+ "@town:49.582,16.003": {
+  "town": "Lhotka",
+  "tried": "2026-12-28T00:47:05.762165+00:00"
+ },
  "@town:49.583,8.361": {
   "town": "Bobenheim-Roxheim",
   "tried": "2026-11-30T00:45:28.864515+00:00"
@@ -9798,6 +9854,10 @@
  "@town:49.756,16.469": {
   "town": "Svitavy",
   "tried": "2026-11-28T00:46:40.608918+00:00"
+ },
+ "@town:49.756,6.639": {
+  "town": "Trier",
+  "tried": "2026-12-28T00:47:05.762165+00:00"
  },
  "@town:49.758,16.664": {
   "town": "Moravská Třebová",
@@ -9958,6 +10018,10 @@
  "@town:49.914,17.036": {
   "town": "Hrabišín",
   "tried": "2026-11-18T00:41:45.004514+00:00"
+ },
+ "@town:49.917,18.336": {
+  "town": "Bohumín",
+  "tried": "2026-12-28T00:47:05.762165+00:00"
  },
  "@town:49.921,18.108": {
   "town": "Dolní Benešov",
@@ -10715,6 +10779,10 @@
   "town": "Lubliniec",
   "tried": "2026-11-10T00:42:10.853616+00:00"
  },
+ "@town:50.674,14.126": {
+  "town": "Velké Březno",
+  "tried": "2026-12-28T00:47:05.762165+00:00"
+ },
  "@town:50.687,14.537": {
   "town": "Česká Lípa",
   "tried": "2026-11-24T00:44:19.477546+00:00"
@@ -11314,6 +11382,10 @@
  "@town:51.533,4.456": {
   "town": "Roosendaal",
   "tried": "2026-11-24T00:44:19.477546+00:00"
+ },
+ "@town:51.535,7.689": {
+  "town": "Unna",
+  "tried": "2026-12-28T00:47:05.762165+00:00"
  },
  "@town:51.538,7.220": {
   "town": "Herne",
@@ -15809,6 +15881,21 @@
   "q": "cadaval",
   "src": "geonames"
  },
+ "Biblioteca Municipal de Dos Hermanas, ESP": {
+  "lat": 37.2829,
+  "lng": -5.9209,
+  "q": "dos hermanas",
+  "src": "geonames"
+ },
+ "Biblioteca Municipal de Dos Hermnas, ESP": {
+  "miss": "no match",
+  "tried": "2026-12-28T00:47:05.762165+00:00"
+ },
+ "Biblioteca Municipal de Dos Hermnas, Huerta Palacios, ESP": {
+  "lat": 39.4927,
+  "lng": -3.0353,
+  "q": "Huerta Palacios"
+ },
  "Biblioteca Municipal, ESP": {
   "miss": "no match",
   "tried": "2026-11-20T00:41:26.522386+00:00"
@@ -18129,6 +18216,15 @@
    "tried": "2026-12-08T00:44:21.173360+00:00"
   }
  },
+ "Centro Sociocultural de Fuente del Lomo, C. San Diego 19, 38370 - La Matanza, ESP": {
+  "lat": 43.2437,
+  "lng": -3.2633,
+  "q": "La Matanza"
+ },
+ "Centro Sociocultural de Fuente del Lomo, ESP": {
+  "miss": "no match",
+  "tried": "2026-12-28T00:47:05.762165+00:00"
+ },
  "Centro Sportivo La Favorita, ITA": {
   "miss": "no match",
   "tried": "2026-11-18T00:41:45.004514+00:00"
@@ -19034,6 +19130,16 @@
    "tried": "2026-10-09T04:56:06.485893+00:00"
   }
  },
+ "Complex hotelier Mercure & Ibis Styles Arsenal, Bulevardul Victoriei Nr.48 Sibiu, ROU": {
+  "lat": 45.8,
+  "lng": 24.15,
+  "q": "sibiu",
+  "src": "geonames"
+ },
+ "Complex hotelier Mercure & Ibis Styles Arsenal, ROU": {
+  "miss": "no match",
+  "tried": "2026-12-28T00:47:05.762165+00:00"
+ },
  "Complexe Martin Luther King, FRA": {
   "lat": 49.9017,
   "lng": 1.1412,
@@ -19906,7 +20012,7 @@
  },
  "Dom gasilcev in krajanov Buče, SLO": {
   "miss": "no match",
-  "tried": "2026-11-28T00:46:40.608918+00:00"
+  "tried": "2026-12-28T00:47:05.762165+00:00"
  },
  "Dom kulture, CRO": {
   "miss": "no match",
@@ -20579,6 +20685,15 @@
   "lng": -3.584,
   "q": "la zubia",
   "src": "geonames"
+ },
+ "Edificio Roque Baños, (Sala la Bodeguilla) – Pza. Alcoholera, 3 - JUMILLA, ESP": {
+  "lat": 38.4735,
+  "lng": -1.3285,
+  "q": "JUMILLA"
+ },
+ "Edificio Roque Baños, ESP": {
+  "miss": "no match",
+  "tried": "2026-12-28T00:47:05.762165+00:00"
  },
  "Edificio antigua Estación de Ferrocarril de Baza, ESP": {
   "lat": 37.4907,
@@ -22114,6 +22229,10 @@
   "lat": 51.511,
   "lng": 7.096,
   "q": "Gelsenkirchen"
+ },
+ "Gelsenklirchen, GER": {
+  "miss": "no match",
+  "tried": "2026-12-28T00:47:05.762165+00:00"
  },
  "Gemeindehaus Riehen, SUI": {
   "lat": 47.5788,
@@ -25150,6 +25269,10 @@
   "q": "kayseri",
   "src": "geonames"
  },
+ "KAĞITHANE ANADOLU LİSESİ, TUR": {
+  "miss": "no match",
+  "tried": "2026-12-28T00:47:05.762165+00:00"
+ },
  "KAĞITHANE NAZMİ ARIKAN FEN BİLİMLERİ OKULLARI - KAĞITHANE, TUR": {
   "lat": 41.085,
   "lng": 28.9777,
@@ -27140,6 +27263,11 @@
    "tried": "2026-11-22T00:45:02.941475+00:00"
   }
  },
+ "Lhotka, CZE": {
+  "lat": 49.5822,
+  "lng": 16.0029,
+  "q": "Lhotka"
+ },
  "Liberec, CZE": {
   "lat": 50.7703,
   "lng": 15.0584,
@@ -27984,6 +28112,12 @@
    "seaM": null,
    "tried": "2026-12-18T00:46:06.060434+00:00"
   }
+ },
+ "MPG Trier, GER": {
+  "lat": 49.7557,
+  "lng": 6.6394,
+  "q": "trier",
+  "src": "geonames"
  },
  "MTK Sportpark 1087 Budapest, HUN": {
   "lat": 47.4984,
@@ -29075,6 +29209,17 @@
   "miss": "no match",
   "tried": "2026-10-31T00:41:14.734418+00:00"
  },
+ "MİMAR SİNAN SPOR SALONU/BÜYÜKÇEKMECE, TUR": {
+  "lat": 41.0207,
+  "lng": 28.585,
+  "q": "buyukcekmece",
+  "src": "geonames",
+  "seafront": {
+   "venue": null,
+   "seaM": null,
+   "tried": "2026-12-28T00:47:05.762165+00:00"
+  }
+ },
  "MİNGƏÇEVİR, AZE": {
   "lat": 40.7647,
   "lng": 47.0524,
@@ -29529,6 +29674,11 @@
   "lat": 45.2586,
   "lng": 19.8461,
   "q": "Nikole Pasica 26,Novi Sad"
+ },
+ "Niksic, MNE": {
+  "lat": 42.7739,
+  "lng": 18.9488,
+  "q": "Niksic"
  },
  "Nikšić, MNE": {
   "lat": 42.7739,
@@ -30217,6 +30367,12 @@
   "lat": 43.0329,
   "lng": -2.4137,
   "q": "Oñati"
+ },
+ "OŠ Augusta Cesarca Krapina, CRO": {
+  "lat": 46.1608,
+  "lng": 15.8737,
+  "q": "krapina",
+  "src": "geonames"
  },
  "OŠ Col, SLO": {
   "miss": "no match",
@@ -30956,7 +31112,7 @@
  },
  "Parc des Sports, FRA": {
   "miss": "no match",
-  "tried": "2026-11-28T00:46:40.608918+00:00"
+  "tried": "2026-12-28T00:47:05.762165+00:00"
  },
  "Parc des Sports, rue de Gembloux, 54500 Vandoeuvre-lès-Nancy, FRA": {
   "lat": 48.6627,
@@ -31711,6 +31867,11 @@
   "miss": "no match",
   "tried": "2026-12-24T00:43:28.261236+00:00"
  },
+ "Plaza de España, Gines, ESP": {
+  "lat": 37.3874,
+  "lng": -6.0782,
+  "q": "Plaza de España, Gines"
+ },
  "Plaza de La Montaña, ESP": {
   "miss": "no match",
   "tried": "2026-09-23T22:10:29.705329+00:00"
@@ -31767,7 +31928,7 @@
  },
  "PlusCity, AUT": {
   "miss": "no match",
-  "tried": "2026-11-28T00:46:40.608918+00:00"
+  "tried": "2026-12-28T00:47:05.762165+00:00"
  },
  "PlusCity, Pasching/Linz, AUT": {
   "lat": 48.2432,
@@ -32385,6 +32546,16 @@
   "lat": 49.6066,
   "lng": 15.2064,
   "q": "Píšť"
+ },
+ "Pòrtol (Marratxí), ESP": {
+  "lat": 39.6173,
+  "lng": 2.7716,
+  "q": "Pòrtol (Marratxí)",
+  "seafront": {
+   "venue": null,
+   "seaM": null,
+   "tried": "2026-12-28T00:47:05.762165+00:00"
+  }
  },
  "Pólya György Általános Iskola (SÁRBERKI), HUN": {
   "lat": 47.574,
@@ -33780,7 +33951,7 @@
  },
  "SK Rockaden Umeås klubblokal, SWE": {
   "miss": "no match",
-  "tried": "2026-11-24T00:44:19.477546+00:00"
+  "tried": "2026-12-28T00:47:05.762165+00:00"
  },
  "SK Rockadens Klubblokal, Moritzvägen 2, Umeå, SWE": {
   "lat": 63.8257,
@@ -34554,6 +34725,12 @@
   "lat": 45.6667,
   "lng": 24.1833,
   "q": "sadu",
+  "src": "geonames"
+ },
+ "Sc.Gim.Nr.18 Sibiu, ROU": {
+  "lat": 45.8,
+  "lng": 24.15,
+  "q": "sibiu",
   "src": "geonames"
  },
  "Sc.Gim.Nr.2 Cisnadie, ROU": {
@@ -35455,6 +35632,11 @@
   "q": "ratibor",
   "src": "geonames"
  },
+ "Sokolovna (tělocvična), CZE": {
+  "lat": 49.1642,
+  "lng": 13.8903,
+  "q": "Sokolovna (tělocvična)"
+ },
  "Sokolovna Buštěhrad, CZE": {
   "lat": 50.1559,
   "lng": 14.189,
@@ -35471,6 +35653,12 @@
   "lat": 50.0281,
   "lng": 15.1998,
   "q": "kolin",
+  "src": "geonames"
+ },
+ "Sokolovna Tišnov, CZE": {
+  "lat": 49.3487,
+  "lng": 16.4244,
+  "q": "tisnov",
   "src": "geonames"
  },
  "Sokolovna Vršovice, CZE": {
@@ -35719,7 +35907,7 @@
  },
  "Sporta ielā 5., LAT": {
   "miss": "no match",
-  "tried": "2026-11-28T00:46:40.608918+00:00"
+  "tried": "2026-12-28T00:47:05.762165+00:00"
  },
  "Sporta ielā 5., Malta, Rēzeknes novads, Latvija, LAT": {
   "lat": 56.3486,
@@ -35769,6 +35957,26 @@
  "Sporto g. 3, LTU": {
   "miss": "no match",
   "tried": "2026-10-24T00:49:32.352156+00:00"
+ },
+ "Sportovni hala Bospor, CZE": {
+  "miss": "no match",
+  "tried": "2026-12-28T00:47:05.762165+00:00"
+ },
+ "Sportovni hala Bospor, Kopernikova 1222, Bohumin 735 81, CZE": {
+  "lat": 49.9169,
+  "lng": 18.3362,
+  "q": "bohumin",
+  "src": "geonames"
+ },
+ "Sportovní hala Bospor, CZE": {
+  "miss": "no match",
+  "tried": "2026-12-28T00:47:05.762165+00:00"
+ },
+ "Sportovní hala Bospor, Koperníkova 1222, Bohumín 735 81, CZE": {
+  "lat": 49.9169,
+  "lng": 18.3362,
+  "q": "bohumin",
+  "src": "geonames"
  },
  "Sportovní hala, Boršická 1313, 687 25 Hluk, CZE": {
   "lat": 48.9881,
@@ -36904,7 +37112,7 @@
  },
  "Taha Akgül Kapalı Spor Salonu, TUR": {
   "miss": "no match",
-  "tried": "2026-11-28T00:46:40.608918+00:00"
+  "tried": "2026-12-28T00:47:05.762165+00:00"
  },
  "Taikos pr. 24A, 2 aukštas, Klaipėdos kovos menų centras, LTU": {
   "miss": "no match",
@@ -38126,6 +38334,11 @@
   "miss": "no match",
   "tried": "2026-10-08T04:52:31.743267+00:00"
  },
+ "Unna, GER": {
+  "lat": 51.5349,
+  "lng": 7.689,
+  "q": "Unna"
+ },
  "Unterfranken, GER": {
   "miss": "no match",
   "tried": "2026-12-18T00:46:06.060434+00:00"
@@ -38134,6 +38347,11 @@
   "lat": 59.8586,
   "lng": 17.6387,
   "q": "Uppsala"
+ },
+ "Urbanizacion Bosque Real (Laguna de Duero), ESP": {
+  "lat": 41.5592,
+  "lng": -4.7164,
+  "q": "Urbanizacion Bosque Real (Laguna de Duero)"
  },
  "Uttendorf, AUT": {
   "lat": 47.2844,
@@ -38276,6 +38494,11 @@
   "lat": 45.6591,
   "lng": 18.4179,
   "q": "Valpovo"
+ },
+ "Valtířov, CZE": {
+  "lat": 50.6738,
+  "lng": 14.1258,
+  "q": "Valtířov"
  },
  "Vammalan Seuratalo, FIN": {
   "miss": "no match",
@@ -39279,7 +39502,7 @@
  },
  "Wesley Road Club, ENG": {
   "miss": "no match",
-  "tried": "2026-11-28T00:46:40.608918+00:00"
+  "tried": "2026-12-28T00:47:05.762165+00:00"
  },
  "Wesley Road Club, Trowbridge, ENG": {
   "lat": 51.3162,
@@ -39635,6 +39858,12 @@
   "src": "geonames"
  },
  "YENİ MAHALLE KAPALI SPOR SALONU, TUR": {
+  "lat": 39.5614,
+  "lng": 44.0757,
+  "q": "yeni",
+  "src": "geonames"
+ },
+ "YENİ YORUM OKULLARI -PENDİK, TUR": {
   "lat": 39.5614,
   "lng": 44.0757,
   "q": "yeni",
@@ -40105,6 +40334,11 @@
   "lng": 19.6876,
   "q": "Zmajevo"
  },
+ "Znojmo, CZE": {
+  "lat": 48.8554,
+  "lng": 16.0489,
+  "q": "Znojmo"
+ },
  "Zonguldak / İbrahim Fikri Anıl Ortaokulu, TUR": {
   "lat": 41.4514,
   "lng": 31.7931,
@@ -40164,6 +40398,15 @@
  "Základna škola Važecká, SVK": {
   "miss": "no match",
   "tried": "2026-12-23T00:44:09.834729+00:00"
+ },
+ "Základná škola Sládkovičova 10, Ruzomberok, SVK": {
+  "lat": 49.0816,
+  "lng": 19.3034,
+  "q": "Ruzomberok"
+ },
+ "Základná škola Sládkovičova 10, SVK": {
+  "miss": "no match",
+  "tried": "2026-12-28T00:47:05.762165+00:00"
  },
  "Základná škola Zákopčie, SVK": {
   "lat": 49.4073,
@@ -40278,6 +40521,12 @@
  "ZŠ Zlín-Malenovice, Komenského 78, CZE": {
   "miss": "no match",
   "tried": "2026-12-10T00:45:10.284421+00:00"
+ },
+ "ZŠ Ľubotice, SVK": {
+  "lat": 49.0116,
+  "lng": 21.2737,
+  "q": "lubotice",
+  "src": "geonames"
  },
  "ZŠ Škultétyho Topoľčany, SVK": {
   "lat": 48.5636,
@@ -40765,6 +41014,17 @@
   "lng": 34.9533,
   "q": "corum",
   "src": "geonames"
+ },
+ "ÇUBUKLU ANADOLU İMAM HATİP LİSESİ SPOR SALONU, TUR": {
+  "lat": 41.1042,
+  "lng": 29.0833,
+  "q": "cubuklu",
+  "src": "geonames",
+  "seafront": {
+   "venue": null,
+   "seaM": null,
+   "tried": "2026-12-28T00:47:05.762165+00:00"
+  }
  },
  "ÇUKUROVA BELEDİYESİ KAHRAMAN OLGAÇ SATRANÇ MERKEZİ, TUR": {
   "lat": 37.6034,
@@ -42026,7 +42286,18 @@
  },
  "Εντευκτήριο Πειραϊκού: Οδυσσέα Ανδρούτσου 76, GRE": {
   "miss": "no match",
-  "tried": "2026-11-20T00:41:26.522386+00:00"
+  "tried": "2026-12-28T00:47:05.762165+00:00"
+ },
+ "Εντευκτήριο Πειραϊκού: Οδυσσέα Ανδρούτσου 76, Πειραιάς 185 32, GRE": {
+  "lat": 37.942,
+  "lng": 23.6462,
+  "q": "πειραιασ",
+  "src": "geonames",
+  "seafront": {
+   "venue": null,
+   "seaM": null,
+   "tried": "2026-12-28T00:47:05.762165+00:00"
+  }
  },
  "Εντευκτήριο Πειραϊκού: Οδυσσέα Ανδρούτσου 76, Πειραιάς, GRE": {
   "lat": 37.9432,
@@ -42519,6 +42790,24 @@
    "venue": null,
    "seaM": null,
    "tried": "2026-12-18T00:46:06.060434+00:00"
+  }
+ },
+ "Πνευματικό Κέντρο Αγίου Γεωργίου Πόρου, GRE": {
+  "miss": "no match",
+  "tried": "2026-12-28T00:47:05.762165+00:00"
+ },
+ "Πνευματικό Κέντρο Αγίου Γεωργίου Πόρου, Κομνηνών & Κονίτσης, GRE": {
+  "miss": "no match",
+  "tried": "2026-12-28T00:47:05.762165+00:00"
+ },
+ "Πνευματικό Κέντρο Αγίου Γεωργίου Πόρου, Κομνηνών & Κονίτσης, Ηράκλειο, Κρήτη, GRE": {
+  "lat": 35.3085,
+  "lng": 24.4633,
+  "q": "Κρήτη",
+  "seafront": {
+   "venue": null,
+   "seaM": null,
+   "tried": "2026-12-28T00:47:05.762165+00:00"
   }
  },
  "Πνευματικό Κέντρο Ιερού Ναού Ευαγγελίστριας, GRE": {
@@ -43060,6 +43349,10 @@
  "Парк-хотел 'Москва\", BUL": {
   "miss": "no match",
   "tried": "2026-11-19T00:41:49.898798+00:00"
+ },
+ "Пенсионерски клуб, BUL": {
+  "miss": "no match",
+  "tried": "2026-12-28T00:47:05.762165+00:00"
  },
  "Плевен, BUL": {
   "lat": 43.4179,

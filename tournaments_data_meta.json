@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-27T00:35:57.657230+00:00",
+  "generatedAt": "2026-12-28T00:36:39.283572+00:00",
   "source": "chess-results.com",
   "rangeMonths": 6,
-  "rawRows": 22139,
-  "keptRows": 3773,
-  "excludedPast": 18366,
+  "rawRows": 22221,
+  "keptRows": 3219,
+  "excludedPast": 19002,
   "excludedNonEuropean": 0,
   "excludedInvalid": 0
 }
