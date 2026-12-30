@@ -11,6 +11,10 @@
   "q": "abovyan",
   "src": "geonames"
  },
+ "\"Zeynalov Şahmat Klubu\", AZE": {
+  "miss": "no match",
+  "tried": "2026-12-30T00:46:17.403840+00:00"
+ },
  "*, CRO": {
   "miss": "unplaceable",
   "tried": "2026-10-05T04:23:23.438279+00:00"
@@ -226,6 +230,10 @@
    "tried": "2026-12-20T00:44:19.704015+00:00"
   }
  },
+ "1ο ΔΗΜΟΤΙΚΟ ΣΧΟΛΕΙΟ ΠΕΡΙΣΤΕΡΙΟΥ, GRE": {
+  "miss": "no match",
+  "tried": "2026-12-30T00:46:17.403840+00:00"
+ },
  "2000 Szentendre, HUN": {
   "lat": 47.6694,
   "lng": 19.0756,
@@ -240,7 +248,7 @@
  },
  "2045, HUN": {
   "miss": "unplaceable",
-  "tried": "2026-11-30T00:45:28.864515+00:00"
+  "tried": "2026-12-30T00:46:17.403840+00:00"
  },
  "2045, Törökbálint, Munkácsy Mihály utca 83.MMMH épülete, Róth Miksa terem 2. eme, HUN": {
   "lat": 47.4293,
@@ -1095,6 +1103,10 @@
   "town": "Nerja",
   "tried": "2026-11-07T00:40:29.248157+00:00"
  },
+ "@town:36.763,-2.612": {
+  "town": "Roquetas de Mar",
+  "tried": "2026-12-30T00:46:17.403840+00:00"
+ },
  "@town:36.766,28.803": {
   "town": "Dalaman",
   "tried": "2026-10-18T03:23:52.925732+00:00"
@@ -1526,6 +1538,10 @@
  "@town:37.617,-4.322": {
   "town": "Baena",
   "tried": "2026-09-25T20:23:19.444670+00:00"
+ },
+ "@town:37.619,-0.878": {
+  "town": "La Unión",
+  "tried": "2026-12-30T00:46:17.403840+00:00"
  },
  "@town:37.641,-0.717": {
   "town": "Cartagena",
@@ -4639,6 +4655,10 @@
   "town": "Oñati",
   "tried": "2026-12-10T00:45:10.284421+00:00"
  },
+ "@town:43.034,19.747": {
+  "town": "Bijelo Polje",
+  "tried": "2026-12-30T00:46:17.403840+00:00"
+ },
  "@town:43.043,16.093": {
   "town": "Grad Komiža",
   "tried": "2026-12-05T00:45:12.226719+00:00"
@@ -5430,6 +5450,10 @@
  "@town:44.742,20.441": {
   "town": "Rakovica Urban",
   "tried": "2026-10-24T00:49:32.352156+00:00"
+ },
+ "@town:44.747,19.690": {
+  "town": "Šabac",
+  "tried": "2026-12-30T00:46:17.403840+00:00"
  },
  "@town:44.748,20.976": {
   "town": "Kovin",
@@ -6271,6 +6295,10 @@
   "town": "Dugo Selo",
   "tried": "2026-10-20T03:44:15.613995+00:00"
  },
+ "@town:45.812,15.977": {
+  "town": "Zagreb",
+  "tried": "2026-12-30T00:46:17.403840+00:00"
+ },
  "@town:45.813,15.977": {
   "town": "Zagreb",
   "tried": "2026-09-25T03:51:13.867488+00:00"
@@ -6722,6 +6750,10 @@
  "@town:46.243,14.355": {
   "town": "Kranj",
   "tried": "2026-11-10T00:42:10.853616+00:00"
+ },
+ "@town:46.252,16.118": {
+  "town": "Grad Ivanec",
+  "tried": "2026-12-30T00:46:17.403840+00:00"
  },
  "@town:46.253,20.148": {
   "town": "Szeged",
@@ -8463,6 +8495,10 @@
   "town": "Dachau",
   "tried": "2026-11-21T00:43:49.635554+00:00"
  },
+ "@town:48.260,11.435": {
+  "town": "Dachau",
+  "tried": "2026-12-30T00:46:17.403840+00:00"
+ },
  "@town:48.275,8.855": {
   "town": "Balingen",
   "tried": "2026-10-25T00:55:26.510282+00:00"
@@ -8586,6 +8622,10 @@
  "@town:48.420,18.410": {
   "town": "Topoľčianky",
   "tried": "2026-11-03T00:41:37.471833+00:00"
+ },
+ "@town:48.423,18.640": {
+  "town": "Nová Baňa",
+  "tried": "2026-12-30T00:46:17.403840+00:00"
  },
  "@town:48.428,17.799": {
   "town": "Hlohovec",
@@ -9602,6 +9642,10 @@
  "@town:49.463,8.171": {
   "town": "Bad Dürkheim",
   "tried": "2026-10-15T03:33:41.241047+00:00"
+ },
+ "@town:49.468,16.541": {
+  "town": "Drnovice",
+  "tried": "2026-12-30T00:46:17.403840+00:00"
  },
  "@town:49.472,17.112": {
   "town": "Prostějov",
@@ -12883,6 +12927,10 @@
   "town": "Olaine",
   "tried": "2026-10-08T04:52:31.743267+00:00"
  },
+ "@town:56.819,24.607": {
+  "town": "Ogre",
+  "tried": "2026-12-30T00:46:17.403840+00:00"
+ },
  "@town:56.837,24.497": {
   "town": "Ikšķile",
   "tried": "2026-10-07T04:38:42.974244+00:00"
@@ -14680,12 +14728,12 @@
   "seafront": {
    "venue": null,
    "seaM": null,
-   "tried": "2026-11-30T00:45:28.864515+00:00"
+   "tried": "2026-12-30T00:46:17.403840+00:00"
   }
  },
  "Av. del Trenc d'Alba, ESP": {
   "miss": "no match",
-  "tried": "2026-11-30T00:45:28.864515+00:00"
+  "tried": "2026-12-30T00:46:17.403840+00:00"
  },
  "Av. marques de pombal, POR": {
   "lat": 39.9167,
@@ -15486,6 +15534,20 @@
   "lng": 19.1457,
   "q": "Banská Bystrica"
  },
+ "Bar Galatea en Hotel Bahía Serena, ESP": {
+  "miss": "no match",
+  "tried": "2026-12-30T00:46:17.403840+00:00"
+ },
+ "Bar Galatea en Hotel Bahía Serena, Roquetas de Mar, ESP": {
+  "lat": 36.763,
+  "lng": -2.6116,
+  "q": "Roquetas de Mar",
+  "seafront": {
+   "venue": null,
+   "seaM": null,
+   "tried": "2026-12-30T00:46:17.403840+00:00"
+  }
+ },
  "Bar Residencial Aljarasol. Bda residencial Aljarasol, 41927 Mairena del Aljarafe, ESP": {
   "lat": 37.3446,
   "lng": -6.0639,
@@ -15817,6 +15879,12 @@
   "q": "frydlant",
   "src": "geonames"
  },
+ "Besední dům Vyškov, CZE": {
+  "lat": 49.2775,
+  "lng": 16.999,
+  "q": "vyskov",
+  "src": "geonames"
+ },
  "Besední dům, CZE": {
   "miss": "no match",
   "tried": "2026-10-23T00:53:26.948959+00:00"
@@ -16020,6 +16088,11 @@
   "lat": 49.0227,
   "lng": 20.797,
   "q": "Bijacovce"
+ },
+ "Bijelo Polje, MNE": {
+  "lat": 43.0342,
+  "lng": 19.7474,
+  "q": "Bijelo Polje"
  },
  "Bila Tura Club, UKR": {
   "lat": 49.029,
@@ -17811,6 +17884,11 @@
   "miss": "no match",
   "tried": "2026-11-24T00:44:19.477546+00:00"
  },
+ "Casa de la Juventud. C/ Alcaidia S/N. Lebrija (Sevilla), ESP": {
+  "lat": 37.3886,
+  "lng": -5.9953,
+  "q": "Sevilla"
+ },
  "Casa del Emprendedor - Los Realejos, ESP": {
   "lat": 28.3503,
   "lng": -16.585,
@@ -17851,6 +17929,10 @@
    "seaM": null,
    "tried": "2026-12-23T00:44:09.834729+00:00"
   }
+ },
+ "Casa dos clubes, POR": {
+  "miss": "no match",
+  "tried": "2026-12-30T00:46:17.403840+00:00"
  },
  "Casa pepe, ESP": {
   "miss": "no match",
@@ -19725,6 +19807,11 @@
   "q": "rugvica",
   "src": "geonames"
  },
+ "Dachau, GER": {
+  "lat": 48.2595,
+  "lng": 11.4347,
+  "q": "Dachau"
+ },
  "Damarri kalea, 1 Hondarribia (Gipuzkoa), ESP": {
   "lat": 43.3615,
   "lng": -1.791,
@@ -20276,6 +20363,11 @@
   "lng": 21.2917,
   "q": "Drimoland, Strada Orizont nr.23, Ghiroda, Timis, Romania"
  },
+ "Drnovice, CZE": {
+  "lat": 49.468,
+  "lng": 16.5406,
+  "q": "Drnovice"
+ },
  "Drogheda, IRL": {
   "lat": 53.715,
   "lng": -6.3524,
@@ -20489,7 +20581,7 @@
  },
  "Dětské dopravní centrum, CZE": {
   "miss": "no match",
-  "tried": "2026-11-30T00:45:28.864515+00:00"
+  "tried": "2026-12-30T00:46:17.403840+00:00"
  },
  "DİKİLİ SPOR SALONU, TUR": {
   "lat": 39.071,
@@ -21830,7 +21922,7 @@
  },
  "Freizeitzentrum Feffernitz, Mühlenweg 32, AUT": {
   "miss": "no match",
-  "tried": "2026-11-30T00:45:28.864515+00:00"
+  "tried": "2026-12-30T00:46:17.403840+00:00"
  },
  "Frenštát p.R., CZE": {
   "lat": 49.5483,
@@ -21845,7 +21937,7 @@
  },
  "Friedrich-Solle-Regelschule, GER": {
   "miss": "no match",
-  "tried": "2026-11-30T00:45:28.864515+00:00"
+  "tried": "2026-12-30T00:46:17.403840+00:00"
  },
  "Friedrich-Solle-Regelschule, Zeulenroda, Giengener Str. 18, GER": {
   "lat": 50.6528,
@@ -24206,6 +24298,15 @@
   "q": "cocentaina",
   "src": "geonames"
  },
+ "Hotel Orion, CRO": {
+  "miss": "no match",
+  "tried": "2026-12-30T00:46:17.403840+00:00"
+ },
+ "Hotel Orion, Horvatsko, CRO": {
+  "lat": 46.2519,
+  "lng": 16.1184,
+  "q": "Hotel Orion, Horvatsko"
+ },
  "Hotel Palacio Guevara, ESP": {
   "lat": 40.4154,
   "lng": -3.7141,
@@ -24834,6 +24935,12 @@
   "lat": 48.9406,
   "lng": 20.5623,
   "q": "Ing. Kožucha 10, Spišská Nová Ves"
+ },
+ "Innsbruck - Spielort: Haus der Begegnung, AUT": {
+  "lat": 47.2627,
+  "lng": 11.3945,
+  "q": "innsbruck",
+  "src": "geonames"
  },
  "Instituto Cultural da Maia, POR": {
   "lat": 41.2357,
@@ -26119,6 +26226,12 @@
   "miss": "no match",
   "tried": "2026-12-08T00:44:21.173360+00:00"
  },
+ "Klub Dlažka Přerov, CZE": {
+  "lat": 49.4551,
+  "lng": 17.4509,
+  "q": "prerov",
+  "src": "geonames"
+ },
  "Klub Hangár 19, CZE": {
   "miss": "no match",
   "tried": "2026-10-26T00:52:25.405877+00:00"
@@ -26670,7 +26783,7 @@
  },
  "Kultur etxea, ESP": {
   "miss": "no match",
-  "tried": "2026-09-23T22:10:29.705329+00:00"
+  "tried": "2026-12-30T00:46:17.403840+00:00"
  },
  "Kultur etxea, Nagusia z/g 3.solairua, 20720 Azkoitia., ESP": {
   "lat": 43.1774,
@@ -27449,6 +27562,15 @@
   "lng": 23.886,
   "q": "sighetu marmatiei",
   "src": "geonames"
+ },
+ "Liceul Tehnologic Marmatia, ROU": {
+  "miss": "no match",
+  "tried": "2026-12-30T00:46:17.403840+00:00"
+ },
+ "Liceul Tehnologic Marmatia, Str. General Mociulschi nr. 17-19, Sighetu Marmatiei, ROU": {
+  "lat": 47.9283,
+  "lng": 23.8916,
+  "q": "Sighetu Marmatiei"
  },
  "Liceul Tehnologic Mitropolitul Dosoftei - Suceava, ROU": {
   "lat": 47.6333,
@@ -28630,7 +28752,7 @@
  },
  "Masarykova 1233/82, CZE": {
   "miss": "no match",
-  "tried": "2026-11-29T00:46:22.924611+00:00"
+  "tried": "2026-12-30T00:46:17.403840+00:00"
  },
  "Masarykova 22/3, CRO": {
   "lat": 45.5946,
@@ -30187,7 +30309,7 @@
  },
  "Obecný úrad Tomášovce, SVK": {
   "miss": "no match",
-  "tried": "2026-11-30T00:45:28.864515+00:00"
+  "tried": "2026-12-30T00:46:17.403840+00:00"
  },
  "Obecný úrad, Partizánska 132, 985 56 Tomášovce, SVK": {
   "miss": "no match",
@@ -30254,6 +30376,11 @@
   "lat": 51.6399,
   "lng": 7.2606,
   "q": "Oer-Erkenschwick"
+ },
+ "Ogre, LAT": {
+  "lat": 56.8192,
+  "lng": 24.6074,
+  "q": "Ogre"
  },
  "Ohlsbach, GER": {
   "lat": 48.4317,
@@ -30852,7 +30979,7 @@
  },
  "Pabellón Deportivo El Sequet, ESP": {
   "miss": "no match",
-  "tried": "2026-11-30T00:45:28.864515+00:00"
+  "tried": "2026-12-30T00:46:17.403840+00:00"
  },
  "Pabellón Deportivo Municipal Rafael Machado Villar. Armilla (Granada), ESP": {
   "lat": 37.1735,
@@ -31442,6 +31569,14 @@
   "lng": -0.4481,
   "q": "carcaixent",
   "src": "geonames"
+ },
+ "Pastoračné centrum  Stožok, SVK": {
+  "miss": "no match",
+  "tried": "2026-12-30T00:46:17.403840+00:00"
+ },
+ "Pastoračné centrum Stožok, SVK": {
+  "miss": "no match",
+  "tried": "2026-12-30T00:46:17.403840+00:00"
  },
  "Paterna, ESP": {
   "lat": 39.5259,
@@ -32610,6 +32745,15 @@
   "lng": 19.6667,
   "q": "subotica",
   "src": "geonames"
+ },
+ "Prostorije Zagrebačkog šahovskog saveza, CRO": {
+  "miss": "no match",
+  "tried": "2026-12-30T00:46:17.403840+00:00"
+ },
+ "Prostorije Zagrebačkog šahovskog saveza, Masarykova 22/3, Zagreb, CRO": {
+  "lat": 45.8131,
+  "lng": 15.9773,
+  "q": "Zagreb"
  },
  "Prostorije kluba, CRO": {
   "miss": "no match",
@@ -34949,6 +35093,15 @@
   "lng": 24.15,
   "q": "sibiu",
   "src": "geonames"
+ },
+ "Scandic Continental ,Stockholm , Sweden, SWE": {
+  "lat": 59.331,
+  "lng": 18.0594,
+  "q": "Scandic Continental ,Stockholm , Sweden"
+ },
+ "Scandic Continental, SWE": {
+  "miss": "no match",
+  "tried": "2026-12-30T00:46:17.403840+00:00"
  },
  "Scandic Hotel Continental, SWE": {
   "miss": "no match",
@@ -37399,6 +37552,12 @@
   "q": "tarsus",
   "src": "geonames"
  },
+ "Tartu Kalev maleklass, EST": {
+  "lat": 58.3806,
+  "lng": 26.7251,
+  "q": "tartu",
+  "src": "geonames"
+ },
  "Tartu Kalev spordihoone maleklass, EST": {
   "lat": 58.3806,
   "lng": 26.7251,
@@ -38047,6 +38206,15 @@
  "Trg Nikola Tesle 7, SRB": {
   "miss": "no match",
   "tried": "2026-10-16T03:28:38.523828+00:00"
+ },
+ "Trg bana Josipa Jelačića 15/2 10000, CRO": {
+  "miss": "no match",
+  "tried": "2026-12-30T00:46:17.403840+00:00"
+ },
+ "Trg bana Josipa Jelačića 15/2 10000, Zagreb, CRO": {
+  "lat": 45.8122,
+  "lng": 15.9769,
+  "q": "Trg bana Josipa Jelačića 15/2 10000, Zagreb"
  },
  "Tribuswinkel Fuhrmannsaal, AUT": {
   "lat": 48.0062,
@@ -39684,6 +39852,10 @@
   "miss": "no match",
   "tried": "2026-10-06T05:12:04.938721+00:00"
  },
+ "Waszeta k. Olsztynka, POL": {
+  "miss": "no match",
+  "tried": "2026-12-30T00:46:17.403840+00:00"
+ },
  "Watergardem Avm 1. Kat Etkinlik Alanı, TUR": {
   "miss": "no match",
   "tried": "2026-12-26T00:45:07.717191+00:00"
@@ -40269,6 +40441,29 @@
   "lng": -0.8773,
   "q": "zaragoza",
   "src": "geonames"
+ },
+ "ZARAGOZA.  CAFETERÍA DRUNK, ESP": {
+  "lat": 41.6561,
+  "lng": -0.8773,
+  "q": "zaragoza",
+  "src": "geonames"
+ },
+ "ZARAGOZA.  CAFETERÍA DRUNK.  C/ Emilio Castelar, ESP": {
+  "lat": 41.6561,
+  "lng": -0.8773,
+  "q": "zaragoza",
+  "src": "geonames"
+ },
+ "ZARAGOZA.  CERVECERÍA BOCATERÍA LA UNIÓN.  Paseo Vicente Cazcarra, ESP": {
+  "lat": 37.6191,
+  "lng": -0.878,
+  "q": "la union",
+  "src": "geonames",
+  "seafront": {
+   "venue": null,
+   "seaM": null,
+   "tried": "2026-12-30T00:46:17.403840+00:00"
+  }
  },
  "ZARAGOZA.  CLUB MARCOS FRECHÍN.  Av/ Salvador Allende, ESP": {
   "lat": 41.6561,
@@ -43777,6 +43972,12 @@
   "lat": 49.5001,
   "lng": 23.2302,
   "q": "ралівка",
+  "src": "geonames"
+ },
+ "Хала спортова Шабац, SRB": {
+  "lat": 44.7467,
+  "lng": 19.69,
+  "q": "шабац",
   "src": "geonames"
  },
  "Ханджян 50, ARM": {
