@@ -1085,6 +1085,15 @@ body.dark-theme .error-message.success-type {
   align-items: center;
 }
 
+.page-size-control {
+  justify-content: flex-end;
+  margin-top: var(--sp-3);
+}
+
+.sort-controls[hidden] {
+  display: none;
+}
+
 .sort-controls label {
   font-size: var(--text-sm);
   font-weight: 500;
@@ -3057,9 +3066,7 @@ body.dark-theme .map-cluster {
 
 /* Phones only: compact the results header so the first card is above the fold */
 @media (max-width: 768px) {
-  /* Results first: the results controls in two rows instead of four stacked
-     full-width rows, so the first card is on screen without scrolling -
-     filter box on its own, then List/Map, Sort and Export side by side. */
+  /* Keep the search on its own row and the list controls compact below. */
   .results-controls {
     flex-direction: row;
     flex-wrap: wrap;
@@ -3080,8 +3087,9 @@ body.dark-theme .map-cluster {
 
   .results-controls .sort-controls {
     width: auto;
-    flex: 1 1 auto;
-    gap: var(--sp-2);
+    min-width: 0;
+    flex: 1 1 0;
+    gap: var(--sp-1);
   }
 
   .results-controls .sort-controls label {
@@ -3095,13 +3103,20 @@ body.dark-theme .map-cluster {
 
   .results-controls .sort-select {
     width: 100%;
+    min-width: 0;
     min-height: 44px;
+    padding-inline: var(--sp-1);
+  }
+
+  .results-controls .results-actions {
+    gap: var(--sp-1);
   }
 
   .results-controls .export-button,
   .results-controls .shortlist-toggle-label {
     width: auto;
     min-height: 44px;
+    padding-inline: var(--sp-2);
   }
 
   .results-header {
@@ -3501,5 +3516,31 @@ body.dark-theme .map-cluster {
 @media (min-width: 375px) and (max-width: 1023px) {
   .filter-block .date-range {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 360px) {
+  .results-controls .export-button,
+  .results-controls .shortlist-toggle-label {
+    padding-inline: var(--sp-1);
+    font-size: var(--text-xs);
+  }
+
+  .results-controls .export-button > span[aria-hidden="true"] {
+    display: none;
+  }
+
+  .results-controls {
+    row-gap: var(--sp-1);
+  }
+
+  .tournament-name {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .results-container .results-header {
+    padding-bottom: var(--sp-2);
+    margin-bottom: var(--sp-2);
   }
 }

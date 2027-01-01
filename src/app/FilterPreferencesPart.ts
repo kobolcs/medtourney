@@ -121,6 +121,9 @@ export abstract class FilterPreferencesPart extends DataFreshnessPart {
         const url = new URL(location.href);
         FILTER_PARAM_KEYS.forEach(key => url.searchParams.delete(key));
         filterParams.forEach((value, key) => url.searchParams.set(key, value));
+        const query = this.currentQuickSearch.trim();
+        if (query) url.searchParams.set('q', query);
+        else url.searchParams.delete('q');
 
         history.replaceState(null, '', `${url.pathname}${url.search}${url.hash}`);
     }

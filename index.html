@@ -496,7 +496,7 @@
                         <button type="button" class="view-toggle-btn is-active" data-view="list" aria-pressed="true">List</button>
                         <button type="button" class="view-toggle-btn" data-view="map" aria-pressed="false">Map</button>
                     </div>
-                    <div class="sort-controls">
+                    <div class="sort-controls list-only-control">
                         <label for="sortBy">Sort</label>
                         <select id="sortBy" class="sort-select" aria-label="Sort tournaments by">
                             <option value="date-asc">Earliest</option>
@@ -504,14 +504,6 @@
                             <option value="name">Name</option>
                             <option value="location">Location</option>
                             <option value="country">Country</option>
-                        </select>
-                    </div>
-                    <div class="sort-controls">
-                        <label for="pageSizeSelect">Per page</label>
-                        <select id="pageSizeSelect" class="sort-select" aria-label="Results per page">
-                            <option value="10" selected>10</option>
-                            <option value="25">25</option>
-                            <option value="50">50</option>
                         </select>
                     </div>
                     <div class="results-actions">
@@ -537,6 +529,14 @@
                 <p id="mapNote" class="map-note" hidden></p>
             </div>
             <div id="tournamentList" class="tournament-list"></div>
+            <div class="sort-controls page-size-control list-only-control">
+                <label for="pageSizeSelect">Per page</label>
+                <select id="pageSizeSelect" class="sort-select" aria-label="Results per page">
+                    <option value="10" selected>10</option>
+                    <option value="25">25</option>
+                    <option value="50">50</option>
+                </select>
+            </div>
         </div>
         </div>
         <nav class="discover-links" aria-label="Browse tournament categories">

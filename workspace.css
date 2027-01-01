@@ -75,3 +75,18 @@ body.dark-theme { --label: #a1bacb; --border: #35506b; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
 }
+
+@media (max-width: 360px) {
+  .tempo-hint {
+    margin-top: var(--sp-1);
+    line-height: 1.25;
+  }
+
+  .results-container {
+    padding: var(--sp-3);
+  }
+
+  .results-title-group {
+    gap: var(--sp-1);
+  }
+}

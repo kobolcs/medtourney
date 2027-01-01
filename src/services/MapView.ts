@@ -144,7 +144,7 @@ export class MapView {
         const shown = place.tournaments.slice(0, POPUP_LIST_LIMIT);
         const more = place.tournaments.length - shown.length;
         const items = shown.map(t => {
-            const date = t.date.toLocaleDateString('en-GB', { day: 'numeric', month: 'short' });
+            const date = t.date.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' });
             return `
                 <li>
                     <a href="${escapeHTML(t.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(t.name)}</a>

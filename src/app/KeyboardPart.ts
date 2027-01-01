@@ -25,6 +25,8 @@ export abstract class KeyboardPart extends CardActionsPart {
         }
 
         document.addEventListener('keydown', (e: KeyboardEvent) => {
+            if (e.defaultPrevented || this.filterSheet?.isOpen() || isDetailPanelOpen()) return;
+
             // F1: Toggle help modal (works even while typing — a dedicated
             // function key has no conflicting "insert this character" use)
             if (e.key === 'F1') {
@@ -56,7 +58,6 @@ export abstract class KeyboardPart extends CardActionsPart {
             // browser's own shortcut still fires unmodified.
             const tag = (e.target as HTMLElement).tagName;
             if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
-            if (isDetailPanelOpen()) return; // the panel is modal: no page shortcuts behind it
             if (e.ctrlKey || e.metaKey || e.altKey) return;
             if (this.shortcutsDisabled && e.key !== 'Escape') return;
 

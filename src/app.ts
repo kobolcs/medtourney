@@ -52,6 +52,9 @@ class TournamentFinder extends ResultsViewPart {
 
             // Load saved filter preferences (URL takes priority over cache)
             this.loadFilterPreferences();
+            this.currentQuickSearch = new URLSearchParams(location.search).get('q') ?? '';
+            const quickSearch = document.querySelector<HTMLInputElement>('#quickSearch');
+            if (quickSearch) quickSearch.value = this.currentQuickSearch;
             syncTimeControlToolbar();
             this.syncFilterStateToURL();
 
@@ -318,12 +321,6 @@ class TournamentFinder extends ResultsViewPart {
             // state, so a fresh data set must not reuse stale cached results.
             this.filterService.clearCache();
 
-            // Reset the "filter within results" box - a fresh fetch (new date
-            // range, or the initial load) is a new context for it.
-            this.currentQuickSearch = '';
-            const quickSearch = document.getElementById('quickSearch') as HTMLInputElement | null;
-            if (quickSearch) quickSearch.value = '';
-
             this.applyFiltersAndRender();
 
             this.trackEvent('Search', {
@@ -384,6 +381,7 @@ class TournamentFinder extends ResultsViewPart {
      */
     protected searchWithinResults(query: string): void {
         this.currentQuickSearch = query;
+        this.syncFilterStateToURL();
         this.applyDisplayFilters();
     }
 
