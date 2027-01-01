@@ -1289,6 +1289,10 @@
   "town": "Şanlıurfa",
   "tried": "2026-10-25T00:55:26.510282+00:00"
  },
+ "@town:37.173,-3.583": {
+  "town": "Granada",
+  "tried": "2027-01-01T00:48:00.446293+00:00"
+ },
  "@town:37.173,-3.599": {
   "town": "Granada",
   "tried": "2026-11-21T00:43:49.635554+00:00"
@@ -2799,7 +2803,7 @@
  },
  "@town:39.776,47.619": {
   "town": null,
-  "tried": "2026-11-07T00:40:29.248157+00:00"
+  "tried": "2027-01-01T00:48:00.446293+00:00"
  },
  "@town:39.777,30.521": {
   "town": "Tepebaşı",
@@ -10249,6 +10253,10 @@
   "town": "Bruntál",
   "tried": "2026-12-22T00:44:45.930240+00:00"
  },
+ "@town:49.992,14.654": {
+  "town": "Říčany",
+  "tried": "2027-01-01T00:48:00.446293+00:00"
+ },
  "@town:49.992,20.316": {
   "town": "Kłaj",
   "tried": "2026-11-13T00:42:46.200543+00:00"
@@ -10276,6 +10284,10 @@
  "@town:50.028,15.200": {
   "town": "Kolín",
   "tried": "2026-09-25T03:51:13.867488+00:00"
+ },
+ "@town:50.028,20.859": {
+  "town": "Wierzchosławice",
+  "tried": "2027-01-01T00:48:00.446293+00:00"
  },
  "@town:50.029,15.201": {
   "town": "Kolín",
@@ -10684,6 +10696,10 @@
  "@town:50.411,14.903": {
   "town": "Mladá Boleslav",
   "tried": "2026-10-16T03:28:38.523828+00:00"
+ },
+ "@town:50.412,14.903": {
+  "town": "Mladá Boleslav",
+  "tried": "2027-01-01T00:48:00.446293+00:00"
  },
  "@town:50.412,30.366": {
   "town": "Petropavlivska Borschahivka Rural Hromada",
@@ -15632,12 +15648,12 @@
   "seafront": {
    "venue": null,
    "seaM": null,
-   "tried": "2026-12-02T00:47:51.625404+00:00"
+   "tried": "2027-01-01T00:48:00.446293+00:00"
   }
  },
  "Bar Trinquet, ESP": {
   "miss": "no match",
-  "tried": "2026-12-02T00:47:51.625404+00:00"
+  "tried": "2027-01-01T00:48:00.446293+00:00"
  },
  "Bar do Clube dos Galitos, POR": {
   "miss": "no match",
@@ -16124,7 +16140,7 @@
  },
  "Biblioteca da Escola, POR": {
   "miss": "no match",
-  "tried": "2026-12-01T00:49:14.298693+00:00"
+  "tried": "2027-01-01T00:48:00.446293+00:00"
  },
  "Biblioteka Gimnazije u Indjiji, SRB": {
   "miss": "no match",
@@ -18152,7 +18168,7 @@
  },
  "Castlehill Chess Club, SCO": {
   "miss": "no match",
-  "tried": "2026-12-02T00:47:51.625404+00:00"
+  "tried": "2027-01-01T00:48:00.446293+00:00"
  },
  "Castro Daire, POR": {
   "lat": 40.9014,
@@ -19223,7 +19239,7 @@
  },
  "College Garden Hotel, AUT": {
   "miss": "no match",
-  "tried": "2026-12-02T00:47:51.625404+00:00"
+  "tried": "2027-01-01T00:48:00.446293+00:00"
  },
  "Colmar, FRA": {
   "lat": 48.0778,
@@ -19471,7 +19487,7 @@
  },
  "County Arts Club, ENG": {
   "miss": "no match",
-  "tried": "2026-12-02T00:47:51.625404+00:00"
+  "tried": "2027-01-01T00:48:00.446293+00:00"
  },
  "County Arts Club, Norwich, ENG": {
   "lat": 52.6286,
@@ -21739,7 +21755,7 @@
  },
  "Fakulteta za elektrotehniko, SLO": {
   "miss": "no match",
-  "tried": "2026-12-02T00:47:51.625404+00:00"
+  "tried": "2027-01-01T00:48:00.446293+00:00"
  },
  "Fakulteta za elektrotehniko, Tržaška cesta 25, 1000, Ljubljana, SLO": {
   "lat": 46.0446,
@@ -21925,7 +21941,7 @@
  },
  "Foyer C, AUT": {
   "miss": "no match",
-  "tried": "2026-12-02T00:47:51.625404+00:00"
+  "tried": "2027-01-01T00:48:00.446293+00:00"
  },
  "Fragkopoulou 29, 115 25, Athens, Greece, GRE": {
   "lat": 37.9756,
@@ -23442,6 +23458,15 @@
   "lng": 14.5497,
   "q": "Hangár 19, Praha - Kbely"
  },
+ "Hans-Webersdorfer-Straße 27, AUT": {
+  "miss": "no match",
+  "tried": "2027-01-01T00:48:00.446293+00:00"
+ },
+ "Hans-Webersdorfer-Straße 27, Salzburg, AUT": {
+  "lat": 47.7761,
+  "lng": 13.0717,
+  "q": "Hans-Webersdorfer-Straße 27, Salzburg"
+ },
  "Hans-Webersdorferstr. 27, 5020 Salzburg, AUT": {
   "lat": 47.7761,
   "lng": 13.0717,
@@ -23978,7 +24003,7 @@
  },
  "Hotel Ador, SUI": {
   "miss": "no match",
-  "tried": "2026-12-02T00:47:51.625404+00:00"
+  "tried": "2027-01-01T00:48:00.446293+00:00"
  },
  "Hotel Aida (Torrejon de Ardoz), ESP": {
   "lat": 40.4596,
@@ -24424,6 +24449,15 @@
   "lat": 39.9163,
   "lng": -8.6295,
   "q": "Hotel Pombalense, Rua Alexandre Herculano Nº 26 - Pombal"
+ },
+ "Hotel Porcel Alixares, ESP": {
+  "miss": "no match",
+  "tried": "2027-01-01T00:48:00.446293+00:00"
+ },
+ "Hotel Porcel Alixares, Granada, ESP": {
+  "lat": 37.1726,
+  "lng": -3.5832,
+  "q": "Hotel Porcel Alixares, Granada"
  },
  "Hotel RIN Airport Otopeni, ROU": {
   "lat": 44.55,
@@ -26750,7 +26784,7 @@
   "seafront": {
    "venue": null,
    "seaM": null,
-   "tried": "2026-11-25T00:45:17.705834+00:00"
+   "tried": "2027-01-01T00:48:00.446293+00:00"
   }
  },
  "Križevci, CRO": {
@@ -27168,7 +27202,7 @@
  },
  "Kārļa Mīlenbaha ielā 18-k-1, LAT": {
   "miss": "no match",
-  "tried": "2026-12-01T00:49:14.298693+00:00"
+  "tried": "2027-01-01T00:48:00.446293+00:00"
  },
  "Kārļa Mīlenbaha ielā 18-k-1, Rīgā, LAT": {
   "lat": 56.9426,
@@ -28074,7 +28108,7 @@
  },
  "Lykourgou 50, GRE": {
   "miss": "no match",
-  "tried": "2026-12-02T00:47:51.625404+00:00"
+  "tried": "2027-01-01T00:48:00.446293+00:00"
  },
  "Lykourgou 50, Kallithea, GRE": {
   "lat": 37.9604,
@@ -28465,7 +28499,7 @@
  },
  "MLT": {
   "miss": "unplaceable",
-  "tried": "2026-10-09T04:56:06.485893+00:00"
+  "tried": "2027-01-01T00:48:00.446293+00:00"
  },
  "MNE": {
   "miss": "unplaceable",
@@ -29268,6 +29302,11 @@
  "Mladinska ulica 29, SLO": {
   "miss": "no match",
   "tried": "2026-11-25T00:45:17.705834+00:00"
+ },
+ "Mladá Boleslav, CZE": {
+  "lat": 50.4116,
+  "lng": 14.9031,
+  "q": "Mladá Boleslav"
  },
  "Mlynská 27, Košice, SVK": {
   "lat": 48.7212,
@@ -30227,7 +30266,7 @@
  },
  "Nový riadok 1, SVK": {
   "miss": "no match",
-  "tried": "2026-12-02T00:47:51.625404+00:00"
+  "tried": "2027-01-01T00:48:00.446293+00:00"
  },
  "Nový riadok 1, Stropkov, SVK": {
   "lat": 49.2002,
@@ -30343,6 +30382,14 @@
   "lng": 17.2264,
   "q": "skalica",
   "src": "geonames"
+ },
+ "ONLINE, ITA": {
+  "miss": "no match",
+  "tried": "2027-01-01T00:48:00.446293+00:00"
+ },
+ "ONLINE, ITA, ITA": {
+  "miss": "no match",
+  "tried": "2027-01-01T00:48:00.446293+00:00"
  },
  "ONSS Colegiul National de Informatica „Tudor Vianu” - Liceul Tudor Vianu, ROU": {
   "miss": "no match",
@@ -32113,7 +32160,7 @@
  },
  "Piazzale Groff, ITA": {
   "miss": "no match",
-  "tried": "2026-12-02T00:47:51.625404+00:00"
+  "tried": "2027-01-01T00:48:00.446293+00:00"
  },
  "Pilviškiai, LTU": {
   "lat": 54.7178,
@@ -37970,7 +38017,7 @@
  },
  "The Parklangley Club, ENG": {
   "miss": "no match",
-  "tried": "2026-12-02T00:47:51.625404+00:00"
+  "tried": "2027-01-01T00:48:00.446293+00:00"
  },
  "The Radisson Blu Hotel & Spa, Ballincar, Rosses Point, Sligo, Ireland F91 XW7Y, IRL": {
   "lat": 54.2697,
@@ -38115,6 +38162,16 @@
   "lat": 40.9343,
   "lng": -4.7276,
   "q": "Tiñosillos (Ávila)"
+ },
+ "Tobacco Warehouse – Cultural Hive, 61 Georgiou Kondyli St., 691 00 Komotini, GRE": {
+  "lat": 41.1176,
+  "lng": 25.4059,
+  "q": "komotini",
+  "src": "geonames"
+ },
+ "Tobacco Warehouse – Cultural Hive, GRE": {
+  "miss": "no match",
+  "tried": "2027-01-01T00:48:00.446293+00:00"
  },
  "Tojsici, BIH": {
   "lat": 44.4797,
@@ -39543,7 +39600,7 @@
  },
  "Villa le Plonjon, SUI": {
   "miss": "no match",
-  "tried": "2026-12-02T00:47:51.625404+00:00"
+  "tried": "2027-01-01T00:48:00.446293+00:00"
  },
  "Villablanca (Huelva), ESP": {
   "lat": 37.3028,
@@ -40125,6 +40182,11 @@
   "lng": 16.3692,
   "q": "Wien (Vienna)"
  },
+ "Wierzchosławice, POL": {
+  "lat": 50.0275,
+  "lng": 20.8593,
+  "q": "Wierzchosławice"
+ },
  "Wiesbaden, GER": {
   "lat": 50.082,
   "lng": 8.2417,
@@ -40366,7 +40428,7 @@
   "seafront": {
    "venue": null,
    "seaM": null,
-   "tried": "2026-11-20T00:41:26.522386+00:00"
+   "tried": "2027-01-01T00:48:00.446293+00:00"
   }
  },
  "YALOVA 90.YILSPOR SALONU, TUR": {
@@ -41438,7 +41500,7 @@
  },
  "sahovski klub - stara charshija, MKD": {
   "miss": "no match",
-  "tried": "2026-11-16T00:59:26.332494+00:00"
+  "tried": "2027-01-01T00:48:00.446293+00:00"
  },
  "salón de pleno del Ayuntamiento de Tomares, ESP": {
   "lat": 37.3728,
@@ -41533,7 +41595,7 @@
  },
  "var, GER": {
   "miss": "no match",
-  "tried": "2026-12-02T00:47:51.625404+00:00"
+  "tried": "2027-01-01T00:48:00.446293+00:00"
  },
  "various, CZE": {
   "miss": "no match",
@@ -41689,7 +41751,7 @@
  },
  "ÖZEL ALTINNESİL OKULLARI, TUR": {
   "miss": "no match",
-  "tried": "2026-10-10T04:41:02.934515+00:00"
+  "tried": "2027-01-01T00:48:00.446293+00:00"
  },
  "ÖZEL BANDIRMA KOLEJİ KAMPÜSÜ, TUR": {
   "lat": 40.3522,
@@ -41791,7 +41853,7 @@
  },
  "Ústecký kraj, CZE": {
   "miss": "no match",
-  "tried": "2026-12-01T00:49:14.298693+00:00"
+  "tried": "2027-01-01T00:48:00.446293+00:00"
  },
  "Ústí nad Labem, CZE": {
   "lat": 50.6603,
@@ -42100,6 +42162,11 @@
   "lng": 16.356,
   "q": "Řetůvka"
  },
+ "Říčany, CZE": {
+  "lat": 49.9919,
+  "lng": 14.6542,
+  "q": "Říčany"
+ },
  "Świnoujście, POL": {
   "lat": 53.9105,
   "lng": 14.2471,
@@ -42298,7 +42365,7 @@
  },
  "Šachové kluby a kroužky v Brně, CZE": {
   "miss": "no match",
-  "tried": "2026-12-01T00:49:14.298693+00:00"
+  "tried": "2027-01-01T00:48:00.446293+00:00"
  },
  "Šachový klub Vsetín, CZE": {
   "lat": 49.3387,
